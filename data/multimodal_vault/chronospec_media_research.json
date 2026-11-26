@@ -1,0 +1,316 @@
+{
+  "system": "chronospec",
+  "display_name": "ChronoSpec AI",
+  "harvested_at_utc": "2026-11-26T11:06:33.491348+00:00",
+  "counts": {
+    "images": 11,
+    "audio": 3,
+    "videos": 9
+  },
+  "images": [
+    {
+      "source": "Wikimedia Commons",
+      "title": "Rolex-Submariner.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Rolex-Submariner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Rolex-Submariner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex-Submariner.jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 59096,
+      "width": 550,
+      "height": 826,
+      "duration_sec": null,
+      "license": "Public domain",
+      "summary": "Rolex Submariner-Date model 16610, with a water resistance of 300 meters (1000 feet). The model 16610 was produced from the year 1989 to 2010. The Rolex Submariner 16610 was introduced in 1989 as the successor to the 168000. Since 1999 it i",
+      "cached_thumbnail": {
+        "local_path": "data/multimodal_vault/thumbnails/chronospec/chronospec_01_6b1ea48f5f.webp",
+        "bytes": 39344,
+        "sha256": "12adb2c55ab52a709dd3acd3b6aa8ec8f5bfe6df561f69ab1a2879ce21ff7ab7"
+      }
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Rolex Submariner 300m Chonometer.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Rolex_Submariner_300m_Chonometer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Rolex_Submariner_300m_Chonometer.jpg/960px-Rolex_Submariner_300m_Chonometer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex_Submariner_300m_Chonometer.jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 204697,
+      "width": 1134,
+      "height": 753,
+      "duration_sec": null,
+      "license": "CC BY-SA 3.0",
+      "summary": "Rolex Submariner 300m Chonometer",
+      "cached_thumbnail": {
+        "local_path": "data/multimodal_vault/thumbnails/chronospec/chronospec_02_51af9e4dd7.webp",
+        "bytes": 63978,
+        "sha256": "cb03ffecc99c50b8e646f7370b9e40b7ae2e7f1d5a8380c2dcda9839b6fb00ec"
+      }
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Rolex Submariner and GMT Master II.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Rolex_Submariner_and_GMT_Master_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Rolex_Submariner_and_GMT_Master_II.jpg/960px-Rolex_Submariner_and_GMT_Master_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex_Submariner_and_GMT_Master_II.jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 1104105,
+      "width": 1905,
+      "height": 2540,
+      "duration_sec": null,
+      "license": "CC BY-SA 4.0",
+      "summary": "Rolex Submariner reference16610LV and GMT Master II reference 16710.",
+      "cached_thumbnail": {
+        "local_path": "data/multimodal_vault/thumbnails/chronospec/chronospec_03_84a4286714.webp",
+        "bytes": 138038,
+        "sha256": "67a6498d71d6ef3a1fc46b4fdf1ccc6b22328a38063ce19db49126a29a7f2226"
+      }
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Detailed view on chronograph pushers and crown of a Rolex Daytona \"Black and diamonds\" (cropped).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Detailed_view_on_chronograph_pushers_and_crown_of_a_Rolex_Daytona_%22Black_and_diamonds%22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Detailed_view_on_chronograph_pushers_and_crown_of_a_Rolex_Daytona_%22Black_and_diamonds%22_%28cropped%29.jpg/960px-Detailed_view_on_chronograph_pushers_and_crown_of_a_Rolex_Daytona_%22Black_and_diamonds%22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Detailed_view_on_chronograph_pushers_and_crown_of_a_Rolex_Daytona_%22Black_and_diamonds%22_(cropped).jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 1768440,
+      "width": 1178,
+      "height": 1833,
+      "duration_sec": null,
+      "license": "CC BY 2.0",
+      "summary": "Detailed view on chronograph pushers and crown of a Rolex Daytona, Amsterdam, 2017",
+      "cached_thumbnail": {
+        "local_path": "data/multimodal_vault/thumbnails/chronospec/chronospec_04_33b574e4d4.webp",
+        "bytes": 83220,
+        "sha256": "57ec1be4fd3115063245249df029098320fd33a0a736c31a7cfd0fef1780dac1"
+      }
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Detailed view on chronograph pushers and crown of wristwatch Rolex Daytona (cropped).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Detailed_view_on_chronograph_pushers_and_crown_of_wristwatch_Rolex_Daytona_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Detailed_view_on_chronograph_pushers_and_crown_of_wristwatch_Rolex_Daytona_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Detailed_view_on_chronograph_pushers_and_crown_of_wristwatch_Rolex_Daytona_(cropped).jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 652037,
+      "width": 692,
+      "height": 880,
+      "duration_sec": null,
+      "license": "CC BY-SA 3.0",
+      "summary": "Daytona 16528 S serial"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Rolex Daytona Cosmograph.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Rolex_Daytona_Cosmograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Rolex_Daytona_Cosmograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex_Daytona_Cosmograph.jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 57829,
+      "width": 480,
+      "height": 640,
+      "duration_sec": null,
+      "license": "CC BY-SA 3.0",
+      "summary": "Selbst fotografiert"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Mechanics movement feinmechanik wrist watch clock automatic gmt master gmt-932709.jpg!d.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Mechanics_movement_feinmechanik_wrist_watch_clock_automatic_gmt_master_gmt-932709.jpg%21d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Mechanics_movement_feinmechanik_wrist_watch_clock_automatic_gmt_master_gmt-932709.jpg%21d.jpg/960px-Mechanics_movement_feinmechanik_wrist_watch_clock_automatic_gmt_master_gmt-932709.jpg%21d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Mechanics_movement_feinmechanik_wrist_watch_clock_automatic_gmt_master_gmt-932709.jpg!d.jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 587476,
+      "width": 1920,
+      "height": 1440,
+      "duration_sec": null,
+      "license": "CC0",
+      "summary": "The Rolex caliber 3175 was released in 1988 up until 1999 and used in the GMT-Master 16700. It is, like all recent Rolex calibers, a self-winding mechanical movement, developed by Rolex, incorporating a perpetual rotor. The Rolex caliber 31"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Rolex Caliber 59 FHF30.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Rolex_Caliber_59_FHF30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rolex_Caliber_59_FHF30.jpg/960px-Rolex_Caliber_59_FHF30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex_Caliber_59_FHF30.jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 216299,
+      "width": 1232,
+      "height": 1080,
+      "duration_sec": null,
+      "license": "CC BY-SA 4.0",
+      "summary": "Solar Aqua watch with Rolex movement marked RWC"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Rolex GMT Master II - 16710 in it sitting on top of the box.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rolex_GMT_Master_II_-_16710_in_it_sitting_on_top_of_the_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Rolex_GMT_Master_II_-_16710_in_it_sitting_on_top_of_the_box.jpg/960px-Rolex_GMT_Master_II_-_16710_in_it_sitting_on_top_of_the_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_-_16710_in_it_sitting_on_top_of_the_box.jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 201479,
+      "width": 2214,
+      "height": 1476,
+      "duration_sec": null,
+      "license": "CC BY-SA 4.0",
+      "summary": "Rolex GMT Master II - 16710"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Rolex GMT Master II 116710BLNR Batman.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Rolex_GMT_Master_II_116710BLNR_Batman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Rolex_GMT_Master_II_116710BLNR_Batman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_116710BLNR_Batman.jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 167004,
+      "width": 750,
+      "height": 750,
+      "duration_sec": null,
+      "license": "Public domain",
+      "summary": "GMT-Master II nicknamed “Batman”"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Rolex GMT Master II Pepsi.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Rolex_GMT_Master_II_Pepsi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Rolex_GMT_Master_II_Pepsi.jpg/960px-Rolex_GMT_Master_II_Pepsi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_Pepsi.jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 989880,
+      "width": 3024,
+      "height": 4032,
+      "duration_sec": null,
+      "license": "CC BY-SA 4.0",
+      "summary": "Rolex GMT Master II Pepsi reference 16710 from 1989"
+    }
+  ],
+  "audio": [
+    {
+      "source": "Apple Podcasts Directory",
+      "title": "Yield Curve Inversion & Fake Rolex Watches On The Rise",
+      "show": "Bloomberg Daybreak: Europe Edition",
+      "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/c1b39a51-1327-40f8-ae83-af80014e0b5c/8a433f03-1a96-430e-a3d0-af80014e0b7d/podcast.rss",
+      "episode_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/c1b39a51-1327-40f8-ae83-af80014e0b5c/bfbe6d39-a7fb-4162-b621-b0350059a2b6/audio.mp3?utm_source=Podcast&in_playlist=8a433f03-1a96-430e-a3d0-af80014e0b7d",
+      "track_view_url": "https://podcasts.apple.com/us/podcast/yield-curve-inversion-fake-rolex-watches-on-the-rise/id1663863397?i=1000619215738&uo=4",
+      "duration_ms": 1234000,
+      "release_date": "2023-07-04T05:31:11Z"
+    },
+    {
+      "source": "Apple Podcasts Directory",
+      "title": "NAVIGATING THE WATCH MARKET WITH EDOUARD CAUMON OF WATCHFINDER",
+      "show": "Superlative",
+      "feed_url": "https://feeds.blubrry.com/feeds/1463350.xml",
+      "episode_url": "https://media.blubrry.com/1463350/content.blubrry.com/1463350/SUPERLATIVE-EDOUARD_CAUMON_FULL_AUDIO_ONLY_EP_1.mp3",
+      "track_view_url": "https://podcasts.apple.com/us/podcast/navigating-the-watch-market-with-edouard/id1611421160?i=1000700564697&uo=4",
+      "duration_ms": 3907000,
+      "release_date": "2025-03-24T08:00:00Z"
+    },
+    {
+      "source": "Apple Podcasts Directory",
+      "title": "NAVIGATING THE WATCH MARKET WITH EDOUARD CAUMON OF WATCHFINDER",
+      "show": "Superlative",
+      "feed_url": "https://feeds.blubrry.com/feeds/1463350.xml",
+      "episode_url": "https://media.blubrry.com/1463350/content.blubrry.com/1463350/SUPERLATIVE-EDOUARD_CAUMON_FULL_AUDIO_ONLY_EP_1.mp3",
+      "track_view_url": "https://podcasts.apple.com/us/podcast/navigating-the-watch-market-with-edouard/id1530274536?i=1000700566522&uo=4",
+      "duration_ms": 3907000,
+      "release_date": "2025-03-24T08:00:00Z"
+    }
+  ],
+  "videos": [
+    {
+      "source": "YouTube (yt-dlp metadata)",
+      "title": "The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane",
+      "url": "https://www.youtube.com/watch?v=oYY0bI_Aiqc",
+      "channel": "Wristcheck",
+      "duration_sec": 502,
+      "view_count": 3852308,
+      "thumbnail": "https://i.ytimg.com/vi/oYY0bI_Aiqc/hqdefault.jpg"
+    },
+    {
+      "source": "YouTube (yt-dlp metadata)",
+      "title": "$600 Super Clone vs. Rolex Submariner Date  - How to spot a fake Rolex Watch 2025",
+      "url": "https://www.youtube.com/watch?v=kSRIQnOs6jM",
+      "channel": "TheDubaiExpat",
+      "duration_sec": 1939,
+      "view_count": 867822,
+      "thumbnail": "https://i.ytimg.com/vi/kSRIQnOs6jM/hqdefault.jpg"
+    },
+    {
+      "source": "YouTube (yt-dlp metadata)",
+      "title": "This Rolex Submariner Superclone is Spookily Close! | Real vs Fake",
+      "url": "https://www.youtube.com/watch?v=R12jV088Etw",
+      "channel": "Snide's Real vs Fake",
+      "duration_sec": 765,
+      "view_count": 433881,
+      "thumbnail": "https://i.ytimg.com/vi/R12jV088Etw/hqdefault.jpg"
+    },
+    {
+      "source": "YouTube (yt-dlp metadata)",
+      "title": "Timegrapher Tutorial: Explaining Amplitude, Beat Error, And Lift Angle (Weishi No. 1000)",
+      "url": "https://www.youtube.com/watch?v=5id_Usqe1Ls",
+      "channel": "The 1010 Watch Club",
+      "duration_sec": 704,
+      "view_count": 166675,
+      "thumbnail": "https://i.ytimg.com/vi/5id_Usqe1Ls/hqdefault.jpg"
+    },
+    {
+      "source": "YouTube (yt-dlp metadata)",
+      "title": "How to Correct Beat Error in Vintage Watches | Beginner Guide with Visual Demo",
+      "url": "https://www.youtube.com/watch?v=k2RJtNwcyxc",
+      "channel": "Watch Repair Tutorials",
+      "duration_sec": 369,
+      "view_count": 36376,
+      "thumbnail": "https://i.ytimg.com/vi/k2RJtNwcyxc/hqdefault.jpg"
+    },
+    {
+      "source": "YouTube (yt-dlp metadata)",
+      "title": "How a Timegrapher Works (Beginner Guide) | Amplitude, Beat Error, VPH Explained",
+      "url": "https://www.youtube.com/watch?v=Rwg7CvkPa-o",
+      "channel": "Paulo Orquillo",
+      "duration_sec": 576,
+      "view_count": 2771,
+      "thumbnail": "https://i.ytimg.com/vi/Rwg7CvkPa-o/hqdefault.jpg"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Clock invers rotiert.ogv",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Clock_invers_rotiert.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Clock_invers_rotiert.ogv/960px-Clock_invers_rotiert.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Clock_invers_rotiert.ogv",
+      "mime": "application/ogg",
+      "size_bytes": 1612299,
+      "width": 1695,
+      "height": 954,
+      "duration_sec": 14.96,
+      "license": "CC BY-SA 4.0",
+      "summary": "X-ray video of a pocket stopwatch with a clear visible mechanics of the watch. Video was taken with 10 frames per second"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Hettich-Schwebegang-Uhrwerk in Aktion.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Hettich-Schwebegang-Uhrwerk_in_Aktion.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Hettich-Schwebegang-Uhrwerk_in_Aktion.webm/960px-Hettich-Schwebegang-Uhrwerk_in_Aktion.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Hettich-Schwebegang-Uhrwerk_in_Aktion.webm",
+      "mime": "video/webm",
+      "size_bytes": 50971192,
+      "width": 1920,
+      "height": 1080,
+      "duration_sec": 24.328,
+      "license": "CC BY-SA 4.0",
+      "summary": "Ein laufendes Handaufzugswerk (Hettich Schwebegang). Der transparente Plastikdeckel des Uhrwerkfaches wurde abgenommen. Die Aufschrift lautet: <b>Hettich</b> / <small>SCHWEBEGANG</small> / PATENTIERT / MADE IN / WESTERN GERMANY.<br>Die Ziff"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Movement of organelles in Tradescantia stamen hair cells.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Movement_of_organelles_in_Tradescantia_stamen_hair_cells.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Movement_of_organelles_in_Tradescantia_stamen_hair_cells.webm/960px-Movement_of_organelles_in_Tradescantia_stamen_hair_cells.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Movement_of_organelles_in_Tradescantia_stamen_hair_cells.webm",
+      "mime": "video/webm",
+      "size_bytes": 25360057,
+      "width": 1920,
+      "height": 1080,
+      "duration_sec": 20.834,
+      "license": "CC BY-SA 4.0",
+      "summary": "Movement of organelles (cytoplasmic streaming) in Tradescantia stamen hair cells, time lapse recording."
+    }
+  ]
+}
