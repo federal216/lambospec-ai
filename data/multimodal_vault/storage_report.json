@@ -1,11 +1,12 @@
 {
-  "working_tree_mb": 25.65,
-  "git_history_mb": 16.6,
-  "multimodal_vault_mb": 1.28,
-  "vault_budget_mb": 150.0,
-  "github_single_file_limit_mb": 100.0,
+  "working_tree_mb": 25.48,
+  "git_history_mb": 29.36,
+  "multimodal_vault_mb": 1.15,
+  "vault_budget_mb": 100.0,
+  "max_image_kb": 120,
+  "github_hard_file_limit_mb": 100.0,
   "github_recommended_repo_limit_mb": 1000.0,
-  "top_5_largest_files_mb": [
+  "top_10_largest_files_mb": [
     {
       "path": "public/lambospec_vip_female_presenter.mp4",
       "size_mb": 7.02
@@ -25,6 +26,26 @@
     {
       "path": "sample_report.pdf",
       "size_mb": 0.89
+    },
+    {
+      "path": "public/presenter_poster.jpg",
+      "size_mb": 0.68
+    },
+    {
+      "path": "presenter_poster.jpg",
+      "size_mb": 0.68
+    },
+    {
+      "path": "whop_lambospec_cover.jpg",
+      "size_mb": 0.19
+    },
+    {
+      "path": "public/index.html",
+      "size_mb": 0.19
+    },
+    {
+      "path": "whop_cabinetscan_cover.jpg",
+      "size_mb": 0.18
     }
   ],
   "space_warning": false
