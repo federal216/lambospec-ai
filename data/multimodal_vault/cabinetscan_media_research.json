@@ -1,7 +1,7 @@
 {
   "system": "cabinetscan",
   "display_name": "CabinetScan AI",
-  "harvested_at_utc": "2026-11-26T11:06:20.123643+00:00",
+  "harvested_at_utc": "2026-11-26T11:07:33.742982+00:00",
   "counts": {
     "images": 10,
     "audio": 3,
@@ -100,26 +100,26 @@
     },
     {
       "source": "Wikimedia Commons",
-      "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA -2 (43893898340).jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:2018.11.03_Continuous_Glucose_Monitor_14_day,_Washington,_DC_USA_-2_(43893898340).jpg",
-      "mime": "image/jpeg",
-      "size_bytes": 4669610,
-      "width": 4240,
-      "height": 2832,
-      "duration_sec": null,
-      "license": "CC BY-SA 2.0",
-      "summary": "<p>The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time)\n</p><p><br>\nReminders/Disclaimers\n</p><p>I am not interested in telling other people what to ea"
-    },
-    {
-      "source": "Wikimedia Commons",
       "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893870560).jpg",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "description_url": "https://commons.wikimedia.org/wiki/File:2018.11.03_Continuous_Glucose_Monitor_14_day,_Washington,_DC_USA_3458_(43893870560).jpg",
       "mime": "image/jpeg",
       "size_bytes": 3179588,
+      "width": 2268,
+      "height": 4032,
+      "duration_sec": null,
+      "license": "CC BY-SA 2.0",
+      "summary": "<p>The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time)\n</p><p><br>\nReminders/Disclaimers\n</p><p>I am not interested in telling other people what to ea"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893887260).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893887260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893887260%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893887260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:2018.11.03_Continuous_Glucose_Monitor_14_day,_Washington,_DC_USA_3458_(43893887260).jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 3179594,
       "width": 2268,
       "height": 4032,
       "duration_sec": null,
@@ -206,28 +206,37 @@
       "source": "YouTube (yt-dlp metadata)",
       "title": "Tacrolimus Drug Interactions🔥 |High Yield Nephrology Board Review!",
       "url": "https://www.youtube.com/watch?v=VvtvV7dRlks",
-      "channel": null,
+      "channel": "Nephro HighYield",
       "duration_sec": 465,
-      "view_count": null,
+      "view_count": 54,
       "thumbnail": "https://i.ytimg.com/vi/VvtvV7dRlks/hqdefault.jpg"
     },
     {
       "source": "YouTube (yt-dlp metadata)",
-      "title": "How Medications Get Absorbed By Your Body",
-      "url": "https://www.youtube.com/watch?v=mH81Q9Dtodc",
-      "channel": null,
-      "duration_sec": 260,
-      "view_count": null,
-      "thumbnail": "https://i.ytimg.com/vi/mH81Q9Dtodc/hqdefault.jpg"
+      "title": "How does St. John's Wort Interact with Drugs? Q and A with Dr. Gurley",
+      "url": "https://www.youtube.com/watch?v=k8-4FJvQe6s",
+      "channel": "NCCIH",
+      "duration_sec": 299,
+      "view_count": 44186,
+      "thumbnail": "https://i.ytimg.com/vi/k8-4FJvQe6s/hqdefault.jpg"
     },
     {
       "source": "YouTube (yt-dlp metadata)",
       "title": "Drug   Drug interactions that are inhibitory in the body",
       "url": "https://www.youtube.com/watch?v=yO3KB1p-rKo",
-      "channel": null,
+      "channel": "Sokoto Pharmacology",
       "duration_sec": 351,
-      "view_count": null,
+      "view_count": 0,
       "thumbnail": "https://i.ytimg.com/vi/yO3KB1p-rKo/hqdefault.jpg"
+    },
+    {
+      "source": "YouTube (yt-dlp metadata)",
+      "title": "Your CGM Is Lying at 3 AM",
+      "url": "https://www.youtube.com/watch?v=YLuXIYBaIOQ",
+      "channel": "SugarMD",
+      "duration_sec": 1301,
+      "view_count": 10210,
+      "thumbnail": "https://i.ytimg.com/vi/YLuXIYBaIOQ/hqdefault.jpg"
     },
     {
       "source": "YouTube (yt-dlp metadata)",
@@ -246,15 +255,6 @@
       "duration_sec": 432,
       "view_count": 8321,
       "thumbnail": "https://i.ytimg.com/vi/e0VoqybVJLw/hqdefault.jpg"
-    },
-    {
-      "source": "YouTube (yt-dlp metadata)",
-      "title": "Your CGM Is Lying at 3 AM",
-      "url": "https://www.youtube.com/watch?v=YLuXIYBaIOQ",
-      "channel": "SugarMD",
-      "duration_sec": 1301,
-      "view_count": 10210,
-      "thumbnail": "https://i.ytimg.com/vi/YLuXIYBaIOQ/hqdefault.jpg"
     },
     {
       "source": "Wikimedia Commons",

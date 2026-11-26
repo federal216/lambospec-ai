@@ -1,7 +1,7 @@
 {
   "system": "lambospec",
   "display_name": "LamboSpec AI",
-  "harvested_at_utc": "2026-11-26T11:06:05.424018+00:00",
+  "harvested_at_utc": "2026-11-26T11:07:24.737179+00:00",
   "counts": {
     "images": 12,
     "audio": 4,
@@ -184,14 +184,14 @@
     },
     {
       "source": "Wikimedia Commons",
-      "title": "Lamborghini Urus S 1X7A6796.jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Lamborghini_Urus_S_1X7A6796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lamborghini_Urus_S_1X7A6796.jpg/960px-Lamborghini_Urus_S_1X7A6796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_S_1X7A6796.jpg",
+      "title": "Lamborghini Urus S 1X7A6798.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Lamborghini_Urus_S_1X7A6798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lamborghini_Urus_S_1X7A6798.jpg/960px-Lamborghini_Urus_S_1X7A6798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_S_1X7A6798.jpg",
       "mime": "image/jpeg",
-      "size_bytes": 7397257,
-      "width": 5000,
-      "height": 2681,
+      "size_bytes": 9220222,
+      "width": 5726,
+      "height": 2988,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Urus S in Böblingen"
@@ -251,21 +251,21 @@
     },
     {
       "source": "YouTube (yt-dlp metadata)",
+      "title": "What It Actually Costs to Own a Supercar for One Year",
+      "url": "https://www.youtube.com/watch?v=vPWxn0itQc8",
+      "channel": "The Price of Luxury",
+      "duration_sec": 845,
+      "view_count": 0,
+      "thumbnail": "https://i.ytimg.com/vi/vPWxn0itQc8/hqdefault.jpg"
+    },
+    {
+      "source": "YouTube (yt-dlp metadata)",
       "title": "2015 Lamborghini LP610-4",
       "url": "https://www.youtube.com/watch?v=ndPUOCn5oso",
       "channel": "Playn Elite Trading ",
       "duration_sec": 20,
       "view_count": 36,
       "thumbnail": "https://i.ytimg.com/vi/ndPUOCn5oso/hqdefault.jpg"
-    },
-    {
-      "source": "YouTube (yt-dlp metadata)",
-      "title": "Everything Wrong With This Abandoned Lamborghini Gallardo!",
-      "url": "https://www.youtube.com/watch?v=0jFNlTmb_gw",
-      "channel": "REPerformance UK",
-      "duration_sec": 3743,
-      "view_count": 109231,
-      "thumbnail": "https://i.ytimg.com/vi/0jFNlTmb_gw/hqdefault.jpg"
     },
     {
       "source": "YouTube (yt-dlp metadata)",
@@ -278,21 +278,21 @@
     },
     {
       "source": "YouTube (yt-dlp metadata)",
-      "title": "Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?",
-      "url": "https://www.youtube.com/watch?v=hCuk-0HKUsE",
-      "channel": "TheCarKraze",
-      "duration_sec": 412,
-      "view_count": 6522,
-      "thumbnail": "https://i.ytimg.com/vi/hCuk-0HKUsE/hqdefault.jpg"
-    },
-    {
-      "source": "YouTube (yt-dlp metadata)",
       "title": "Buy or Bye: 2011–2022 Lamborghini Aventador — 6.5L NA V12 With $20K Clutch Bills!",
       "url": "https://www.youtube.com/watch?v=Z0XOged4Iis",
       "channel": "Buy or Bye ?",
       "duration_sec": 471,
       "view_count": 53,
       "thumbnail": "https://i.ytimg.com/vi/Z0XOged4Iis/hqdefault.jpg"
+    },
+    {
+      "source": "YouTube (yt-dlp metadata)",
+      "title": "Lamborghini Aventador Gearbox Issues! ",
+      "url": "https://www.youtube.com/watch?v=W62gKmVN4cc",
+      "channel": "Race Engine Build ltd",
+      "duration_sec": 247,
+      "view_count": 324,
+      "thumbnail": "https://i.ytimg.com/vi/W62gKmVN4cc/hqdefault.jpg"
     },
     {
       "source": "Wikimedia Commons",
