@@ -1,11 +1,13 @@
 {
-  "working_tree_mb": 25.48,
-  "git_history_mb": 29.36,
-  "multimodal_vault_mb": 1.15,
-  "vault_budget_mb": 100.0,
+  "working_tree_mb": 25.49,
+  "git_history_mb": 30.32,
+  "multimodal_vault_mb": 1.17,
+  "thumbnails_mb": 0.89,
+  "thumbnail_quota_mb": 50.0,
+  "repo_image_cutoff_mb": 80.0,
+  "image_quota_reached_text_only": false,
   "max_image_kb": 120,
   "github_hard_file_limit_mb": 100.0,
-  "github_recommended_repo_limit_mb": 1000.0,
   "top_10_largest_files_mb": [
     {
       "path": "public/lambospec_vip_female_presenter.mp4",

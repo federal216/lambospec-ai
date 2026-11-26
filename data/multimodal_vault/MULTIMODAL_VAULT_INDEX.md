@@ -1,26 +1,24 @@
-# Multimodal Intelligence Vault (Shrunk WebP Images + Transcribed Audio & Video)
+# Multimodal Intelligence Vault (Text Descriptions + 50-100 MB Capped Images + A/V Transcripts)
 
-> **Last Harvested:** `2026-11-26 11:19:50 UTC`  
+> **Last Harvested:** `2026-11-26 11:43:17 UTC`  
 > **Scope:** LamboSpec AI, CabinetScan AI, ChronoSpec AI  
 > **Private Repo Target:** `federal216/lambospec-ai`  
-> **Policy:** Large photos shrunk to `<= 120 KB` WebP; Audio & Video transcribed to text and raw binaries deleted.
+> **Image Cutoff Policy:** WebP (`<= 120 KB`) stops at `thumbnails >= 50.0 MB` or `repo >= 80.0 MB`; after cutoff, only text descriptions are saved.
 
-## 1. Harvested Media & Transcript Summary
+## 1. Harvested Media, Visual Text Descriptions & Transcripts
 
-| AI System | WebP Images (`<=120KB`) | Audio Sources | Videos Indexed | Transcribed / Notes | Transcript Vault |
+| AI System | WebP / Text Desc | Audio | Videos | Transcripts | Text Vaults |
 |---|---:|---:|---:|---:|---|
-| **LamboSpec AI** | 4 / 12 | 8 | 7 | 13 | `data/multimodal_vault/transcripts/lambospec_av_transcripts.md` |
-| **CabinetScan AI** | 4 / 10 | 7 | 8 | 13 | `data/multimodal_vault/transcripts/cabinetscan_av_transcripts.md` |
-| **ChronoSpec AI** | 4 / 11 | 4 | 8 | 8 | `data/multimodal_vault/transcripts/chronospec_av_transcripts.md` |
+| **LamboSpec AI** | 4 / 12 | 8 | 7 | 12 | `descriptions/lambospec_images_descriptions.md` & `transcripts/lambospec_av_transcripts.md` |
+| **CabinetScan AI** | 4 / 10 | 7 | 8 | 12 | `descriptions/cabinetscan_images_descriptions.md` & `transcripts/cabinetscan_av_transcripts.md` |
+| **ChronoSpec AI** | 4 / 11 | 4 | 8 | 9 | `descriptions/chronospec_images_descriptions.md` & `transcripts/chronospec_av_transcripts.md` |
 
-## 2. GitHub Storage & Limits Monitor
+## 2. GitHub Storage & Quota Monitor (50-100 MB Image Cutoff)
 
-- **Working Tree Size:** `25.48 MB`
-- **Git History (`.git`) Size:** `29.36 MB`
-- **Multimodal Vault Size:** `1.15 MB`
-- **Per-Image Cap:** `120 KB` WebP
-- **GitHub Single-File Hard Limit:** `100.0 MiB`
-- **Space Warning Triggered:** `False`
+- **Working Tree Size:** `25.49 MB` (Image cutoff: `80.0 MB`)
+- **Git History (`.git`) Size:** `30.32 MB`
+- **Thumbnails Folder Size:** `0.89 MB` (Quota: `50.0 MB`)
+- **Image Cutoff Reached (Text-Only Active):** `False`
 
 ### Largest Files Currently in Repository
 - `public/lambospec_vip_female_presenter.mp4` — `7.02 MB`
