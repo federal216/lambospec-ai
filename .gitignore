@@ -5,3 +5,6 @@
 __pycache__
 *.pyc
 apply_dual_gateway.py
+
+.vercel
+.vercel
