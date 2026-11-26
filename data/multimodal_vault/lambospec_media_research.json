@@ -1,13 +1,13 @@
 {
   "system": "lambospec",
   "display_name": "LamboSpec AI",
-  "harvested_at_utc": "2026-11-26T11:18:31.596826+00:00",
+  "harvested_at_utc": "2026-11-26T11:33:01.890051+00:00",
   "counts": {
     "images_indexed": 12,
     "images_shrunk_webp": 4,
     "audio_indexed": 8,
     "videos_indexed": 7,
-    "items_with_text_transcript_or_notes": 13
+    "items_with_text_transcript_or_notes": 12
   },
   "images": [
     {
@@ -23,11 +23,10 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Huracán Performante, IAA 2017",
+      "text_description": "Title: Lamborghini Huracan Performante, IAA 2017, Frankfurt (1Y7A2827).jpg | Summary: Lamborghini Huracán Performante, IAA 2017 | Original Resolution: 5760x3840 (image/jpeg) | License: CC BY-SA 4.0",
       "shrunk_webp": {
         "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_01_7437a6f912.webp",
         "bytes": 61462,
-        "width": 800,
-        "height": 533,
         "sha256": "b219b200baa6f0fd40007fad56239af5db16bf42181ac057bdf344152cc574fa"
       }
     },
@@ -44,11 +43,10 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Huracán Tecnica in Böblingen",
+      "text_description": "This image features a blue Lamborghini Huracán Tecnica, identifiable by its distinct angular front bumper design and fixed rear wing. The vehicle is equipped with hexagonal-style dark alloy wheels housing large, yellow-painted high-performance brake calipers. The exterior appears to be in showroom condition, with its aggressive aerodynamic front intake splitters and side air intakes clearly visible.",
       "shrunk_webp": {
         "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_02_51d114599c.webp",
         "bytes": 61618,
-        "width": 800,
-        "height": 339,
         "sha256": "b5113c34ba189c7ec4d16380ae437e703334c4efcb88b2b346f4a057a55cd0de"
       }
     },
@@ -65,11 +63,10 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Huracán Tecnica in Böblingen",
+      "text_description": "Title: Lamborghini Huracán Tecnica 1X7A7432.jpg | Summary: Lamborghini Huracán Tecnica in Böblingen | Original Resolution: 6039x2868 (image/jpeg) | License: CC BY-SA 4.0",
       "shrunk_webp": {
         "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_03_7de4425810.webp",
         "bytes": 73998,
-        "width": 800,
-        "height": 380,
         "sha256": "76a74e37f7f9d24ff1cb1b69be62928237c7ad7f77c846e0aab1f1c9408cc59e"
       }
     },
@@ -86,11 +83,10 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Aventador J, Geneva International Motor Show 2018",
+      "text_description": "Title: Geneva International Motor Show 2018, Le Grand-Saconnex (1X7A1486).jpg | Summary: Lamborghini Aventador J, Geneva International Motor Show 2018 | Original Resolution: 5744x3833 (image/jpeg) | License: CC BY-SA 4.0",
       "shrunk_webp": {
         "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_04_058bb3d151.webp",
         "bytes": 46812,
-        "width": 800,
-        "height": 534,
         "sha256": "81612a0eaa7977932dd4661756ace0a6e43232d0bf313559dd3b6ff62b38525e"
       }
     },
@@ -106,7 +102,8 @@
       "height": 3072,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
-      "summary": "Lamborghini Aventador, Motortreff Bella Italia 2024 at Motorworld Munich"
+      "summary": "Lamborghini Aventador, Motortreff Bella Italia 2024 at Motorworld Munich",
+      "text_description": "Title: Lamborghini Aventador, Motortreff Bella Italia 2024, Munich (P1190389-RR).jpg | Summary: Lamborghini Aventador, Motortreff Bella Italia 2024 at Motorworld Munich | Original Resolution: 4608x3072 (image/jpeg) | License: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -120,7 +117,8 @@
       "height": 3616,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
-      "summary": "Lamborghini Aventador S Roadster"
+      "summary": "Lamborghini Aventador S Roadster",
+      "text_description": "Title: Lamborghini Aventador S Roadster Back IMG 0717.jpg | Summary: Lamborghini Aventador S Roadster | Original Resolution: 5459x3616 (image/jpeg) | License: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -134,7 +132,8 @@
       "height": 1846,
       "duration_sec": null,
       "license": "CC BY 4.0",
-      "summary": "Surface detail of a carbon ceramic brake disc (Lamborghini Gallardo)."
+      "summary": "Surface detail of a carbon ceramic brake disc (Lamborghini Gallardo).",
+      "text_description": "Title: Carbon ceramic brake surface detail 2014 01.jpg | Summary: Surface detail of a carbon ceramic brake disc (Lamborghini Gallardo). | Original Resolution: 2780x1846 (image/jpeg) | License: CC BY 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -148,7 +147,8 @@
       "height": 1704,
       "duration_sec": null,
       "license": "CC BY-SA 3.0",
-      "summary": "The disc brake assembly of a Ferrari F430 Challenge at New Jersey Motorsports Park."
+      "summary": "The disc brake assembly of a Ferrari F430 Challenge at New Jersey Motorsports Park.",
+      "text_description": "This image depicts the front carbon-ceramic brake assembly of a high-performance Ferrari, featuring a large grey multi-piston caliper labeled with the brand name and a cross-drilled rotor secured by a center-lock hub. The wheel well area reveals a performance coilover suspension setup and a dedicated carbon fiber duct intended for brake cooling."
     },
     {
       "source": "Wikimedia Commons",
@@ -162,7 +162,8 @@
       "height": 2592,
       "duration_sec": null,
       "license": "CC BY-SA 2.0",
-      "summary": "Yellow calipers indicate ceramic discs. DSC_0551"
+      "summary": "Yellow calipers indicate ceramic discs. DSC_0551",
+      "text_description": "This image shows the front wheel assembly of a Porsche (not a Lamborghini), featuring a five-spoke \"Turbo\" alloy wheel and a red brake caliper with white Porsche branding. The vehicle is equipped with a ventilated, cross-drilled brake rotor and a 225/40ZR18 Michelin tire."
     },
     {
       "source": "Wikimedia Commons",
@@ -176,7 +177,8 @@
       "height": 2799,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
-      "summary": "Lamborghini Urus Performante in Böblingen"
+      "summary": "Lamborghini Urus Performante in Böblingen",
+      "text_description": "This image displays the rear profile of a yellow Lamborghini Urus, featuring a prominent carbon fiber rear diffuser and quad-exhaust tips. The vehicle is equipped with a high-mounted carbon fiber roof spoiler and a darkened horizontal trim piece across the trunk lid bearing the Lamborghini wordmark. While the rear aesthetic is fully visible, specific details such as the engine bay condition and brake rotor specifications remain hidden from this perspective."
     },
     {
       "source": "Wikimedia Commons",
@@ -190,7 +192,8 @@
       "height": 2624,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
-      "summary": "Lamborghini Urus SE in Böblingen"
+      "summary": "Lamborghini Urus SE in Böblingen",
+      "text_description": "Title: Lamborghini Urus SE DSC 8524.jpg | Summary: Lamborghini Urus SE in Böblingen | Original Resolution: 4637x2624 (image/jpeg) | License: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -204,7 +207,8 @@
       "height": 2681,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
-      "summary": "Lamborghini Urus S in Böblingen"
+      "summary": "Lamborghini Urus S in Böblingen",
+      "text_description": "Title: Lamborghini Urus S 1X7A6796.jpg | Summary: Lamborghini Urus S in Böblingen | Original Resolution: 5000x2681 (image/jpeg) | License: CC BY-SA 4.0"
     }
   ],
   "audio": [
@@ -285,7 +289,7 @@
       "url": "https://www.youtube.com/watch?v=ISYkPu3RC1o",
       "channel": "19Bozzy92",
       "duration_sec": 1013,
-      "view_count": 445931,
+      "view_count": 445940,
       "thumbnail": "https://i.ytimg.com/vi/ISYkPu3RC1o/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -315,8 +319,8 @@
       "duration_sec": 981,
       "view_count": 769,
       "thumbnail": "https://i.ytimg.com/vi/0IDdQ3AF_e0/hqdefault.jpg",
-      "transcript_chars": 8000,
-      "transcript_text": "Before you buy a used Lamborghini, there are a few things beyond just the price and the mileage that you really really need to pay attention to. I dealt with the title delay when I bought mine. I negotiated newer tires into the deal, and I found out that insurance wasn't what I had expected. So today, I'm going to be breaking down eight different things I check for before buying one based on my own experiences and what I would look for the next time I buy my Lambo. Now number one is going to be Carfax and then the seller and the title. So a couple things to unpack there. Obviously, you don't want to get a Lamborghini that has had damage to it, has had accidents to it. Obviously, there's never a 100% chance to confirm that, but if something is is on the Carfax, I would turn away in a heartbeat. That's just some something that I would personally don't deal with and I don't recommend it either. The other thing to consider is going to be things like title. So whenever you buy a used Lambo, you always want to kind of ask to see if we have the title in house. What that means is you want to know if the dealership has the title in their possession because if they don't, then what happens is you cannot get the car until you have the title in hand because you got to do some signing to it or their dealer has to do some signing to it. So a lot of times what would happen is that people who trade their car in, who sell the Lamborghini to the dealer, they forget to give their title or they might lose it. So there's usually like a long two week delay if they have to order like a duplicate one or a brand new one. So that is also another thing that I would pay attention to because at times it could take up to four weeks depending on where you live. But yeah, Carfax another huge thing is that obviously these days we got things like ChatGPT, AI and all that. What I would prefer doing is you download the Carfax, throw it into ChatGPT or whatever AI you want to use and then have it scan it. And then you also want to ask it if there's any red flags or anything you really need to watch out for, what of questions you need to ask based on the Carfax. So, that's what I did with mine, and I think it's pretty important that you should do it with yours whenever the day comes. Number two is going to be a pre-purchase inspection. So, for me, honestly, I didn't do this one because I personally bought my Lambo straight from another Lambo dealership that I've known really really well. So, I had a lot more trust going into it, but I will say that if I was buying a Lambo or any expensive car above 100 grand, I would always do a PPI or a pre-purchase inspection. So, at times it could cost about $500 or so depending on where you're getting it done, but the reason why you want to do this is because it could literally save you thousands. So, there is a little bit of a tradeoff to it, but if you are really really serious on buying the car, you always always always want to do a pre-purchase inspection, especially if you're just buying it from a random place because more likely than not more likely than not the the store that is not really experienced in Lambo are not going to really know what to do, are not going to bother going into it. It's just going to be resold to you enough to get through inspection, stuff like that. So, always get the PPI done. And another benefit to to getting this is because it gives you room for negotiation. So, say for example, you pay 500 bucks to get a PPI done, and then they discover that the brakes are almost gone. Well, now you have ammo in that negotiation letting the dealer know like, hey, the brakes are going to cost me this much to get done. How much are you willing to drop down on the price? So, stuff like that. So, that 's why a PPI is super super important to do. Number three, I always always always check the service history. Now, this could get really tricky because at times you kind of just don't know what to expect, but depending on the Lambo, you always want to kind of get a clear idea as to what the service intervals are going to be like. So, for a Huracán, it kind of divides up into every other year. So, one year it'll just be a minor service which just may just include oil changes and filters, but then every other year is going to be a major service where you got to do brake brake fluid flushes, you've got to do transmission flushes, you've got to get a full inspection done, stuff like that. Before you buy the Lambo, you want to know about these things beforehand. Super important to know because then you know what exactly is going to be coming down the road and I guarantee you that when you have an expensive car like this, you do not want to be surprised. You always want to be prepared for little things to go wrong. Not that they do for my Huracán. The Huracán's been pretty pretty reliable with pretty much everything. So service history is a big one, but yeah, it can be a little bit difficult to figure out the past with this stuff, so it's always good to get your Lambo and then go get it checked out to see what is going to be upcoming. Do your research there to see what is going to be due soon, stuff like that. Another thing you kind of want to check for before you buy it is to see if the vehicle is already PPF'd. So that in itself is probably a $3,000 thing, so if you just want to make sure that the car is PPF'd, I recommend doing full PPF on a really expensive Lambo, but that was one of the first things that I checked for to see if it was already done with the car. And by doing that, it basically saved me $3,000 and and then I don't have to go get it done. So that's basically $3,000 there that I don't have to worry about. Even things like getting windows tinted and all that too. Obviously the charges for getting those two things done is going to be a lot more because it's a Lambo and there is a lot more work involved, but knowing ahead of time whether or not you have to do that can give you some room in your budget to know what exactly is going to be due. And the one quick mention, if you are somebody who is one day working towards getting a Lambo, my zero to Lambo package that is actually linked right down below goes into a bigger picture of what exactly I did to get there. So things like my income streams, what exactly I did in terms of mindsets, my routines, my habits, my investing strategies. A lot of people ask me that almost every single day, so I just threw it all down into a easy readable package that's right right down below, so feel free to to check that out at the end of the video. Point number four is going to be tires and brakes. So this one's pretty big. What's really cool about her cons is that if your Huracán has brakes that are ceramics, carbon ceramics, those will actually last you longer than you think as long as you don't really track your car and then especially if you are somebody who's doing a lot of highway miles. So the cool thing about the carbon ceramics is that they last for a super long time. I personally don't think I'll have to do mine throughout the course of owning the car because it's not due usually until 30 to 40,000 miles and I only drive 2,500 to 5,000 miles on the car every year. So it'll be a long time before I get to that point. And then tires is also a thing I checked for and I'm glad that I did because my rear tires on the car were pretty much on their way out and I did make sure to negotiate brand new tires, alignment into the deal whenever I bought my car. So had I not really checked for that, then a year after owning the car I probably would have had to spend another 5 grand to go get my tires done. So it's also worth checking and asking about the tire about the tire condition because then you have some of the room for leverage there. Number five is going to be things like insurance and a repair cushion in case things go wrong. So one one thing to mention, so things like warranties and all that, m"
+      "transcript_chars": 0,
+      "transcript_text": ""
     },
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",

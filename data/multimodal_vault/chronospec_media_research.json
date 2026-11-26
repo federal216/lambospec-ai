@@ -1,13 +1,13 @@
 {
   "system": "chronospec",
   "display_name": "ChronoSpec AI",
-  "harvested_at_utc": "2026-11-26T11:19:50.376702+00:00",
+  "harvested_at_utc": "2026-11-26T11:43:17.612516+00:00",
   "counts": {
     "images_indexed": 11,
     "images_shrunk_webp": 4,
     "audio_indexed": 4,
     "videos_indexed": 8,
-    "items_with_text_transcript_or_notes": 8
+    "items_with_text_transcript_or_notes": 9
   },
   "images": [
     {
@@ -23,11 +23,10 @@
       "duration_sec": null,
       "license": "Public domain",
       "summary": "Rolex Submariner-Date model 16610, with a water resistance of 300 meters (1000 feet). The model 16610 was produced from the year 1989 to 2010. The Rolex Submariner 16610 was introduced in 1989 as the successor to the 168000. Since 1999 it is fitted with a SuperLuminova dial. Eearlier watches had the Luminova and Tritium dials. Tritium dials can be identified by a 'Swiss-T<25' signature at six o'cl",
+      "text_description": "This Rolex Submariner Date (Ref. 16610) features a stainless steel Oyster case with drilled lug holes, protective crown guards, a screw-down Triplock crown, and a black aluminum bezel insert with silver 60-minute diving scale markings and a luminous zero-marker pearl. The black dial displays applied luminescent geometric hour markers, Mercedes hands, a \"SWISS MADE\" signature at 6 o'clock, four lines of white typography (\"SUBMARINER / 1000ft=300m / SUPERLATIVE CHRONOMETER / OFFICIALLY CERTIFIED\"), and a 3 o'clock date aperture under a magnifying Cyclops lens. Internally, this reference is powered by Rolex’s self-winding Caliber 3135 movement, operating at 28,800 vph with a 48-hour power reserve.",
       "shrunk_webp": {
         "local_path": "data/multimodal_vault/thumbnails/chronospec/chronospec_01_e24ffd0f17.webp",
         "bytes": 39344,
-        "width": 550,
-        "height": 826,
         "sha256": "12adb2c55ab52a709dd3acd3b6aa8ec8f5bfe6df561f69ab1a2879ce21ff7ab7"
       }
     },
@@ -44,11 +43,10 @@
       "duration_sec": null,
       "license": "CC BY-SA 3.0",
       "summary": "Rolex Submariner 300m Chonometer",
+      "text_description": "This close-up of a Rolex Submariner Date features a glossy black dial with applied white-gold hour markers, the standard four-line chronometer text (\"SUBMARINER / 1000ft=300m / SUPERLATIVE CHRONOMETER / OFFICIALLY CERTIFIED\"), and a silver Rolex coronet below the 12 o'clock marker. The sapphire crystal includes a signature 2.5x Cyclops magnifier over the date aperture displaying the number 24 in a serif font. The surrounding unidirectional rotating bezel exhibits white Arabic numerals and minute graduations against a black insert.",
       "shrunk_webp": {
         "local_path": "data/multimodal_vault/thumbnails/chronospec/chronospec_02_6fbcecd727.webp",
         "bytes": 92858,
-        "width": 800,
-        "height": 530,
         "sha256": "25a2b4633d72b32ac18dd55fca5c3dee3115a9a2050a6752e08baedd0d5c77f3"
       }
     },
@@ -65,11 +63,10 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Rolex Submariner reference16610LV and GMT Master II reference 16710.",
+      "text_description": "Title: Rolex Submariner and GMT Master II.jpg | Summary: Rolex Submariner reference16610LV and GMT Master II reference 16710. | Original Resolution: 1905x2540 (image/jpeg) | License: CC BY-SA 4.0",
       "shrunk_webp": {
         "local_path": "data/multimodal_vault/thumbnails/chronospec/chronospec_03_86941ce540.webp",
         "bytes": 120146,
-        "width": 640,
-        "height": 853,
         "sha256": "bf78ff70e57193fb2dce7b207eae8d63b6a55fb47bdf23b831a72349f93ebaa5"
       }
     },
@@ -86,11 +83,10 @@
       "duration_sec": null,
       "license": "CC BY 2.0",
       "summary": "Detailed view on chronograph pushers and crown of a Rolex Daytona, Amsterdam, 2017",
+      "text_description": "Title: Detailed view on chronograph pushers and crown of a Rolex Daytona \"Black and diamonds\" (cropped).jpg | Summary: Detailed view on chronograph pushers and crown of a Rolex Daytona, Amsterdam, 2017 | Original Resolution: 1178x1833 (image/jpeg) | License: CC BY 2.0",
       "shrunk_webp": {
         "local_path": "data/multimodal_vault/thumbnails/chronospec/chronospec_04_918c73bd05.webp",
         "bytes": 97498,
-        "width": 800,
-        "height": 1245,
         "sha256": "573de85cb4239b4d2b5f4209d0e014656acda748ddf75a02f597bc99a441e151"
       }
     },
@@ -106,7 +102,8 @@
       "height": 880,
       "duration_sec": null,
       "license": "CC BY-SA 3.0",
-      "summary": "Daytona 16528 S serial"
+      "summary": "Daytona 16528 S serial",
+      "text_description": "Title: Detailed view on chronograph pushers and crown of wristwatch Rolex Daytona (cropped).jpg | Summary: Daytona 16528 S serial | Original Resolution: 692x880 (image/jpeg) | License: CC BY-SA 3.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -120,7 +117,8 @@
       "height": 640,
       "duration_sec": null,
       "license": "CC BY-SA 3.0",
-      "summary": "Selbst fotografiert"
+      "summary": "Selbst fotografiert",
+      "text_description": "Title: Rolex Daytona Cosmograph.jpg | Summary: Selbst fotografiert | Original Resolution: 480x640 (image/jpeg) | License: CC BY-SA 3.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -134,7 +132,8 @@
       "height": 1440,
       "duration_sec": null,
       "license": "CC0",
-      "summary": "The Rolex caliber 3175 was released in 1988 up until 1999 and used in the GMT-Master 16700. It is, like all recent Rolex calibers, a self-winding mechanical movement, developed by Rolex, incorporating a perpetual rotor. The Rolex caliber 3175 was the last fixed GMT movement that did not have an independently adjustable GMT hand. The free high-resolution photo of watch, hand, clock, repair, movemen"
+      "summary": "The Rolex caliber 3175 was released in 1988 up until 1999 and used in the GMT-Master 16700. It is, like all recent Rolex calibers, a self-winding mechanical movement, developed by Rolex, incorporating a perpetual rotor. The Rolex caliber 3175 was the last fixed GMT movement that did not have an independently adjustable GMT hand. The free high-resolution photo of watch, hand, clock, repair, movemen",
+      "text_description": "The visible mechanical movement displays a caliber inscription of \"3175\" stamped near the base plate, featuring a prominent pink reversing wheel, a balance bridge holding a gold-colored balance wheel, and an automatic rotor with Geneva stripes. The movement is housed inside a stainless steel Oyster-style case fitted with a black rubber case-back gasket and an attached crown assembly on the left."
     },
     {
       "source": "Wikimedia Commons",
@@ -148,7 +147,8 @@
       "height": 1080,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
-      "summary": "Solar Aqua watch with Rolex movement marked RWC"
+      "summary": "Solar Aqua watch with Rolex movement marked RWC",
+      "text_description": "The reference image displays the open case back and interior mechanism of a vintage Oyster Watch Co. wristwatch, bearing the R.W.C. Ltd. hallmark and patent text inside the case lid. The exposed mechanical movement is a 17-jewel Swiss-made manual-wind caliber featuring traditional gear train layout, a golden center escape wheel, and a standard balance assembly with a regulator arm."
     },
     {
       "source": "Wikimedia Commons",
@@ -162,7 +162,8 @@
       "height": 1476,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
-      "summary": "Rolex GMT Master II - 16710"
+      "summary": "Rolex GMT Master II - 16710",
+      "text_description": "Title: Rolex GMT Master II - 16710 in it sitting on top of the box.jpg | Summary: Rolex GMT Master II - 16710 | Original Resolution: 2214x1476 (image/jpeg) | License: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -176,7 +177,8 @@
       "height": 750,
       "duration_sec": null,
       "license": "Public domain",
-      "summary": "GMT-Master II nicknamed “Batman”"
+      "summary": "GMT-Master II nicknamed “Batman”",
+      "text_description": "The watch is a Rolex GMT-Master II, identifiable by its black dial, characteristic Mercedes hands, and the prominent cyclops lens magnifying the date window. It features a distinctive blue and black Cerachrom bezel insert (commonly known as the \"Batman\") with a 24-hour scale. The timepiece is housed in an Oystersteel case with a Triplock crown and is paired with an Oyster bracelet."
     },
     {
       "source": "Wikimedia Commons",
@@ -190,7 +192,8 @@
       "height": 4032,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
-      "summary": "Rolex GMT Master II Pepsi reference 16710 from 1989"
+      "summary": "Rolex GMT Master II Pepsi reference 16710 from 1989",
+      "text_description": "Title: Rolex GMT Master II Pepsi.jpg | Summary: Rolex GMT Master II Pepsi reference 16710 from 1989 | Original Resolution: 3024x4032 (image/jpeg) | License: CC BY-SA 4.0"
     }
   ],
   "audio": [
@@ -228,15 +231,15 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "audio",
-      "id": "ttcHyemgTQU",
-      "title": "Rolex Submariner sweeping hand and cyclops lens X serial",
-      "url": "https://www.youtube.com/watch?v=ttcHyemgTQU",
-      "channel": "StlJimmy",
-      "duration_sec": 25,
-      "view_count": 26010,
-      "thumbnail": "https://i.ytimg.com/vi/ttcHyemgTQU/hqdefault.jpg",
-      "transcript_chars": 0,
-      "transcript_text": ""
+      "id": "huDeNKiThRA",
+      "title": "My Rolex has an issue",
+      "url": "https://www.youtube.com/watch?v=huDeNKiThRA",
+      "channel": "Bruce Williams",
+      "duration_sec": 207,
+      "view_count": 76392,
+      "thumbnail": "https://i.ytimg.com/vi/huDeNKiThRA/hqdefault.jpg",
+      "transcript_chars": 2936,
+      "transcript_text": "my Rolex is in need of some warranty work I've got the GMT master to the discontinued all-black version one one six seven ten Ln I've had it for about a year and you know what actually hambo has kind of had this issue but it seems to be a little bit just a little bit more sticky nowadays and it's not huge but it has to do with the crown and maybe maybe some of you other owners out there have experienced this and feel free to chime in but I've noticed no actually just let me show you when you unthread the crown and it's it's in it's ready to be utilized here you can pop it to the first position and then the second position is supposed to hack the movement and of course when I'm doing it on camera it works perfectly maybe let's wind it a little bit try it again sometimes when you pop it out to the second position really I can't I'm putting some resistance on the crown and it will not come out it's a little bit sticky you know it won't pop out to the last position to hack the movement sometimes I think maybe depending on where see it should be hacked but it's still moving so something's something's wonky with my crown and I don't have to actually adjust the time very often since it's such a accurate watch so you know I don't experience the issue very often but it's a $9,000 watch Rolex is have buttery smooth op operation you're not supposed to have sticky positions you know little things like that I've also noticed that occasionally I hear a higher-pitched tick like if it's close to my ear it's like if that makes sense like it it the pitch changes even though it's still operating at 20:20 eight thousand eight hundred beats per hour so anyways I'm just highlighting the issue for you guys I'm going to be taking it to my authorized dealer where I bought it which is great because I have a full five-year warranty and they'll be able to sort me out hopefully at the store on there with their on-site watchmaker if not they'll have to send it out to Rolex I think my district is Texas but I'm not not entirely sure it's just nice knowing that whatever is the issue it will be completely covered by Rolex is 5-year warranty so that is one reason why I actually like buying these luxury watches no you know as opposed to gray market or use or whatever you I mean you can save a little bit of money but it's nice having the factory warranty in five years you know that's a good amount so that's kind of a worry a worry free thing in my opinion because any watch no matter what it is if it's a Rolex it's an AP if it's a Patek occasionally there'll be issues you know no brand and no watch is perfect so anyways guys I'm just showing you what is wrong with my watch I'm gonna be taking this to the authorized dealer I'll keep you updated if any other gmt master 2 owners out there have had kind of a similar situation please chime in in the comments I'd love to read your experiences and until next time guys take care"
     }
   ],
   "videos": [
@@ -246,9 +249,9 @@
       "id": "oYY0bI_Aiqc",
       "title": "The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane",
       "url": "https://www.youtube.com/watch?v=oYY0bI_Aiqc",
-      "channel": "Wristcheck",
+      "channel": null,
       "duration_sec": 502,
-      "view_count": 3852319,
+      "view_count": null,
       "thumbnail": "https://i.ytimg.com/vi/oYY0bI_Aiqc/hqdefault.jpg",
       "transcript_chars": 8000,
       "transcript_text": "What's up, YouTube? Today, we're going to be looking at the Rolex 126610 LV green bezel Submariner or Starbucks or Sermit. But first, just kidding. Just kidding. We're going to be showing you the five things to look for when it comes to replica Submariners. Let's head over to the watch makaker's bench. So, now that we're at the bench, what's up? The crystal is the first thing you want to look at. the height of the crystal. You can actually see from the side profile of the watch that the crystal is nearly flush with the bezel on the authentic. And on the replica watch, it's about double the amount of height, which it's very minimal on the authentic. But that's definitely one thing you want to look for. And of course, like most people know, right at 6:00 on all Rolex crystals, there is a laser engraved crown. Mostly can't see it with the naked eye, unless you have a black dial, you can very subtly see it. They're trying to replicate on a much higher level so that they can achieve closest quality to the actual Rolex quality. We won't promote this in any way, shape or form, but we do want to educate ourselves and others because these watches do exist. As you can see, the crown is just as good, if not better somehow. So, they have the same manufacturing techniques as Rolex. Since we're already close to the bezel with any rotating bezel, we like to do a bezel ASMR. So, here's that. Let's hear what the authentic sounds like. replica. So, even with the naked ear, you can hear that it's a higher frequency. Subtle differences in the way that the rotation of the bezel feels, but for the most part, I'd say 90% similar to the authentic. There are different factories that make these watches. This particular factory got the type face wrong on the font of the date wheel. this area of the three you can see that there's a significant peak in this particular number three. If you want to scroll to the three for example and just look for that particular point if it is coming from this particular factory which I know has a very high quality and high quantity of watches. The third thing we want to look at is the rehout. By the way, if you don't know what the rehout is, it's the inner ring on the inside of the bezel. It has a crown at 12:00. The word Rolex is repeated all the way until you get to 6:00, which is where you have your serial numbers. The surface finish on the Rehout is extremely subtle. It helps to have a loop in different refractions of light. You can see that Rolex is achieving a very specific surface finish on the Rehout. And I have yet to find a replica that is achieving that exact same surface finish. When the light reflects off of it, you'll see the letters more or less clearly than you would on replica. You can see that the authentic watch, the letters are perfectly in line with the minute indices. Specifically, this X right here on the replica, the X is not perfectly in line with this minute marker. You can investigate the other letters and you'll probably find that not all of them are perfectly centered to the minute indices. It's not as simple as looking at the dial, looking at the font. They are achieving a black lacquer Rolex sub dial better than I've seen in recent years. Videos like this probably fuel their knowledge of what they need to improve. In reality, they're never going to achieve 100% accuracy. The factory is not in Geneva. They don't have Swiss standards. They're trying to make something as close to this quality as they can at the lowest cost that they can do it. Next thing we're going to be looking at is the overall case and bracelet surface finish. The Submariner is very different than the Daytona and the Datejust because it requires lapping polishing. If you look at this 9:00 side of the watch, uh, in this case, there's a special process requiring lapping polishing, which basically determines how flat and how polished your surfaces, and it keeps your edges sharp. If you polish it incorrectly, you won't have sharp edges. It's very noticeable. If you look at the replica, you can see that all of your edges are sharp. They're obviously using uh some form of lapping polishing technique. I would say the overall sharpness of these corners are 90 to 95% accurate. the authentic watch. You're looking at something that is extremely difficult to distinguish as fake just by looking at the external overall cosmetic of the watch. Their time and energy is very noticeable based on the outcome. There's one particular part that is on the clasp. The hook that's on the clasp is soldered. It's the only component that's soldered onto the clasp. If you look at where the hook attaches to the clasp, should be a flawless spot welding surface. Basically, a series of points. It looks perfect. The distance between each point and there's no discoloring because soldering requires a lot of heat. Stainless steel will change color and temper in different uh temperatures. Overall, you have your Rolex stamps, your Swissade stamp. If you look under a microscope and you measure the height of the letters or the thickness of the letters, there will be microns difference between these things. From the standpoint of you going to a dealer and saying, \"Hey, I'm interested in this watch.\" And having it in front of you, every watch is going to be different. I'm sure the font or the logo is totally jacked up on a different replica, but this particular watch basically hits that 90 to 95% mark except for the movement and that's what we're moving on to now. Let's look at the surface finish. You can immediately see there's they are using brass. They are rodium plating the brass. They are using the same surface finish in the same areas. They're even filling in the engraving with gold. Pretty significant difference in the surface quality. It's worth mentioning that the power reserve and the frequency of this movement is identical to the 3235 as well as 98% of the components in this movement. You can take a Rolex component, put it into the fake, and it will most likely fit because they're reverse engineering this movement. But the balance and hair spring, that's always what you want to look for. In all cases, Rolex uses paracchrome blue hair springs. They all have brigade over coils. That means that the hairspring has two planes and the upper coil is very noticeable. The blue paracchrome color is very noticeable. It's much more vibrant. You can see in the replica the blue is very dull. I think they're taking a standard hairspring alloy and somehow coloring it blue. The hairspr is blue really as an homage to the steel blue hair springs that they used to use in watches. Those are very vulnerable to temperature change. So recently in the last few decades they started using an alloy that is much less vulnerable to temperature change. What you want to look for are the inertia weights. This is a freestrong balance. Um again in the Daytona video we dive into a little bit more what that means. If you don't see weights on the balance if you don't see that vibrant blue over coil hairspr then you're not looking at Rolex components. Hopefully with those five things you've learned a little bit about maybe authentic Rolex uh but definitely about this particular replica. one of the best that I've seen. There is a 1166 610 black bezel version of them. It's the previous reference that we'll be doing in a future video. I think that's the best that I've seen. Honestly, these watches on the street in authorized dealers and boutiques, no one will be able to call these out based on the quality that they're achieving now. So, if you want to be able to identify them, you really have to look for the details. And that's what we're trying to provide you with here. And of course, always check your box and papers. If you want to see more on that, you can click on this link which takes you to our Daytona replica review video where we talk in-depth about the box and paper authentication process. So, we hope you learn"
@@ -259,9 +262,9 @@
       "id": "WFNSatG8Avo",
       "title": "Real vs Fake Rolex Submariner: Don’t Get Scammed!",
       "url": "https://www.youtube.com/watch?v=WFNSatG8Avo",
-      "channel": "Broke Watch Fanatic",
+      "channel": null,
       "duration_sec": 470,
-      "view_count": 18209,
+      "view_count": null,
       "thumbnail": "https://i.ytimg.com/vi/WFNSatG8Avo/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -272,9 +275,9 @@
       "id": "kSRIQnOs6jM",
       "title": "$600 Super Clone vs. Rolex Submariner Date  - How to spot a fake Rolex Watch 2025",
       "url": "https://www.youtube.com/watch?v=kSRIQnOs6jM",
-      "channel": "TheDubaiExpat",
+      "channel": null,
       "duration_sec": 1939,
-      "view_count": 867822,
+      "view_count": null,
       "thumbnail": "https://i.ytimg.com/vi/kSRIQnOs6jM/hqdefault.jpg",
       "transcript_chars": 8000,
       "transcript_text": "After receiving a lot of comments saying that the fake watches I've inspected so far were low-grade replicas and that I'd overpaid for them, I decided to take things up a notch. I traveled to Shanghai, China and hunted down what's known as one of the best super clone copies on the fake watch market. After visiting countless stores, I finally bought a so-called clean super clone. A copy of the Rolex Submariner Date reference 116610LN. I paid $600 after a lot of negotiation, which is roughly in line with the prices commonly mentioned in Reddit forums. So, I guess I'm finally on the right track to compare a top-tier super clone against a real Rolex and show you all the differences and how to spot a fake. My goal with this video is to help people avoid falling into the trap of getting scammed with a counterfeit watch. If you ever have doubts about the watch authenticity, I always recommend using a professional authentication service. In this episode, we're taking this super clone to TP Labs in Dubai's Gold and Diamond Park, where they've kindly agreed to do a full inspection and show us every difference compared to a genuine Rolex Submariner 116610LN. So, grab a coffee and get ready for an exciting deep dive into fake versus real. In front of me is the $600 super clone from Shanghai. The fake watches are usually stored in plastic bags with fake boxes and paper sold separately. The watch itself is well protected with rubber guards and stickers. There's a sticker on the front that says clean 3135, supposedly indicating one of the higher-end clone grades. Let's strip it down and remove all the stickers and protectors. [Music] Whoever assembled this watch clearly took care not to scratch or damage anything. Even the back of the lugs was protected before attaching the bracelet. [Music] Everything functions properly. The glide lock extension works smoothly. The bezel action and sound are solid and setting the time feels identical to a genuine Rolex. At first glance, this copy looks very convincing. It would be difficult to spot as a fake in normal real-life conditions. But, let's do a quick test. I'll show you a few short clips and you try to spot the fake. Ready? Let's go. [Music] From the naked eye and without deep knowledge of the genuine product, it's nearly impossible to tell if this watch is real or fake. So, we're heading now to TP Labs, where we'll take the super clone apart and inspect every single difference compared to the genuine Submariner. Hopefully, this helps you stay safe when buying a pre-owned luxury watch and avoid being scammed. Hello, everyone. Now, we will check our two watches, Rolex Submariner, uh fake and original. Great. So, we will unbox this one. The super clone is based on the Rolex Submariner Date reference 116610LN and produced between 2010 and 2020. This model is one of the most copied watches in the world, a true icon and one of the most popular steel sports Rolex watches ever made. For the inspection, we have both watches side by side, the super clone and a genuine Rolex Submariner, and we'll go step by step to show you how you can spot a fake yourself. This one is a Rolex Submariner, stainless steel. Copy? Uh a copy one. This is a replica one. But, it's very look like the same as the original one. For the dimensions, the fake watch is 12.5 mm thick, 5 mm. 44.3 mm in diameter from the case center to the end of the crown. The genuine watch comes at 12.6 mm thickness and is 44.1 mm in diameter, again case center to crown end. So, the dimensions are almost identical and are only off by a smidgen below a millimeter. The fake comes at 148 g with 10 links and the genuine product comes at 151 g with 10 links. Again, a small difference, but it's a subtle clue if you know the exact weight of the original. Bracelet and case. Next, we remove the bracelets from both watches. Interestingly, the bracelet removal tool that works for the genuine Rolex doesn't fit the fake spring bars. A clear difference right there. We had to use a screwdriver instead. >> very easy to remove because this is not totally designed by Rolex. Very hard. Mhm. Because the the measurement of curve fitting and the bracelet is not equally the measurement is not ideal. Very hard. [Music] Very easier. Yes. Very smooth. Great. Now, we can compare. We will compare the the original bracelet and the replica bracelet. Let's start on the spring bar. This one is the this this side is the fake Rolex and the spring bar is a little bit thin. And the edge is a little bit sharp Mhm. compared to the original one. The original one is a little bit fat and you can see the detailed of the item is very very good and equally. Then, if you compare the edge of these two bracelet, the original one and the fake one, you can see a little bit sharp on the fake and smooth on the original one. Mhm. Okay. On the class, the fake one is a little bit large the diameter and the original one is a little bit thin. Okay. The sun blast is the quality is very very bad. The original one is good. Mhm. So, we will compare to the to domain the engraving Mhm. The engraving if you use only a naked eye for sure if you know if you don't have idea you can notice this detail. It's almost the same but if you use a loop or a lens you can notice the good quality engraving and the replica and the fake one. Now let's move to the case. This Rolex has a two two sides the six position and the 12 position. You can see the model of the Rolex on the 12 position. This is a new Rolex so the engraving on the serial number is on the six but on the flange. Mhm. The old one is on the six position on the lower but now he engrave on the flange. So we will compare the model and the engrave. This one is the original Rolex engraving. Mhm. As you can see 116610. Yep. And the fake one is this is a new model but the engraving is not not good and badly badly engraving. It's very not totally deep. Mhm. And you can see the the engraving is a poor quality. Under the microscope we start with the pearl at 12 o'clock. The fake uses lower quality loom that doesn't spread evenly to the edges of the pearl. This part this one is a it's like a sunray finish. Yep. You can see. It's like a they use a sandpaper or polishing polishing machine. The numeral markers look like they've been roughened with sandpaper unlike the fine sandblast that finish of the real one. sandblast Mhm. That's the difference between the fake and the original. The fake is sunrays and this one is sandblast. And you can you can also see the difference on the luminous. The luminous is powder and made by glass the cover of the luminous you can see. Mhm. Now we will proceed to the glass. Now I will show you the the glass engraving on the six position. Okay. This glass is a original one. Mhm. You can see the the perfect engraving. Yes. >> The crown logo is has a very clean engraving. You can see Yes. there's no excess excess uh engraving there. Compared to this fake one. As you can see the fake one has plenty of excess. See these ones? Some part is large some parts is small. Mhm. Wow. The laser engrave crown at 6 o'clock is another giveaway. Rougher finishing wrong spacing between the dots and visible imperfections. You can see the crown logo. Mhm. It's almost perfect. Yep. No excess printing. The lettering is very clear. And also the luminous you can see. It's made from powder. Compared to the fake one. See the the crown logo. It's almost the same the the printing is Rolex but you can see the the detail on the printing on the crown logo and other stuff it's not totally perfect. Then the luminous also the luminous is like a it's like a paint. You can notice if you use a lens or a microscope. It's shiny compared to the original it's like a powder powderized. The dial printing on the genuine Rolex is crisp and smooth while the fake shows uneven edges and small print flaws. The loom on the fake looks more like flat paint whereas the genuine one has a powder texture. Now we will proceed to"

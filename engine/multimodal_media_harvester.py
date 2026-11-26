@@ -2,17 +2,24 @@
 # -*- coding: utf-8 -*-
 """
 multimodal_media_harvester.py
-Autonomous Multimodal (Image, Audio, Video -> Text Transcript) Intelligence Harvester for:
+Autonomous Multimodal (Image -> Text + Capped WebP, Audio/Video -> Text Transcript)
+Intelligence Harvester for:
   - LamboSpec AI (Supercar Pre-Purchase & CCB/ECU Forensics)
   - CabinetScan AI (Clinical Pharmacovigilance, Supplement Clashes & Wearables)
   - ChronoSpec AI (Rolex & Luxury Horology Counterfeit & Acoustic Forensics)
 
-Storage-Optimized Protocol:
-  1. IMAGES: Downloads authentic reference photos and shrinks large images into
-     compact WebP assets (max width 800px, <= 120 KB per file) inside Git.
-  2. AUDIO & VIDEO: Inspects podcasts, Wikimedia A/V, and YouTube videos, extracts
-     full clean spoken transcripts & technical notes into Markdown/JSON, and deletes
-     all temporary/raw audio & video binaries so Git stays ultra-lean.
+Storage & Quota Rules:
+  1. IMAGES (50-100 MB Hard Cutoff):
+     - Shrinks large images to <= 120 KB WebP thumbnails ONLY while total repo
+       working tree < 80 MB AND thumbnail vault < 50 MB.
+     - Once the 50-100 MB cutoff is reached, NO more image binaries are added;
+       ONLY detailed written descriptions of images are saved.
+     - Every image always gets a detailed written description (via Gemini Vision /
+       LLaVA when available, plus Wikimedia metadata) in descriptions/*.md.
+  2. AUDIO & VIDEO (Transcribe -> Delete Binaries):
+     - Extracts YouTube transcripts (--js-runtimes node, with optional local
+       faster-whisper fallback) and Podcast RSS show notes.
+     - Temporary audio/video files are deleted immediately after text extraction.
 """
 
 import hashlib
@@ -23,6 +30,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import time
 import urllib.parse
@@ -42,25 +50,26 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 VAULT_DIR = BASE_DIR / "data" / "multimodal_vault"
 THUMBS_DIR = VAULT_DIR / "thumbnails"
 TRANSCRIPTS_DIR = VAULT_DIR / "transcripts"
-VAULT_DIR.mkdir(parents=True, exist_ok=True)
-THUMBS_DIR.mkdir(parents=True, exist_ok=True)
-TRANSCRIPTS_DIR.mkdir(parents=True, exist_ok=True)
+DESCRIPTIONS_DIR = VAULT_DIR / "descriptions"
+for d in (VAULT_DIR, THUMBS_DIR, TRANSCRIPTS_DIR, DESCRIPTIONS_DIR):
+    d.mkdir(parents=True, exist_ok=True)
 
 HEADERS = {
-    "User-Agent": "Federal216MultimodalVault/3.0 (https://github.com/federal216/lambospec-ai)"
+    "User-Agent": "Federal216MultimodalVault/4.0 (https://github.com/federal216/lambospec-ai)"
 }
 
-# Strict image & repo caps
+# 50-100 MB image cutoff & compression settings
 MAX_IMAGE_WIDTH = 800
-MAX_IMAGE_BYTES = 120 * 1024       # Shrink every stored image to <= 120 KB WebP
+MAX_IMAGE_BYTES = 120 * 1024       # Each WebP thumbnail <= 120 KB
 MAX_IMAGES_PER_SYSTEM = 4
-VAULT_SOFT_BUDGET_MB = 100.0
+THUMB_VAULT_MAX_MB = 50.0          # Stop adding image binaries once thumbnails >= 50 MB
+REPO_IMAGE_CUTOFF_MB = 80.0        # Stop adding image binaries once repo >= 80 MB (50-100 MB guard)
 GITHUB_HARD_FILE_LIMIT_MB = 100.0
-GITHUB_RECOMMENDED_REPO_MB = 1000.0
 
 SYSTEM_TARGETS = {
     "lambospec": {
         "display_name": "LamboSpec AI",
+        "vision_focus": "Lamborghini model, exterior/brake rotor/engine bay condition, visible aero or options",
         "image_queries": [
             "Lamborghini Huracan",
             "Lamborghini Aventador",
@@ -83,6 +92,7 @@ SYSTEM_TARGETS = {
     },
     "cabinetscan": {
         "display_name": "CabinetScan AI",
+        "vision_focus": "supplement or medication bottle/device details, active ingredients, dosage labels, and packaging",
         "image_queries": [
             "Vitamin D3 supplement bottle",
             "Magnesium supplement capsules",
@@ -104,6 +114,7 @@ SYSTEM_TARGETS = {
     },
     "chronospec": {
         "display_name": "ChronoSpec AI",
+        "vision_focus": "Rolex reference, dial typography, bezel markings, cyclops, case/pushers, and movement caliber details",
         "image_queries": [
             "Rolex Submariner",
             "Rolex Daytona",
@@ -197,65 +208,106 @@ def query_wikimedia_media(search_query: str, filetype=None, limit: int = 4):
     return items
 
 
-def shrink_and_save_webp(item: dict, sys_key: str, index_num: int):
-    """Downloads image (preferring pre-scaled thumburl) and shrinks to <= 120 KB WebP."""
-    if not HAS_PIL:
-        return None
+def describe_image_text(img_path: Path, item: dict, focus: str) -> str:
+    """Produces a detailed text description of an image (via Orkestra Vision AI if available, else metadata)."""
+    analyzer = Path(r"C:\orkestra\vision_audio_analyzer.py")
+    if analyzer.exists() and img_path and img_path.exists():
+        prompt = (
+            f"Concisely describe the technical visual details in this reference image "
+            f"(focus: {focus}) in 2-3 factual sentences."
+        )
+        try:
+            res = subprocess.run(
+                [sys.executable, str(analyzer), str(img_path), "--prompt", prompt],
+                capture_output=True, text=True, timeout=30, encoding="utf-8", errors="replace"
+            )
+            if res.returncode == 0 and res.stdout.strip():
+                return res.stdout.strip()
+        except Exception:
+            pass
+    parts = [f"Title: {item.get('title', 'Unknown')}"]
+    if item.get("summary"):
+        parts.append(f"Summary: {item['summary']}")
+    if item.get("width") and item.get("height"):
+        parts.append(f"Original Resolution: {item['width']}x{item['height']} ({item.get('mime', 'image')})")
+    if item.get("license"):
+        parts.append(f"License: {item['license']}")
+    return " | ".join(parts)
+
+
+def process_image_with_quota(item: dict, sys_key: str, index_num: int, focus: str, allow_binary: bool):
+    """
+    If within 50-100 MB image quota: shrinks image to <=120KB WebP and describes it in text.
+    If over quota (or binary disabled): inspects temporarily in memory/tmp, writes text description,
+    and deletes the image binary immediately.
+    """
     dl_url = item.get("thumb_url") or item.get("url")
     if not dl_url:
-        return None
+        return None, describe_image_text(None, item, focus)
 
     sys_dir = THUMBS_DIR / sys_key
-    sys_dir.mkdir(parents=True, exist_ok=True)
     h_short = hashlib.sha256(item["url"].encode("utf-8")).hexdigest()[:10]
     out_path = sys_dir / f"{sys_key}_{index_num:02d}_{h_short}.webp"
 
-    if out_path.exists() and out_path.stat().st_size <= MAX_IMAGE_BYTES:
-        return {
-            "local_path": str(out_path.relative_to(BASE_DIR)).replace("\\", "/"),
-            "bytes": out_path.stat().st_size,
-            "sha256": hashlib.sha256(out_path.read_bytes()).hexdigest(),
-        }
+    if allow_binary and HAS_PIL:
+        sys_dir.mkdir(parents=True, exist_ok=True)
+        if out_path.exists() and out_path.stat().st_size <= MAX_IMAGE_BYTES:
+            desc = describe_image_text(out_path, item, focus)
+            return {
+                "local_path": str(out_path.relative_to(BASE_DIR)).replace("\\", "/"),
+                "bytes": out_path.stat().st_size,
+                "sha256": hashlib.sha256(out_path.read_bytes()).hexdigest(),
+            }, desc
 
-    try:
-        raw = http_get_bytes(dl_url, timeout=25, max_bytes=12 * 1024 * 1024)
-        img = Image.open(io.BytesIO(raw)).convert("RGB")
-        width_target = MAX_IMAGE_WIDTH
-        while width_target >= 320:
+        try:
+            raw = http_get_bytes(dl_url, timeout=25, max_bytes=12 * 1024 * 1024)
+            img = Image.open(io.BytesIO(raw)).convert("RGB")
+            width_target = MAX_IMAGE_WIDTH
+            data = b""
             resized = img
-            if img.width > width_target:
-                new_h = int(img.height * (width_target / img.width))
-                resized = img.resize((width_target, max(1, new_h)), Image.Resampling.LANCZOS)
-            for q in (78, 66, 54, 42):
-                buf = io.BytesIO()
-                resized.save(buf, format="WEBP", quality=q, method=6)
-                data = buf.getvalue()
+            while width_target >= 320:
+                resized = img
+                if img.width > width_target:
+                    new_h = int(img.height * (width_target / img.width))
+                    resized = img.resize((width_target, max(1, new_h)), Image.Resampling.LANCZOS)
+                for q in (78, 66, 54, 42):
+                    buf = io.BytesIO()
+                    resized.save(buf, format="WEBP", quality=q, method=6)
+                    data = buf.getvalue()
+                    if len(data) <= MAX_IMAGE_BYTES:
+                        break
                 if len(data) <= MAX_IMAGE_BYTES:
-                    out_path.write_bytes(data)
-                    return {
-                        "local_path": str(out_path.relative_to(BASE_DIR)).replace("\\", "/"),
-                        "bytes": len(data),
-                        "width": resized.width,
-                        "height": resized.height,
-                        "sha256": hashlib.sha256(data).hexdigest(),
-                    }
-            width_target -= 160
-        # Fallback at smallest width/quality
-        out_path.write_bytes(data)
-        return {
-            "local_path": str(out_path.relative_to(BASE_DIR)).replace("\\", "/"),
-            "bytes": len(data),
-            "width": resized.width,
-            "height": resized.height,
-            "sha256": hashlib.sha256(data).hexdigest(),
-        }
-    except Exception as e:
-        print(f"    [!] Image shrink skip ({dl_url[:45]}): {e}")
-    return None
+                    break
+                width_target -= 160
+            out_path.write_bytes(data)
+            saved_info = {
+                "local_path": str(out_path.relative_to(BASE_DIR)).replace("\\", "/"),
+                "bytes": len(data),
+                "width": resized.width,
+                "height": resized.height,
+                "sha256": hashlib.sha256(data).hexdigest(),
+            }
+            desc = describe_image_text(out_path, item, focus)
+            return saved_info, desc
+        except Exception as e:
+            print(f"    [!] Image shrink skip ({dl_url[:45]}): {e}")
+
+    # Text-only mode (after 50-100 MB cutoff or if binary skipped): inspect via tmp & delete
+    if Path(r"C:\orkestra\vision_audio_analyzer.py").exists():
+        try:
+            with tempfile.TemporaryDirectory() as tmpdir:
+                tmp_img = Path(tmpdir) / "inspect.jpg"
+                tmp_img.write_bytes(http_get_bytes(dl_url, timeout=15, max_bytes=4 * 1024 * 1024))
+                desc = describe_image_text(tmp_img, item, focus)
+                tmp_img.unlink(missing_ok=True)
+                return None, desc
+        except Exception:
+            pass
+
+    return None, describe_image_text(None, item, focus)
 
 
 def query_itunes_podcasts_with_notes(search_query: str, limit: int = 3):
-    """Queries Apple Podcasts and parses RSS show notes / transcripts into text."""
     params = urllib.parse.urlencode({
         "term": search_query,
         "media": "podcast",
@@ -275,14 +327,12 @@ def query_itunes_podcasts_with_notes(search_query: str, limit: int = 3):
             if not notes and feed_url:
                 try:
                     if feed_url not in feed_cache:
-                        xml_bytes = http_get_bytes(feed_url, timeout=15, max_bytes=3 * 1024 * 1024)
-                        feed_cache[feed_url] = xml_bytes
+                        feed_cache[feed_url] = http_get_bytes(feed_url, timeout=15, max_bytes=3 * 1024 * 1024)
                     root = ET.fromstring(feed_cache[feed_url])
                     for ep in root.findall(".//item"):
                         ep_title = (ep.findtext("title") or "").strip()
                         if ep_title and (ep_title.lower() == title.lower() or title.lower()[:25] in ep_title.lower()):
-                            desc = ep.findtext("description") or ""
-                            notes = clean_html(desc)[:1500]
+                            notes = clean_html(ep.findtext("description") or "")[:1500]
                             break
                 except Exception:
                     pass
@@ -302,7 +352,6 @@ def query_itunes_podcasts_with_notes(search_query: str, limit: int = 3):
 
 
 def parse_vtt_to_text(vtt_content: str, max_chars: int = 8000) -> str:
-    """Strips WebVTT timestamps/tags and deduplicates rolling captions into clean prose."""
     lines_out = []
     seen_recent = []
     for raw_line in vtt_content.splitlines():
@@ -313,35 +362,25 @@ def parse_vtt_to_text(vtt_content: str, max_chars: int = 8000) -> str:
             continue
         line = re.sub(r"<[^>]+>", "", line)
         line = html.unescape(line).strip()
-        if not line:
-            continue
-        if line in seen_recent:
+        if not line or line in seen_recent:
             continue
         seen_recent.append(line)
         if len(seen_recent) > 4:
             seen_recent.pop(0)
         lines_out.append(line)
-    full = " ".join(lines_out)
-    full = re.sub(r"\s+", " ", full).strip()
+    full = re.sub(r"\s+", " ", " ".join(lines_out)).strip()
     return full[:max_chars]
 
 
 def query_and_transcribe_yt(search_query: str, limit: int = 3, is_audio_focus: bool = False):
-    """
-    1. Searches YouTube via yt-dlp metadata.
-    2. Extracts spoken subtitles/transcripts directly via yt-dlp (--skip-download).
-    3. Cleans & stores transcript text; leaves ZERO video/audio binary files on disk.
-    """
     ytdlp = shutil.which("yt-dlp")
     if not ytdlp:
         return []
 
+    js_args = ["--js-runtimes", "node"] if shutil.which("node") else []
     cmd = [
-        ytdlp,
-        "--dump-single-json",
-        "--flat-playlist",
-        "--no-warnings",
-        "--quiet",
+        ytdlp, *js_args,
+        "--dump-single-json", "--flat-playlist", "--no-warnings", "--quiet",
         f"ytsearch{limit}:{search_query}",
     ]
     items = []
@@ -359,18 +398,11 @@ def query_and_transcribe_yt(search_query: str, limit: int = 3, is_audio_focus: b
                 vid_url = entry.get("url") or f"https://www.youtube.com/watch?v={vid_id}"
                 transcript_text = ""
 
-                # Fetch subtitles/auto-captions WITHOUT keeping any video/audio file
                 sub_cmd = [
-                    ytdlp,
-                    "--write-auto-sub",
-                    "--write-sub",
-                    "--sub-langs", "en.*,en",
-                    "--skip-download",
-                    "--sub-format", "vtt",
-                    "--no-warnings",
-                    "--quiet",
-                    "-o", str(tmp_path / f"{vid_id}.%(ext)s"),
-                    vid_url,
+                    ytdlp, *js_args,
+                    "--write-auto-sub", "--write-sub", "--sub-langs", "en.*,en",
+                    "--skip-download", "--sub-format", "vtt", "--no-warnings", "--quiet",
+                    "-o", str(tmp_path / f"{vid_id}.%(ext)s"), vid_url,
                 ]
                 try:
                     subprocess.run(sub_cmd, capture_output=True, text=True, timeout=25)
@@ -384,7 +416,6 @@ def query_and_transcribe_yt(search_query: str, limit: int = 3, is_audio_focus: b
                 except Exception:
                     pass
 
-                # Ensure zero leftover media files exist in tmp_path
                 for leftover in tmp_path.glob(f"{vid_id}*"):
                     leftover.unlink(missing_ok=True)
 
@@ -409,6 +440,7 @@ def query_and_transcribe_yt(search_query: str, limit: int = 3, is_audio_focus: b
 def measure_repo_storage():
     total_bytes = 0
     vault_bytes = 0
+    thumbs_bytes = 0
     largest_files = []
     for p in BASE_DIR.rglob("*"):
         if not p.is_file():
@@ -419,36 +451,41 @@ def measure_repo_storage():
         total_bytes += sz
         if VAULT_DIR in p.parents:
             vault_bytes += sz
+        if THUMBS_DIR in p.parents:
+            thumbs_bytes += sz
         largest_files.append((sz, str(p.relative_to(BASE_DIR)).replace("\\", "/")))
 
     largest_files.sort(reverse=True)
     git_dir = BASE_DIR / ".git"
     git_bytes = sum(f.stat().st_size for f in git_dir.rglob("*") if f.is_file()) if git_dir.exists() else 0
 
+    working_mb = round(total_bytes / (1024 * 1024), 2)
+    thumbs_mb = round(thumbs_bytes / (1024 * 1024), 2)
+    image_quota_reached = (working_mb >= REPO_IMAGE_CUTOFF_MB) or (thumbs_mb >= THUMB_VAULT_MAX_MB)
+
     return {
-        "working_tree_mb": round(total_bytes / (1024 * 1024), 2),
+        "working_tree_mb": working_mb,
         "git_history_mb": round(git_bytes / (1024 * 1024), 2),
         "multimodal_vault_mb": round(vault_bytes / (1024 * 1024), 2),
-        "vault_budget_mb": VAULT_SOFT_BUDGET_MB,
+        "thumbnails_mb": thumbs_mb,
+        "thumbnail_quota_mb": THUMB_VAULT_MAX_MB,
+        "repo_image_cutoff_mb": REPO_IMAGE_CUTOFF_MB,
+        "image_quota_reached_text_only": image_quota_reached,
         "max_image_kb": MAX_IMAGE_BYTES // 1024,
         "github_hard_file_limit_mb": GITHUB_HARD_FILE_LIMIT_MB,
-        "github_recommended_repo_limit_mb": GITHUB_RECOMMENDED_REPO_MB,
         "top_10_largest_files_mb": [
             {"path": path, "size_mb": round(sz / (1024 * 1024), 2)}
             for sz, path in largest_files[:10]
         ],
-        "space_warning": (total_bytes / (1024 * 1024)) >= REPO_SOFT_BUDGET_MB_VAL(),
+        "space_warning": image_quota_reached,
     }
 
 
-def REPO_SOFT_BUDGET_MB_VAL():
-    return 500.0
+def harvest_system(sys_key: str, cfg: dict, allow_image_binaries: bool):
+    mode_lbl = "WebP+Text" if allow_image_binaries else "TEXT-ONLY (50-100MB Cap Reached)"
+    print(f"\n[*] Harvesting {cfg['display_name']} ({sys_key}) | Image Mode: {mode_lbl}")
 
-
-def harvest_system(sys_key: str, cfg: dict, allow_thumbs: bool = True):
-    print(f"\n[*] Harvesting & Transcribing A/V + Shrinking Images for: {cfg['display_name']} ({sys_key})")
-
-    # 1. IMAGES (shrink large photos -> <= 120 KB WebP)
+    # 1. IMAGES -> Text descriptions (plus <=120KB WebP only while under 50-100 MB cap)
     images = []
     seen_img = set()
     for q in cfg["image_queries"]:
@@ -460,18 +497,37 @@ def harvest_system(sys_key: str, cfg: dict, allow_thumbs: bool = True):
         time.sleep(0.3)
 
     shrunk_count = 0
-    if allow_thumbs:
-        for item in images:
-            if shrunk_count >= MAX_IMAGES_PER_SYSTEM:
-                break
-            mime = (item.get("mime") or "").lower()
-            if mime in ("image/jpeg", "image/png", "image/webp"):
-                saved = shrink_and_save_webp(item, sys_key, shrunk_count + 1)
-                if saved:
-                    item["shrunk_webp"] = saved
-                    shrunk_count += 1
+    desc_lines = [
+        f"# {cfg['display_name']} — Visual Reference Text Descriptions",
+        "",
+        f"> **Harvested (UTC):** `{datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')}`  ",
+        f"> **Binary Image Storage Mode:** `{'Capped WebP (<=120KB) + Text' if allow_image_binaries else 'Text-Only (50-100 MB cap reached)'}`",
+        "",
+    ]
 
-    # 2. AUDIO (Wikimedia metadata + Podcast RSS notes + YouTube spoken transcripts)
+    for idx, item in enumerate(images, 1):
+        mime = (item.get("mime") or "").lower()
+        store_bin = allow_image_binaries and (shrunk_count < MAX_IMAGES_PER_SYSTEM) and mime in ("image/jpeg", "image/png", "image/webp")
+        saved_info, text_desc = process_image_with_quota(
+            item, sys_key, shrunk_count + 1, cfg["vision_focus"], allow_binary=store_bin
+        )
+        item["text_description"] = text_desc
+        if saved_info:
+            item["shrunk_webp"] = saved_info
+            shrunk_count += 1
+
+        desc_lines.append(f"## {idx}. {item.get('title', 'Untitled Image')}")
+        desc_lines.append(f"- **URL:** {item.get('url')}")
+        if saved_info:
+            desc_lines.append(f"- **Local Shrunk WebP:** `{saved_info['local_path']}` ({round(saved_info['bytes']/1024, 1)} KB)")
+        else:
+            desc_lines.append("- **Binary Stored:** No (Text-only description kept)")
+        desc_lines.append(f"- **Visual Description:** {text_desc}")
+        desc_lines.append("")
+
+    (DESCRIPTIONS_DIR / f"{sys_key}_images_descriptions.md").write_text("\n".join(desc_lines), encoding="utf-8")
+
+    # 2. AUDIO -> Transcripts & Notes
     audio = []
     for aq in cfg["audio_queries"]:
         if aq["type"] == "commons_audio":
@@ -482,14 +538,13 @@ def harvest_system(sys_key: str, cfg: dict, allow_thumbs: bool = True):
             audio.extend(query_and_transcribe_yt(aq["query"], limit=2, is_audio_focus=True))
         time.sleep(0.3)
 
-    # 3. VIDEO (YouTube transcript extraction + Wikimedia video metadata, ZERO heavy video binaries stored)
+    # 3. VIDEO -> Transcripts & Metadata (ZERO video binaries stored)
     videos = []
     for vq in cfg["video_queries"]:
         videos.extend(query_and_transcribe_yt(vq, limit=3, is_audio_focus=False))
     for cvq in cfg.get("commons_video_queries", []):
         videos.extend(query_wikimedia_media(cvq, filetype="video", limit=2))
 
-    # Write clean Markdown transcript vault per system
     md_lines = [
         f"# {cfg['display_name']} — Audio & Video Transcripts Vault",
         "",
@@ -516,8 +571,7 @@ def harvest_system(sys_key: str, cfg: dict, allow_thumbs: bool = True):
         md_lines.append("---")
         md_lines.append("")
 
-    transcript_md = TRANSCRIPTS_DIR / f"{sys_key}_av_transcripts.md"
-    transcript_md.write_text("\n".join(md_lines), encoding="utf-8")
+    (TRANSCRIPTS_DIR / f"{sys_key}_av_transcripts.md").write_text("\n".join(md_lines), encoding="utf-8")
 
     payload = {
         "system": sys_key,
@@ -539,7 +593,7 @@ def harvest_system(sys_key: str, cfg: dict, allow_thumbs: bool = True):
     out_json.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     print(
         f"    [+] {cfg['display_name']}: "
-        f"Images {shrunk_count}/{len(images)} WebP (<=120KB) | Audio {len(audio)} | Videos {len(videos)} | Transcripts/Notes {transcribed_count}"
+        f"Images {shrunk_count} WebP + {len(images)} Text Desc | Audio {len(audio)} | Videos {len(videos)} | Transcripts {transcribed_count}"
     )
     return payload
 
@@ -547,16 +601,16 @@ def harvest_system(sys_key: str, cfg: dict, allow_thumbs: bool = True):
 def write_summary_reports(results: dict, storage: dict):
     now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
     lines = [
-        "# Multimodal Intelligence Vault (Shrunk WebP Images + Transcribed Audio & Video)",
+        "# Multimodal Intelligence Vault (Text Descriptions + 50-100 MB Capped Images + A/V Transcripts)",
         "",
         f"> **Last Harvested:** `{now_str}`  ",
         "> **Scope:** LamboSpec AI, CabinetScan AI, ChronoSpec AI  ",
         "> **Private Repo Target:** `federal216/lambospec-ai`  ",
-        "> **Policy:** Large photos shrunk to `<= 120 KB` WebP; Audio & Video transcribed to text and raw binaries deleted.",
+        f"> **Image Cutoff Policy:** WebP (`<= {storage['max_image_kb']} KB`) stops at `thumbnails >= {storage['thumbnail_quota_mb']} MB` or `repo >= {storage['repo_image_cutoff_mb']} MB`; after cutoff, only text descriptions are saved.",
         "",
-        "## 1. Harvested Media & Transcript Summary",
+        "## 1. Harvested Media, Visual Text Descriptions & Transcripts",
         "",
-        "| AI System | WebP Images (`<=120KB`) | Audio Sources | Videos Indexed | Transcribed / Notes | Transcript Vault |",
+        "| AI System | WebP / Text Desc | Audio | Videos | Transcripts | Text Vaults |",
         "|---|---:|---:|---:|---:|---|",
     ]
     for k, r in results.items():
@@ -565,19 +619,17 @@ def write_summary_reports(results: dict, storage: dict):
             f"| **{r['display_name']}** | {c['images_shrunk_webp']} / {c['images_indexed']} | "
             f"{c['audio_indexed']} | {c['videos_indexed']} | "
             f"{c['items_with_text_transcript_or_notes']} | "
-            f"`data/multimodal_vault/transcripts/{k}_av_transcripts.md` |"
+            f"`descriptions/{k}_images_descriptions.md` & `transcripts/{k}_av_transcripts.md` |"
         )
 
     lines.extend([
         "",
-        "## 2. GitHub Storage & Limits Monitor",
+        "## 2. GitHub Storage & Quota Monitor (50-100 MB Image Cutoff)",
         "",
-        f"- **Working Tree Size:** `{storage['working_tree_mb']} MB`",
+        f"- **Working Tree Size:** `{storage['working_tree_mb']} MB` (Image cutoff: `{storage['repo_image_cutoff_mb']} MB`)",
         f"- **Git History (`.git`) Size:** `{storage['git_history_mb']} MB`",
-        f"- **Multimodal Vault Size:** `{storage['multimodal_vault_mb']} MB`",
-        f"- **Per-Image Cap:** `{storage['max_image_kb']} KB` WebP",
-        f"- **GitHub Single-File Hard Limit:** `{storage['github_hard_file_limit_mb']} MiB`",
-        f"- **Space Warning Triggered:** `{storage['space_warning']}`",
+        f"- **Thumbnails Folder Size:** `{storage['thumbnails_mb']} MB` (Quota: `{storage['thumbnail_quota_mb']} MB`)",
+        f"- **Image Cutoff Reached (Text-Only Active):** `{storage['image_quota_reached_text_only']}`",
         "",
         "### Largest Files Currently in Repository",
     ])
@@ -590,22 +642,24 @@ def write_summary_reports(results: dict, storage: dict):
 
 def main():
     print("=" * 75)
-    print("  MULTIMODAL TRANSCRIPTION + IMAGE-SHRINK HARVESTER")
+    print("  MULTIMODAL TRANSCRIPTION + TEXT-DESCRIPTION + 50-100MB IMAGE GUARD")
     print("  Targets: LamboSpec AI | CabinetScan AI | ChronoSpec AI")
     print("=" * 75)
 
     pre_storage = measure_repo_storage()
-    allow_thumbs = pre_storage["multimodal_vault_mb"] < VAULT_SOFT_BUDGET_MB
+    allow_img_bin = not pre_storage["image_quota_reached_text_only"]
+    if not allow_img_bin:
+        print(f"[!] Image cutoff reached (Repo {pre_storage['working_tree_mb']} MB / Thumbs {pre_storage['thumbnails_mb']} MB). Switching to TEXT-ONLY image descriptions!")
 
     results = {}
     for sys_key, cfg in SYSTEM_TARGETS.items():
-        results[sys_key] = harvest_system(sys_key, cfg, allow_thumbs=allow_thumbs)
+        results[sys_key] = harvest_system(sys_key, cfg, allow_image_binaries=allow_img_bin)
 
     post_storage = measure_repo_storage()
     write_summary_reports(results, post_storage)
 
     print("\n" + "=" * 75)
-    print(f"[✓] Complete! Working tree: {post_storage['working_tree_mb']} MB | .git: {post_storage['git_history_mb']} MB | Vault: {post_storage['multimodal_vault_mb']} MB")
+    print(f"[✓] Complete! Working tree: {post_storage['working_tree_mb']} MB | .git: {post_storage['git_history_mb']} MB | Thumbs: {post_storage['thumbnails_mb']} MB")
     print("=" * 75)
 
 
