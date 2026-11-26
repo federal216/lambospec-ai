@@ -1,17 +1,17 @@
 # ChronoSpec AI — Visual Reference Text Descriptions
 
-> **Harvested (UTC):** `2026-11-26 11:37:05 UTC`  
+> **Harvested (UTC):** `2026-11-26 12:03:30 UTC`  
 > **Binary Image Storage Mode:** `Capped WebP (<=120KB) + Text`
 
 ## 1. Rolex-Submariner.jpg
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/c/cd/Rolex-Submariner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Local Shrunk WebP:** `data/multimodal_vault/thumbnails/chronospec/chronospec_01_e24ffd0f17.webp` (38.4 KB)
-- **Visual Description:** This Rolex Submariner Date (Ref. 16610) features a stainless steel Oyster case with drilled lug holes, protective crown guards, a screw-down Triplock crown, and a black aluminum bezel insert with silver 60-minute diving scale markings and a luminous zero-marker pearl. The black dial displays applied luminescent geometric hour markers, Mercedes hands, a "SWISS MADE" signature at 6 o'clock, four lines of white typography ("SUBMARINER / 1000ft=300m / SUPERLATIVE CHRONOMETER / OFFICIALLY CERTIFIED"), and a 3 o'clock date aperture under a magnifying Cyclops lens. Internally, this reference is powered by Rolex’s self-winding Caliber 3135 movement, operating at 28,800 vph with a 48-hour power reserve.
+- **Visual Description:** Title: Rolex-Submariner.jpg | Summary: Rolex Submariner-Date model 16610, with a water resistance of 300 meters (1000 feet). The model 16610 was produced from the year 1989 to 2010. The Rolex Submariner 16610 was introduced in 1989 as the successor to the 168000. Since 1999 it is fitted with a SuperLuminova dial. Eearlier watches had the Luminova and Tritium dials. Tritium dials can be identified by a 'Swiss-T<25' signature at six o'cl | Original Resolution: 550x826 (image/jpeg) | License: Public domain
 
 ## 2. Rolex Submariner 300m Chonometer.jpg
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/0/04/Rolex_Submariner_300m_Chonometer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Local Shrunk WebP:** `data/multimodal_vault/thumbnails/chronospec/chronospec_02_6fbcecd727.webp` (90.7 KB)
-- **Visual Description:** This close-up of a Rolex Submariner Date features a glossy black dial with applied white-gold hour markers, the standard four-line chronometer text ("SUBMARINER / 1000ft=300m / SUPERLATIVE CHRONOMETER / OFFICIALLY CERTIFIED"), and a silver Rolex coronet below the 12 o'clock marker. The sapphire crystal includes a signature 2.5x Cyclops magnifier over the date aperture displaying the number 24 in a serif font. The surrounding unidirectional rotating bezel exhibits white Arabic numerals and minute graduations against a black insert.
+- **Visual Description:** Title: Rolex Submariner 300m Chonometer.jpg | Summary: Rolex Submariner 300m Chonometer | Original Resolution: 1134x753 (image/jpeg) | License: CC BY-SA 3.0
 
 ## 3. Rolex Submariner and GMT Master II.jpg
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/1/11/Rolex_Submariner_and_GMT_Master_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -36,12 +36,12 @@
 ## 7. Mechanics movement feinmechanik wrist watch clock automatic gmt master gmt-932709.jpg!d.jpg
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/6/6f/Mechanics_movement_feinmechanik_wrist_watch_clock_automatic_gmt_master_gmt-932709.jpg%21d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Binary Stored:** No (Text-only description kept)
-- **Visual Description:** The visible mechanical movement displays a caliber inscription of "3175" stamped near the base plate, featuring a prominent pink reversing wheel, a balance bridge holding a gold-colored balance wheel, and an automatic rotor with Geneva stripes. The movement is housed inside a stainless steel Oyster-style case fitted with a black rubber case-back gasket and an attached crown assembly on the left.
+- **Visual Description:** Title: Mechanics movement feinmechanik wrist watch clock automatic gmt master gmt-932709.jpg!d.jpg | Summary: The Rolex caliber 3175 was released in 1988 up until 1999 and used in the GMT-Master 16700. It is, like all recent Rolex calibers, a self-winding mechanical movement, developed by Rolex, incorporating a perpetual rotor. The Rolex caliber 3175 was the last fixed GMT movement that did not have an independently adjustable GMT hand. The free high-resolution photo of watch, hand, clock, repair, movemen | Original Resolution: 1920x1440 (image/jpeg) | License: CC0
 
 ## 8. Rolex Caliber 59 FHF30.jpg
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/c/cf/Rolex_Caliber_59_FHF30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Binary Stored:** No (Text-only description kept)
-- **Visual Description:** The reference image displays the open case back and interior mechanism of a vintage Oyster Watch Co. wristwatch, bearing the R.W.C. Ltd. hallmark and patent text inside the case lid. The exposed mechanical movement is a 17-jewel Swiss-made manual-wind caliber featuring traditional gear train layout, a golden center escape wheel, and a standard balance assembly with a regulator arm.
+- **Visual Description:** Title: Rolex Caliber 59 FHF30.jpg | Summary: Solar Aqua watch with Rolex movement marked RWC | Original Resolution: 1232x1080 (image/jpeg) | License: CC BY-SA 4.0
 
 ## 9. Rolex GMT Master II - 16710 in it sitting on top of the box.jpg
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/5/5d/Rolex_GMT_Master_II_-_16710_in_it_sitting_on_top_of_the_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -51,7 +51,7 @@
 ## 10. Rolex GMT Master II 116710BLNR Batman.jpg
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/3/3e/Rolex_GMT_Master_II_116710BLNR_Batman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Binary Stored:** No (Text-only description kept)
-- **Visual Description:** The watch is a Rolex GMT-Master II, identifiable by its black dial, characteristic Mercedes hands, and the prominent cyclops lens magnifying the date window. It features a distinctive blue and black Cerachrom bezel insert (commonly known as the "Batman") with a 24-hour scale. The timepiece is housed in an Oystersteel case with a Triplock crown and is paired with an Oyster bracelet.
+- **Visual Description:** Title: Rolex GMT Master II 116710BLNR Batman.jpg | Summary: GMT-Master II nicknamed “Batman” | Original Resolution: 750x750 (image/jpeg) | License: Public domain
 
 ## 11. Rolex GMT Master II Pepsi.jpg
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/6/6c/Rolex_GMT_Master_II_Pepsi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original

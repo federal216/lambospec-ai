@@ -1,7 +1,7 @@
 {
-  "working_tree_mb": 25.49,
-  "git_history_mb": 30.32,
-  "multimodal_vault_mb": 1.17,
+  "working_tree_mb": 25.4,
+  "git_history_mb": 16.4,
+  "multimodal_vault_mb": 1.02,
   "thumbnails_mb": 0.89,
   "thumbnail_quota_mb": 50.0,
   "repo_image_cutoff_mb": 80.0,
@@ -43,7 +43,7 @@
     },
     {
       "path": "public/index.html",
-      "size_mb": 0.19
+      "size_mb": 0.18
     },
     {
       "path": "whop_cabinetscan_cover.jpg",

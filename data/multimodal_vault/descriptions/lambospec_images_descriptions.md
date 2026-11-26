@@ -1,6 +1,6 @@
 # LamboSpec AI — Visual Reference Text Descriptions
 
-> **Harvested (UTC):** `2026-11-26 11:25:30 UTC`  
+> **Harvested (UTC):** `2026-11-26 12:02:55 UTC`  
 > **Binary Image Storage Mode:** `Capped WebP (<=120KB) + Text`
 
 ## 1. Lamborghini Huracan Performante, IAA 2017, Frankfurt (1Y7A2827).jpg
@@ -11,7 +11,7 @@
 ## 2. Lamborghini Huracán Tecnica 1X7A7430.jpg
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/6/61/Lamborghini_Hurac%C3%A1n_Tecnica_1X7A7430.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Local Shrunk WebP:** `data/multimodal_vault/thumbnails/lambospec/lambospec_02_51d114599c.webp` (60.2 KB)
-- **Visual Description:** This image features a blue Lamborghini Huracán Tecnica, identifiable by its distinct angular front bumper design and fixed rear wing. The vehicle is equipped with hexagonal-style dark alloy wheels housing large, yellow-painted high-performance brake calipers. The exterior appears to be in showroom condition, with its aggressive aerodynamic front intake splitters and side air intakes clearly visible.
+- **Visual Description:** Title: Lamborghini Huracán Tecnica 1X7A7430.jpg | Summary: Lamborghini Huracán Tecnica in Böblingen | Original Resolution: 5478x2323 (image/jpeg) | License: CC BY-SA 4.0
 
 ## 3. Lamborghini Huracán Tecnica 1X7A7432.jpg
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/3/3e/Lamborghini_Hurac%C3%A1n_Tecnica_1X7A7432.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -41,17 +41,17 @@
 ## 8. Ferrari F430 Challenge Brake.JPG
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/6/6b/Ferrari_F430_Challenge_Brake.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Binary Stored:** No (Text-only description kept)
-- **Visual Description:** This image depicts the front carbon-ceramic brake assembly of a high-performance Ferrari, featuring a large grey multi-piston caliper labeled with the brand name and a cross-drilled rotor secured by a center-lock hub. The wheel well area reveals a performance coilover suspension setup and a dedicated carbon fiber duct intended for brake cooling.
+- **Visual Description:** Title: Ferrari F430 Challenge Brake.JPG | Summary: The disc brake assembly of a Ferrari F430 Challenge at New Jersey Motorsports Park. | Original Resolution: 2272x1704 (image/jpeg) | License: CC BY-SA 3.0
 
 ## 9. Wheel, tire and red brake shoe- Red means Carbon disc I believe... (6289321316).jpg
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/c/c9/Wheel%2C_tire_and_red_brake_shoe-_Red_means_Carbon_disc_I_believe..._%286289321316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Binary Stored:** No (Text-only description kept)
-- **Visual Description:** This image shows the front wheel assembly of a Porsche (not a Lamborghini), featuring a five-spoke "Turbo" alloy wheel and a red brake caliper with white Porsche branding. The vehicle is equipped with a ventilated, cross-drilled brake rotor and a 225/40ZR18 Michelin tire.
+- **Visual Description:** Title: Wheel, tire and red brake shoe- Red means Carbon disc I believe... (6289321316).jpg | Summary: Yellow calipers indicate ceramic discs. DSC_0551 | Original Resolution: 3872x2592 (image/jpeg) | License: CC BY-SA 2.0
 
 ## 10. Lamborghini Urus Performante 1X7A6805.jpg
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/0/0a/Lamborghini_Urus_Performante_1X7A6805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Binary Stored:** No (Text-only description kept)
-- **Visual Description:** This image displays the rear profile of a yellow Lamborghini Urus, featuring a prominent carbon fiber rear diffuser and quad-exhaust tips. The vehicle is equipped with a high-mounted carbon fiber roof spoiler and a darkened horizontal trim piece across the trunk lid bearing the Lamborghini wordmark. While the rear aesthetic is fully visible, specific details such as the engine bay condition and brake rotor specifications remain hidden from this perspective.
+- **Visual Description:** Title: Lamborghini Urus Performante 1X7A6805.jpg | Summary: Lamborghini Urus Performante in Böblingen | Original Resolution: 3666x2799 (image/jpeg) | License: CC BY-SA 4.0
 
 ## 11. Lamborghini Urus SE DSC 8524.jpg
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/f/f1/Lamborghini_Urus_SE_DSC_8524.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
