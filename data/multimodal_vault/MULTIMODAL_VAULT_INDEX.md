@@ -1,6 +1,6 @@
 # Multimodal Intelligence Vault (Image, Audio & Video Research)
 
-> **Last Harvested:** `2026-11-26 11:06:33 UTC`  
+> **Last Harvested:** `2026-11-26 11:07:42 UTC`  
 > **Scope:** LamboSpec AI, CabinetScan AI, ChronoSpec AI  
 > **Private Repo Target:** `federal216/lambospec-ai`
 
@@ -14,8 +14,8 @@
 
 ## 2. GitHub Storage & Bandwidth Guard
 
-- **Working Tree Size:** `25.6 MB`
-- **Git History (`.git`) Size:** `28.56 MB`
+- **Working Tree Size:** `25.65 MB`
+- **Git History (`.git`) Size:** `16.6 MB`
 - **Multimodal Vault Size:** `1.28 MB` (Soft cap: `150.0 MB`)
 - **GitHub Single-File Hard Limit:** `100.0 MiB`
 - **GitHub Recommended Repo Limit:** `1000.0 MB` (1 GB)
