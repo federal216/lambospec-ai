@@ -1,11 +1,13 @@
 {
   "system": "lambospec",
   "display_name": "LamboSpec AI",
-  "harvested_at_utc": "2026-11-26T11:07:24.737179+00:00",
+  "harvested_at_utc": "2026-11-26T11:18:31.596826+00:00",
   "counts": {
-    "images": 12,
-    "audio": 4,
-    "videos": 9
+    "images_indexed": 12,
+    "images_shrunk_webp": 4,
+    "audio_indexed": 8,
+    "videos_indexed": 7,
+    "items_with_text_transcript_or_notes": 13
   },
   "images": [
     {
@@ -15,16 +17,18 @@
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Lamborghini_Huracan_Performante%2C_IAA_2017%2C_Frankfurt_%281Y7A2827%29.jpg/960px-Lamborghini_Huracan_Performante%2C_IAA_2017%2C_Frankfurt_%281Y7A2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Performante,_IAA_2017,_Frankfurt_(1Y7A2827).jpg",
       "mime": "image/jpeg",
-      "size_bytes": 9158966,
+      "original_size_bytes": 9158966,
       "width": 5760,
       "height": 3840,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Huracán Performante, IAA 2017",
-      "cached_thumbnail": {
-        "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_01_3ce8f17eae.webp",
-        "bytes": 44380,
-        "sha256": "6ccbf89b798ffb6842dcc2c118789895b2c90d9da0e6b19516996d40d9ab12a1"
+      "shrunk_webp": {
+        "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_01_7437a6f912.webp",
+        "bytes": 61462,
+        "width": 800,
+        "height": 533,
+        "sha256": "b219b200baa6f0fd40007fad56239af5db16bf42181ac057bdf344152cc574fa"
       }
     },
     {
@@ -34,16 +38,18 @@
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Lamborghini_Hurac%C3%A1n_Tecnica_1X7A7430.jpg/960px-Lamborghini_Hurac%C3%A1n_Tecnica_1X7A7430.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Tecnica_1X7A7430.jpg",
       "mime": "image/jpeg",
-      "size_bytes": 8892369,
+      "original_size_bytes": 8892369,
       "width": 5478,
       "height": 2323,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Huracán Tecnica in Böblingen",
-      "cached_thumbnail": {
-        "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_02_ef3369074e.webp",
-        "bytes": 40044,
-        "sha256": "9e7f1bdff9a5ef488b720b76a332623447bff58028a2f95e9004b2f90a5c0ddc"
+      "shrunk_webp": {
+        "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_02_51d114599c.webp",
+        "bytes": 61618,
+        "width": 800,
+        "height": 339,
+        "sha256": "b5113c34ba189c7ec4d16380ae437e703334c4efcb88b2b346f4a057a55cd0de"
       }
     },
     {
@@ -53,16 +59,18 @@
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Lamborghini_Hurac%C3%A1n_Tecnica_1X7A7432.jpg/960px-Lamborghini_Hurac%C3%A1n_Tecnica_1X7A7432.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Tecnica_1X7A7432.jpg",
       "mime": "image/jpeg",
-      "size_bytes": 12020137,
+      "original_size_bytes": 12020137,
       "width": 6039,
       "height": 2868,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Huracán Tecnica in Böblingen",
-      "cached_thumbnail": {
-        "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_03_385fbd486c.webp",
-        "bytes": 47486,
-        "sha256": "035434c0c3972cd074050335ddfb822b06d58de5f1d46ee5d08dd35810e7a881"
+      "shrunk_webp": {
+        "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_03_7de4425810.webp",
+        "bytes": 73998,
+        "width": 800,
+        "height": 380,
+        "sha256": "76a74e37f7f9d24ff1cb1b69be62928237c7ad7f77c846e0aab1f1c9408cc59e"
       }
     },
     {
@@ -72,16 +80,18 @@
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Geneva_International_Motor_Show_2018%2C_Le_Grand-Saconnex_%281X7A1486%29.jpg/960px-Geneva_International_Motor_Show_2018%2C_Le_Grand-Saconnex_%281X7A1486%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "description_url": "https://commons.wikimedia.org/wiki/File:Geneva_International_Motor_Show_2018,_Le_Grand-Saconnex_(1X7A1486).jpg",
       "mime": "image/jpeg",
-      "size_bytes": 8155454,
+      "original_size_bytes": 8155454,
       "width": 5744,
       "height": 3833,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Aventador J, Geneva International Motor Show 2018",
-      "cached_thumbnail": {
-        "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_04_227f7e9403.webp",
-        "bytes": 33004,
-        "sha256": "4c8fb100e35b92eb934f2bc0725798a700490512e758463100393d6a07ef6f0a"
+      "shrunk_webp": {
+        "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_04_058bb3d151.webp",
+        "bytes": 46812,
+        "width": 800,
+        "height": 534,
+        "sha256": "81612a0eaa7977932dd4661756ace0a6e43232d0bf313559dd3b6ff62b38525e"
       }
     },
     {
@@ -91,12 +101,12 @@
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Lamborghini_Aventador%2C_Motortreff_Bella_Italia_2024%2C_Munich_%28P1190389-RR%29.jpg/960px-Lamborghini_Aventador%2C_Motortreff_Bella_Italia_2024%2C_Munich_%28P1190389-RR%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador,_Motortreff_Bella_Italia_2024,_Munich_(P1190389-RR).jpg",
       "mime": "image/jpeg",
-      "size_bytes": 6408507,
+      "original_size_bytes": 6408507,
       "width": 4608,
       "height": 3072,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
-      "summary": "Lamborghini Aventador, Motortreff Bella Italia 2024 at Motorworld Munich <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Lamborghini_Aventador,_Motortreff_Bella_Italia_2024,_Mun"
+      "summary": "Lamborghini Aventador, Motortreff Bella Italia 2024 at Motorworld Munich"
     },
     {
       "source": "Wikimedia Commons",
@@ -105,7 +115,7 @@
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Lamborghini_Aventador_S_Roadster_Back_IMG_0717.jpg/960px-Lamborghini_Aventador_S_Roadster_Back_IMG_0717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_Roadster_Back_IMG_0717.jpg",
       "mime": "image/jpeg",
-      "size_bytes": 7791296,
+      "original_size_bytes": 7791296,
       "width": 5459,
       "height": 3616,
       "duration_sec": null,
@@ -119,7 +129,7 @@
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Carbon_ceramic_brake_surface_detail_2014_01.jpg/960px-Carbon_ceramic_brake_surface_detail_2014_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "description_url": "https://commons.wikimedia.org/wiki/File:Carbon_ceramic_brake_surface_detail_2014_01.jpg",
       "mime": "image/jpeg",
-      "size_bytes": 4992271,
+      "original_size_bytes": 4992271,
       "width": 2780,
       "height": 1846,
       "duration_sec": null,
@@ -133,7 +143,7 @@
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ferrari_F430_Challenge_Brake.JPG/960px-Ferrari_F430_Challenge_Brake.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "description_url": "https://commons.wikimedia.org/wiki/File:Ferrari_F430_Challenge_Brake.JPG",
       "mime": "image/jpeg",
-      "size_bytes": 1735094,
+      "original_size_bytes": 1735094,
       "width": 2272,
       "height": 1704,
       "duration_sec": null,
@@ -147,12 +157,12 @@
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wheel%2C_tire_and_red_brake_shoe-_Red_means_Carbon_disc_I_believe..._%286289321316%29.jpg/960px-Wheel%2C_tire_and_red_brake_shoe-_Red_means_Carbon_disc_I_believe..._%286289321316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "description_url": "https://commons.wikimedia.org/wiki/File:Wheel,_tire_and_red_brake_shoe-_Red_means_Carbon_disc_I_believe..._(6289321316).jpg",
       "mime": "image/jpeg",
-      "size_bytes": 4051716,
+      "original_size_bytes": 4051716,
       "width": 3872,
       "height": 2592,
       "duration_sec": null,
       "license": "CC BY-SA 2.0",
-      "summary": "Yellow calipers indicate ceramic discs.  DSC_0551"
+      "summary": "Yellow calipers indicate ceramic discs. DSC_0551"
     },
     {
       "source": "Wikimedia Commons",
@@ -161,7 +171,7 @@
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Lamborghini_Urus_Performante_1X7A6805.jpg/960px-Lamborghini_Urus_Performante_1X7A6805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_Performante_1X7A6805.jpg",
       "mime": "image/jpeg",
-      "size_bytes": 5638138,
+      "original_size_bytes": 5638138,
       "width": 3666,
       "height": 2799,
       "duration_sec": null,
@@ -175,7 +185,7 @@
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Lamborghini_Urus_SE_DSC_8524.jpg/960px-Lamborghini_Urus_SE_DSC_8524.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_SE_DSC_8524.jpg",
       "mime": "image/jpeg",
-      "size_bytes": 7469224,
+      "original_size_bytes": 7469224,
       "width": 4637,
       "height": 2624,
       "duration_sec": null,
@@ -184,14 +194,14 @@
     },
     {
       "source": "Wikimedia Commons",
-      "title": "Lamborghini Urus S 1X7A6798.jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Lamborghini_Urus_S_1X7A6798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lamborghini_Urus_S_1X7A6798.jpg/960px-Lamborghini_Urus_S_1X7A6798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_S_1X7A6798.jpg",
+      "title": "Lamborghini Urus S 1X7A6796.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Lamborghini_Urus_S_1X7A6796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lamborghini_Urus_S_1X7A6796.jpg/960px-Lamborghini_Urus_S_1X7A6796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_S_1X7A6796.jpg",
       "mime": "image/jpeg",
-      "size_bytes": 9220222,
-      "width": 5726,
-      "height": 2988,
+      "original_size_bytes": 7397257,
+      "width": 5000,
+      "height": 2681,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Urus S in Böblingen"
@@ -199,114 +209,179 @@
   ],
   "audio": [
     {
-      "source": "Apple Podcasts Directory",
+      "source": "Wikimedia Commons",
+      "title": "Lamborghini Centenario - engine and exhaust sound (YouTube nfAhWsi3HSU).opus",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Lamborghini_Centenario_-_engine_and_exhaust_sound_%28YouTube_nfAhWsi3HSU%29.opus?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Centenario_-_engine_and_exhaust_sound_(YouTube_nfAhWsi3HSU).opus",
+      "mime": "application/ogg",
+      "original_size_bytes": 8348568,
+      "width": 0,
+      "height": 0,
+      "duration_sec": 541.001,
+      "license": "CC BY 3.0",
+      "summary": "Lamborghini Centenario engine and exhaust sound (start-up, revving or acceleration). Audio track of a video by Ade Reeves on YouTube."
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Lamborghini Countach - engine and exhaust sound (YouTube uYv1l31kgKc).opus",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Lamborghini_Countach_-_engine_and_exhaust_sound_%28YouTube_uYv1l31kgKc%29.opus?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_-_engine_and_exhaust_sound_(YouTube_uYv1l31kgKc).opus",
+      "mime": "application/ogg",
+      "original_size_bytes": 1498180,
+      "width": 0,
+      "height": 0,
+      "duration_sec": 102.101,
+      "license": "CC BY 3.0",
+      "summary": "Lamborghini Countach engine and exhaust sound (start-up, revving or acceleration). Audio track of a video by automobilemusicengines on YouTube."
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Lamborghini Espada - engine and exhaust sound (YouTube 3D3ryefwttM).opus",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Lamborghini_Espada_-_engine_and_exhaust_sound_%28YouTube_3D3ryefwttM%29.opus?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Espada_-_engine_and_exhaust_sound_(YouTube_3D3ryefwttM).opus",
+      "mime": "application/ogg",
+      "original_size_bytes": 708377,
+      "width": 0,
+      "height": 0,
+      "duration_sec": 60.021,
+      "license": "CC BY 3.0",
+      "summary": "Lamborghini Espada engine and exhaust sound (start-up, revving or acceleration). Audio track of a video by NICKATION on YouTube."
+    },
+    {
+      "source": "Apple Podcasts (Text Notes Extracted)",
       "title": "Working Man's Exotics; Lambo Engine Crate; Macan E update; Q&A",
       "show": "The Smoking Tire",
-      "feed_url": "https://feeds.simplecast.com/c2RzTGta",
-      "episode_url": "https://pscrb.fm/rss/p/mgln.ai/e/10/clrtpod.com/m/cdn.simplecast.com/audio/bceb3f91-afbb-4f97-87f6-5f4387bbb382/episodes/35cf6ba0-ddd3-4160-ade7-f7034ac8aa2d/audio/c660180c-ee1b-4577-827d-f9c93b8a5dbf/default_tc.mp3?aid=rss_feed&feed=c2RzTGta",
       "track_view_url": "https://podcasts.apple.com/us/podcast/working-mans-exotics-lambo-engine-crate-macan-e-update-q-a/id496797178?i=1000663084846&uo=4",
       "duration_ms": 4774000,
-      "release_date": "2024-07-23T12:00:00Z"
+      "release_date": "2024-07-23T12:00:00Z",
+      "transcript_or_notes": "What's the cheap way to get an exotic cars experience? What new or used car can you buy to similar fizz to a Ferrari, 911, Lamborghini, 812, Nissan GT-R, or 488? We have answers! Plus, Matt ships and engine and gets a ride in the Macan electric. Plus we answer questions about when an LC500 is better than a Panamera; a rental idea for people don't trust Turo; can you own a convertible if you live in a wintry place; and more! Recorded July 16, 2024 Today get 20% off your DeleteMe plan when you go to Joindeleteme.com/TIRE and use promo code TIRE at checkout. New merch! Grab a shirt or hoodie and support us! https://thesmokingtireshop.com/ Use Off The Record! and ALWAYS fight your tickets! Enter code TSTPOD for a 10% discount on your first case on the Off The Record app, or go to https://www.offtherecord.com/TST Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Tweet at us! https://www.Twitter.com/thesmokingtire https://www.Twitter.com/zackklapman Instagram: https://www.Instagram.com/thesmokingtire https://www.Instagram.com/therealzackklapman Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Use Off The Record! and ALWAYS fight your tickets! Enter code TST10 for a 10% discount on your first case on the Off The Record app, or go to http://www.offt"
     },
     {
-      "source": "Apple Podcasts Directory",
+      "source": "Apple Podcasts (Text Notes Extracted)",
       "title": "The Real Report - Tony Yayo & Uncle Murda Go Luxury Car Shopping at AutoBahn Exotics",
       "show": "Joe and Jada",
-      "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/4afc18d9-3791-4d8c-bf63-b2d10125f915/b89cce21-0d7c-4f63-b89a-b2d1012624b4/podcast.rss",
-      "episode_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8378e0d6-e0bf-4426-b35b-b3e900f219bb/ab4e82a9-a3f2-4891-aab8-b43901136c3e/audio.mp3?utm_source=Podcast&in_playlist=b89cce21-0d7c-4f63-b89a-b2d1012624b4",
       "track_view_url": "https://podcasts.apple.com/us/podcast/the-real-report-tony-yayo-uncle-murda-go-luxury-car/id1812462068?i=1000763846124&uo=4",
       "duration_ms": 4798000,
-      "release_date": "2026-04-27T17:25:00Z"
+      "release_date": "2026-04-27T17:25:00Z",
+      "transcript_or_notes": "Tony Yayo and Uncle Murda pull up to Autobahn Exotics in New York to link with Mo and get an up-close look at some of the most elite whips in the game, from sleek Mercedes-Benz models to high-powered Lamborghinis and Ferraris. Surrounded by exotic cars and luxury energy, the guys talk ownership, pricing, and what it really takes to live that fast life, while Murda steps out of his comfort zone to learn how to drive and even attempts a wild burnout. It’s a mix of car culture, comedy, and real talk as Yayo and Murda take The Real Report out of the studio and into the driver’s seat. See omnystudio.com/listener for privacy information."
     },
     {
-      "source": "Apple Podcasts Directory",
+      "source": "Apple Podcasts (Text Notes Extracted)",
       "title": "John Temerian (Curated, Exotic Car Dealer)",
       "show": "The Smoking Tire",
-      "feed_url": "https://feeds.simplecast.com/c2RzTGta",
-      "episode_url": "https://pscrb.fm/rss/p/mgln.ai/e/10/clrtpod.com/m/cdn.simplecast.com/audio/bceb3f91-afbb-4f97-87f6-5f4387bbb382/episodes/b2cdecb4-627b-4610-abd6-c7bdbcda6273/audio/ff436c51-8606-428e-b11f-d30f3759d54d/default_tc.mp3?aid=rss_feed&feed=c2RzTGta",
       "track_view_url": "https://podcasts.apple.com/us/podcast/john-temerian-curated-exotic-car-dealer/id496797178?i=1000535291498&uo=4",
       "duration_ms": 6121000,
-      "release_date": "2021-09-14T13:00:00Z"
+      "release_date": "2021-09-14T13:00:00Z",
+      "transcript_or_notes": "John Temerian is the CEO of a vintage exotic car dealership has the life story to back it up. He runs Curated, a Miami-based dealership that buys and sells investment quality “blue chip” cars. Think classic exotics like Countach, Miura, CLK GTR, XJ220, Bugatti EB110s, etc. John has owned, bought, and sold, hundreds of cars and his knowledge runs deep. He has great insight, stories, and a love of cars that is infectious. We go back to his youth when his dad decided to sell Lamborghinis, took him for a ride in a RUF, and couldn't understand why John liked Renntech Mercedes. @wearecurated https://wearecurated.com/ **Note: John's mic was having a small issue during the show so you may hear some soft clicks throughout. We did what we could to remedy it and we don't feel it ruins what is otherwise an excellent show. Head to Policygenius.com/smokingtire to get started right now. You get all the cars, one search. Check out https://www.AutoTempest.com/tst so they know we sent you. Use Off The Record! and ALWAYS fight your tickets! Enter code TST10 for a 10% discount on your first case on the Off The Record app, or go to https://off-the-record.sjv.io/c/2765520/1021446/13139 Buy your Dillon optics sunglasses through our site and get a FREE Smoking Tire t-shirt. https://www.thesmokingtire.com Want early access to this episode? To watch the live stream? Bonus shows, or ad-free shows? Join our Patreon! Pro Driver patrons had access to this episode on 09/2/2021 Go to https://www.patreon.com"
     },
     {
-      "source": "Apple Podcasts Directory",
-      "title": "The Sheehans of Ferraris Online: 50 Years of Passion, Precision, and Prancing Skunks",
-      "show": "BREAK/FIX the Motorsports & Vehicle Enthusiast Variety Show",
-      "feed_url": "https://feed.podbean.com/gtmotorsports/feed.xml",
-      "episode_url": "https://mcdn.podbean.com/mf/web/gebif8/gtm_breakfix_episode-S4E15.mp3",
-      "track_view_url": "https://podcasts.apple.com/us/podcast/the-sheehans-of-ferraris-online-50-years/id1520501489?i=1000613202301&uo=4",
-      "duration_ms": 3488000,
-      "release_date": "2023-05-16T09:00:00Z"
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "audio",
+      "id": "ISYkPu3RC1o",
+      "title": "Lamborghini Huracán GT3 EVO2 testing at Monza: Starts, Pit Limiter, Downshifts & Pure V10 Sound!",
+      "url": "https://www.youtube.com/watch?v=ISYkPu3RC1o",
+      "channel": "19Bozzy92",
+      "duration_sec": 1013,
+      "view_count": 445931,
+      "thumbnail": "https://i.ytimg.com/vi/ISYkPu3RC1o/hqdefault.jpg",
+      "transcript_chars": 0,
+      "transcript_text": ""
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "audio",
+      "id": "DTIiyx3uG1M",
+      "title": "NEW Lamborghini Huracan STO Walk-around During Corsa America Rally! | V10 BEAST Startup and SOUND",
+      "url": "https://www.youtube.com/watch?v=DTIiyx3uG1M",
+      "channel": "Everyday Supercar Spotter",
+      "duration_sec": 319,
+      "view_count": 573,
+      "thumbnail": "https://i.ytimg.com/vi/DTIiyx3uG1M/hqdefault.jpg",
+      "transcript_chars": 685,
+      "transcript_text": "[Applause] [Music] so i want to get my piggy bank wow i wanted to but what a lot of people are doing now is when they get them they're just doing um roll cages and five points on them and uh yeah we'll see we'll see you what ends up happening when everybody starts getting their car 29.51 [Music] they're doing it on a motec so you can turn off the front axle so you can do like rolling burnouts and stuff for build just you still see what he just did i think he's been racing they've done two already yeah is there a light oh no that's a camera that's your camera because you have no uh yeah there's no rain light people want it if you want it ferrari you can't to get that [Music] oh"
     }
   ],
   "videos": [
     {
-      "source": "YouTube (yt-dlp metadata)",
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "0IDdQ3AF_e0",
       "title": "8 Things to Check Before Buying a Used Lamborghini",
       "url": "https://www.youtube.com/watch?v=0IDdQ3AF_e0",
       "channel": "LamboView",
       "duration_sec": 981,
       "view_count": 769,
-      "thumbnail": "https://i.ytimg.com/vi/0IDdQ3AF_e0/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/0IDdQ3AF_e0/hqdefault.jpg",
+      "transcript_chars": 8000,
+      "transcript_text": "Before you buy a used Lamborghini, there are a few things beyond just the price and the mileage that you really really need to pay attention to. I dealt with the title delay when I bought mine. I negotiated newer tires into the deal, and I found out that insurance wasn't what I had expected. So today, I'm going to be breaking down eight different things I check for before buying one based on my own experiences and what I would look for the next time I buy my Lambo. Now number one is going to be Carfax and then the seller and the title. So a couple things to unpack there. Obviously, you don't want to get a Lamborghini that has had damage to it, has had accidents to it. Obviously, there's never a 100% chance to confirm that, but if something is is on the Carfax, I would turn away in a heartbeat. That's just some something that I would personally don't deal with and I don't recommend it either. The other thing to consider is going to be things like title. So whenever you buy a used Lambo, you always want to kind of ask to see if we have the title in house. What that means is you want to know if the dealership has the title in their possession because if they don't, then what happens is you cannot get the car until you have the title in hand because you got to do some signing to it or their dealer has to do some signing to it. So a lot of times what would happen is that people who trade their car in, who sell the Lamborghini to the dealer, they forget to give their title or they might lose it. So there's usually like a long two week delay if they have to order like a duplicate one or a brand new one. So that is also another thing that I would pay attention to because at times it could take up to four weeks depending on where you live. But yeah, Carfax another huge thing is that obviously these days we got things like ChatGPT, AI and all that. What I would prefer doing is you download the Carfax, throw it into ChatGPT or whatever AI you want to use and then have it scan it. And then you also want to ask it if there's any red flags or anything you really need to watch out for, what of questions you need to ask based on the Carfax. So, that's what I did with mine, and I think it's pretty important that you should do it with yours whenever the day comes. Number two is going to be a pre-purchase inspection. So, for me, honestly, I didn't do this one because I personally bought my Lambo straight from another Lambo dealership that I've known really really well. So, I had a lot more trust going into it, but I will say that if I was buying a Lambo or any expensive car above 100 grand, I would always do a PPI or a pre-purchase inspection. So, at times it could cost about $500 or so depending on where you're getting it done, but the reason why you want to do this is because it could literally save you thousands. So, there is a little bit of a tradeoff to it, but if you are really really serious on buying the car, you always always always want to do a pre-purchase inspection, especially if you're just buying it from a random place because more likely than not more likely than not the the store that is not really experienced in Lambo are not going to really know what to do, are not going to bother going into it. It's just going to be resold to you enough to get through inspection, stuff like that. So, always get the PPI done. And another benefit to to getting this is because it gives you room for negotiation. So, say for example, you pay 500 bucks to get a PPI done, and then they discover that the brakes are almost gone. Well, now you have ammo in that negotiation letting the dealer know like, hey, the brakes are going to cost me this much to get done. How much are you willing to drop down on the price? So, stuff like that. So, that 's why a PPI is super super important to do. Number three, I always always always check the service history. Now, this could get really tricky because at times you kind of just don't know what to expect, but depending on the Lambo, you always want to kind of get a clear idea as to what the service intervals are going to be like. So, for a Huracán, it kind of divides up into every other year. So, one year it'll just be a minor service which just may just include oil changes and filters, but then every other year is going to be a major service where you got to do brake brake fluid flushes, you've got to do transmission flushes, you've got to get a full inspection done, stuff like that. Before you buy the Lambo, you want to know about these things beforehand. Super important to know because then you know what exactly is going to be coming down the road and I guarantee you that when you have an expensive car like this, you do not want to be surprised. You always want to be prepared for little things to go wrong. Not that they do for my Huracán. The Huracán's been pretty pretty reliable with pretty much everything. So service history is a big one, but yeah, it can be a little bit difficult to figure out the past with this stuff, so it's always good to get your Lambo and then go get it checked out to see what is going to be upcoming. Do your research there to see what is going to be due soon, stuff like that. Another thing you kind of want to check for before you buy it is to see if the vehicle is already PPF'd. So that in itself is probably a $3,000 thing, so if you just want to make sure that the car is PPF'd, I recommend doing full PPF on a really expensive Lambo, but that was one of the first things that I checked for to see if it was already done with the car. And by doing that, it basically saved me $3,000 and and then I don't have to go get it done. So that's basically $3,000 there that I don't have to worry about. Even things like getting windows tinted and all that too. Obviously the charges for getting those two things done is going to be a lot more because it's a Lambo and there is a lot more work involved, but knowing ahead of time whether or not you have to do that can give you some room in your budget to know what exactly is going to be due. And the one quick mention, if you are somebody who is one day working towards getting a Lambo, my zero to Lambo package that is actually linked right down below goes into a bigger picture of what exactly I did to get there. So things like my income streams, what exactly I did in terms of mindsets, my routines, my habits, my investing strategies. A lot of people ask me that almost every single day, so I just threw it all down into a easy readable package that's right right down below, so feel free to to check that out at the end of the video. Point number four is going to be tires and brakes. So this one's pretty big. What's really cool about her cons is that if your Huracán has brakes that are ceramics, carbon ceramics, those will actually last you longer than you think as long as you don't really track your car and then especially if you are somebody who's doing a lot of highway miles. So the cool thing about the carbon ceramics is that they last for a super long time. I personally don't think I'll have to do mine throughout the course of owning the car because it's not due usually until 30 to 40,000 miles and I only drive 2,500 to 5,000 miles on the car every year. So it'll be a long time before I get to that point. And then tires is also a thing I checked for and I'm glad that I did because my rear tires on the car were pretty much on their way out and I did make sure to negotiate brand new tires, alignment into the deal whenever I bought my car. So had I not really checked for that, then a year after owning the car I probably would have had to spend another 5 grand to go get my tires done. So it's also worth checking and asking about the tire about the tire condition because then you have some of the room for leverage there. Number five is going to be things like insurance and a repair cushion in case things go wrong. So one one thing to mention, so things like warranties and all that, m"
     },
     {
-      "source": "YouTube (yt-dlp metadata)",
-      "title": "What It Actually Costs to Own a Supercar for One Year",
-      "url": "https://www.youtube.com/watch?v=vPWxn0itQc8",
-      "channel": "The Price of Luxury",
-      "duration_sec": 845,
-      "view_count": 0,
-      "thumbnail": "https://i.ytimg.com/vi/vPWxn0itQc8/hqdefault.jpg"
-    },
-    {
-      "source": "YouTube (yt-dlp metadata)",
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "ndPUOCn5oso",
       "title": "2015 Lamborghini LP610-4",
       "url": "https://www.youtube.com/watch?v=ndPUOCn5oso",
       "channel": "Playn Elite Trading ",
       "duration_sec": 20,
       "view_count": 36,
-      "thumbnail": "https://i.ytimg.com/vi/ndPUOCn5oso/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/ndPUOCn5oso/hqdefault.jpg",
+      "transcript_chars": 0,
+      "transcript_text": ""
     },
     {
-      "source": "YouTube (yt-dlp metadata)",
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "vPWxn0itQc8",
+      "title": "What It Actually Costs to Own a Supercar for One Year",
+      "url": "https://www.youtube.com/watch?v=vPWxn0itQc8",
+      "channel": "The Price of Luxury",
+      "duration_sec": 845,
+      "view_count": 0,
+      "thumbnail": "https://i.ytimg.com/vi/vPWxn0itQc8/hqdefault.jpg",
+      "transcript_chars": 8000,
+      "transcript_text": "Here's the number most people get wrong about supercars. The price on the window, the $240,000 on the sticker, is not the expensive part of owning one. It is the entry fee. The expensive part is everything that happens after you drive it home. The insurance, the servicing, the tires, the brakes, the fuel, and one cost arrives silently with no invoice at all and is larger than all the others put together. In this video, we will price one full year of ownership line by line using a real car, a Lamborghini Huracán Evo, one of the best-selling supercars ever built, and published running cost data, not guesswork. By the end, you will know what year one really costs and how that compares with simply renting the same car whenever you want it. Start with the car itself. The Lamborghini Huracán is the most produced Lamborghini in history, around 24,000 built across its 10-year run, which ended in 2024. Our worked example is the Huracán Evo with all-wheel drive, a mid-mounted, naturally aspirated 5.2 L V10 making 631 horsepower, not to 60 in under 3 seconds and a top speed over 200 mph. Published price guides put a new Evo at roughly $240,000, the range-topping Sto at around $335,000. Our worked example is an Evo bought new for $240,000. First, what that money buys, two seats, a V10 behind your shoulders, a seven-speed dual-clutch gearbox, and a car that turns heads everywhere it goes. It is, deliberately for our purposes, the sensible end of serious, the supercar most first-time buyers actually choose. If the numbers look the way they do here, they only grow as you move up Buying it is not free either. The sticker is the starting point, not the total. Options add up fast. fiber trim, a front lift system for speed bumps, special paint, and buyers commonly add $20 to $40,000 before the car is even built. Then there's tax. Published ownership guides put one-off taxes and registration fees at roughly $18,000 on a car at this price. So the car that lists at $240,000 costs closer to $280,000 before it leaves the showroom. Then there's the question of how you pay. Buyers who finance typically put down around 20% and borrow the rest. To keep the arithmetic honest, here's one illustration, not a quote. A $240,000 price, 20% down, the remaining $192,000 borrowed at 7% over 5 years. The payment works out to roughly $3,800 a month, about $45,600 a year in debt service before the car has driven a mile. And while you pay it down, the asset itself is losing value. But that line comes later, and it is the biggest one in this video. Now the annual costs, starting with the ones that arrive whether you drive or not. First, insurance. Insuring a Huracán is expensive because the car is valuable, expensive to repair, and statistically more likely to be involved in a claim. Published guides put comprehensive cover for an Evo at roughly $4,000 to $6,500 a year for a driver with a clean record, three to five times what the same driver would pay on an ordinary car. Younger drivers and drivers in expensive cities pay considerably more. Then servicing. A Huracán is not serviced at a corner garage. It is serviced at a Lamborghini dealer by technicians trained this exact car. The annual service, oil, filters, fluid checks, runs roughly $1,200 to $2,000. The intermediate service, every two years or 18,000 miles, including a brake fluid flush and coolant change, runs $1,500 to $2,500. And the major service at around five years or 46,000 miles, spark plugs, transmission fluid, clutch inspection, runs $3,500 to $6,000. Budgeted across the years, published guides land in the same place, roughly $3,500 to $5,000 a year for servicing alone. Then fuel. The V10 is a naturally aspirated 5.2 L engine that prioritizes noise and response over economy. Published combined economy is around 11 miles per gallon. At 6,000 miles a year, a realistic figure for a weekend car, that is roughly 550 gallons of premium fuel or about $2,500 to $3,500 a year. Add registration and the small annual taxes, roughly $1,200 to $2,000 a year, and the fixed bills, insurance, service, fuel, registration, land at roughly $10 to $12,000 a year. That money is spent in full, even if the car spends the winter under a cover in the garage. And it is only the beginning because a supercar also eats itself by the mile. This is the section ordinary car owners never think about, and it is where supercar ownership gets genuinely expensive. Start with tires. A Huracán wears wide Pirelli P Zero tires, 305 mm at the rear, and a set costs $3,000 to $5,000. But the number that matters is how long they last. Published buying guides put tire life at 5,000 to 12,000 miles, depending on how the car is driven. And the rears wear first because that is where 631 horsepower meets the road. At 6,000 miles a year, a set of rears can be gone in a single summer. Amortized across the year, tires cost roughly $2,000 to $3,000 a year. Then brakes. The Huracán can be fitted with carbon ceramic brakes, a $20,000 option when new. And they are the single most expensive wear item on the car. Pads alone cost $800 to $1,200 per axle. A full carbon ceramic replacement, rotors and pads, front and rear, cost $10,000 to $15,000. And it arrives every 60 to 80,000 miles. A single damaged rotor on its own costs around $6,700. Amortized, brakes add roughly another $1,000 a year, unless you track the car, in which case they add far more. Add the small things that are not small in aggregate. A replacement windscreen, a scratched carbon fiber splitter, paint repairs that cost four figures. Put the wear items together. Tires, brakes, detailing, the odd repair, and they add roughly four to $5,000 a year on top of the fixed bills. Every mile you drive costs roughly three to $4 in wear alone. That is the meter most owners only discover after the first service invoice. Now the line nobody budgets for because there's no invoice. Depreciation is the single largest cost of supercar ownership, and it is the one most people manage not to think about until they come to sell. Here are the published numbers. A new Huracán typically keeps around 82% of its value after the first year, an 18% loss in 12 months. On our $240,000 Evo, that is roughly $43,000 gone in year one. Over five years, published guides put total depreciation on an Evo at 30 to 35 %, roughly $75,000 to the curve is steepest at the start. A new LP 610-4 bought at $200,000 has been recorded dropping to 150 to $160,000 in its first year alone. For our worked example, budgeting $35,000 to $45,000 of depreciation in year one is realistic. That is more than insurance, servicing, fuel, tires, and brakes combined. It is the real price of the badge, and it arrives silently in the resale value, not in the bank account. Now let us add the lines together. Insurance, roughly 4 to $6,500 servicing, roughly $3,500 to $5,000 fuel, roughly $2,500 to $3,500 tires, roughly 2 to $3,000 brakes and the rest of the wear, roughly 1 to $2,000 registration and taxes, roughly $1,200 to $2,000 The total lands at roughly 18 to $25,000 a year, the published range for a Huracán before a dollar of depreciation. The supercar community's rule of thumb agrees, roughly 10 % of the car's value per year in running costs, excluding depreciation. On our $240,000 car, 10 % is $24,000 a year, about $460 every week, whether you drive or not. And that figure excludes the cost of the car losing value. So year one in full, pay cash for the car, and year one is $240,000 of purchase, plus about 18,000 of tax and fees, plus about $20,000 of running costs, plus about $40,000 of depreciation. Roughly $318,000 out the door in value terms. Finance it on the illustration used earlier, and year one cash is roughly the $48,000 down payment, about $45,600 of loan payments, the same $18,000 of tax and fees, and the same $20,000 of running costs, about $132,000 of cash in the first 12 months, with most of the loan still owed. Either way, the answer to the question in the title"
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "OhGVkUUSkWg",
       "title": "Lamborghini Aventador  clutch replacement . Vlog #92",
       "url": "https://www.youtube.com/watch?v=OhGVkUUSkWg",
       "channel": "German AutoHaus",
       "duration_sec": 895,
       "view_count": 7390,
-      "thumbnail": "https://i.ytimg.com/vi/OhGVkUUSkWg/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/OhGVkUUSkWg/hqdefault.jpg",
+      "transcript_chars": 7322,
+      "transcript_text": "Hello everybody welcome back to German Auto House here we specialize on super car super car repair and performance ring that Bell turn on notification And subscribe to our channel to get more cool infos and today we start work on like I usually say beautiful Lamborghini Vador SV the car came for for clutch replacement and we want to show you guys how to do how to bleed system how to do all adaptation and of course the mechanical side for that replacement this is the job took about a 45 hour for pull engine and transmission out reassemble tree rent and here is the clutch here is the new clutch we have we have a new clutch we have a new thrust bearing and a travel sensor this is our plan for this week because it's really big job and let's turn down this car well before you do anything with a high power voltage you need to disconnect the battery and remove this positive cable and socket connector because easy to show you guys it's really easy yeah now you can see the capacitor is disconnected and discharged by official tools or Leonardo and the power disconnected to now we can work and pull out the engine little update on the Vador you can see how the car looks now exhaust a lot of plastic PS bumper uh reinforcement bar and now we need to remove the oil tank then air filter housing left and right air box whatever you you call it and the suspension one this is the uh strats and here is the let's say bracket big bracket and then we have more access to the to the engine and then we can pull the engine out I think we keep all this stuff inside like a alternator and AC but by the way we recharge uh discharge the AC and we uh drain fluids from engine uh coolant well you can see we already prepared before engine removal harness pipes everything and now it's time to remove this guy from [Music] ventor like you see the engine is out this is our super table if not the table we can pull this engine on hopefully tomorrow we try to install this engine back the gearbox is here on stripes and now it's time for remove the clutch clean everything around install the new clutch pack torque the bolts and replace this guy too this guy and travel sensor right there okay let's start first replace and remove the clutch okay guys thrust bearing is new travel sensor is new new gasket everything is new R torque and you can see the old one it's like see how it's how it's B that one and of course crazy sound grease everywhere and new clutch pack everything torque by specification flywheel the this unit clutch unit now it's time to install transmission back to the engine and it's colon of course everybody know it's coling marriage okay let's install everything back okay almost prepare before fire up we feel engine oil uh coolant still just to check the vacuum everything is hot vacuum about like 10 15 minutes is good uh now is our goal to bleed the system I mean you guys easy to pull engine out you can easy install but I think it's more important things it's bleeding procedure and all adaptation for this gearbox and for this clutch placement now uh here is the CL clutch bleeder screw right there firewall and engine close to the intake manifold we we open this uh this valve it's already open it and what we need need to do we need to now it's just like simple batter is connected we open the door the pump is start pumping uh make build the pressure and uh after we see the fluid is coming we just close the valve and then we need to fill the reservoir with the fluid then we have to calibrate the gears because the system is empty we have to bleed the gear and that uh shifting unit and then bleed the clutch again and then we can fire up and do uh adaptation okay Alex uh the valve is open right yeah let me open the door yeah okay Alex check the pressure oh see see the green one [Music] so that's it you can see the the green pentosin it's already now I would like to say the clutch is bleed but anyway we want to rebled one more time to make sure no any bubble but the fluid is clean um is really important to added fluid because it's not uh big capacity of the fluid this is like like you can see our previous Vlog about the Aventador gearbox like issue this is a pentas in 22 hydraulic fluid okay now we just need to added uh fluid and then possible to fire up just like I said CHF 202 and here is the filling plug here is the level plug when you can see see the Overflow let's like Alex can you help me please see see CU we already adjust the level we added like a 300 G after that bleeding sorry for the truck yeah now we just like dripping and it should be good of course we will che check the level after we do all adap adaptation procedure for the gears you want to make sure the level is good but now yeah now now we actually can fire up okay time to fire up this guy uh we feel 8 L of engine oil normally it's like 11 11 12 but now just for fire up we are good okay Alex let's go fire up let me check if everything is good we just fire up for like about the 10 15 second because we out of coolant uh [Applause] yeah looks like no leaks no leaks everything is good for now what we need to do and now just like need to refill fluids adjust the level on engine oil and AC recharge and then more procedure okay guys now it's time to do adaptation procedure uh battery is connected uh Leonardo 2 now we are in parameter this is the clutch we percentage now uh 4.8 mm 7 mm it's a zero okay we just to check parameters then deactivate uh adaptation uh yes reset okay start this procedure must be used only when the clutch is changed on a qule reset clutch where reset counter acetated blah blah blah blah blah blah blah we just replace the clutch okay okay you want to perform basic setting yes now let check and find parameter selection present clutch we okay okay okay um we going back to parameters and we need to check these parameters see Zero now we reset clut measurement okay uh time for one more adaptation we have to uh do the gear adaptation after clutch replacement and after bleeding this is it's really important [Music] things yes okay yes one more time yes like I said it's a start shifting gear and calibrate the travel sensor now it's just like we need to wait until this uh adaptation is uh successful okay now it's procedure successful okay time to go into test drive everything looks good uh we don't want uh install everything back like a trun lid because we want to uh check and make sure no any leaks we have a uh the belly belly cover not in installed because we want to check one more after fewel drive we want to check one more uh hydraulic fluid level for the E gear adjust the fluids like a coolant engine oil and it should be ready to go well guys now it's test drive time to check how's the clutch be more interested in automatic mode for me nice and smooth for [Music] I highly recommend drive two 300 miles in normal mode without any heavy acceleration and of course without the launch start to completely finish uh surface procedure for the new clutch this car is completely done no any problem not any fluid laks and of course before we return this car to customer we would like to check again and make sure like I said no any issue at all if you like our Channel Please Subscribe ring that Bell and you not miss any future Vlog about carer and performance"
     },
     {
-      "source": "YouTube (yt-dlp metadata)",
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "hCuk-0HKUsE",
+      "title": "Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?",
+      "url": "https://www.youtube.com/watch?v=hCuk-0HKUsE",
+      "channel": "TheCarKraze",
+      "duration_sec": 412,
+      "view_count": 6522,
+      "thumbnail": "https://i.ytimg.com/vi/hCuk-0HKUsE/hqdefault.jpg",
+      "transcript_chars": 8000,
+      "transcript_text": "you're a long time viewer of the channel you would know that the Lamborghini Aventador is my all-time favorite car and that is for a very good reason well actually it's for a ton of reasons but to name a few the way it looks first of all it is a gorgeous car because of the way every single body line meets up to one another and it might seem over styled but when you break it down it's really not then you go over to its naturally aspirated six and a half liter V12 engine the best sounding engine that has ever been made in my opinion third of all the all-wheel drive system that accelerates you for like crazy with that naturally aspirated power plant to give you instantaneous power and fourth of all the gearbox it gives so much more emotion and soul to the car every single time you shift which just makes the cars more dramatic which is everything a Lamborghini should be now many people and I mean many people have complained about the single clutch gearbox in the Lamborghini Aventador and as we're approaching to the new one the revuelto or tormento we might see a dual clutch gearbox in that car so if you want to go check out this video where I reveal the entire design of the car and I have more videos of that car coming up please go check it out Link in the description down below but I wanted to ask the question what if the Lamborghini Aventador had a dual clutchy gearbox [Music] so if you're new to my channel just please subscribe down below to help me achieve my dream of becoming a successful YouTuber I make all types of content on this channel from everything from car reviews Vlogs to my personal opinions to redesigning cards and short videos and even informed videos so basically every single thing a car person will want any YouTube channel so make sure you hit that subscribe button down below again and turn on post notifications so you'll be notified every single time I make a new video now you just maybe might be thinking to yourself I don't even know if that's a real term but you might be thinking to yourself it's 2011. Audi still owns Lamborghini at this time which they still do today and at this point in time every single car manufacturer was starting to hop on the trend of the Dual clutch Renaissance putting dual clutches into every single one of their cars to make the shift smoother faster and well it just bumped up performance by a lot because it was so much faster than the single clutches at the time and Audi is always trying to push for the Technologies well back then at least now they're just following a lot of Trends but at this time Audi was making the Dual clutches very very well and at this time Audi also owned Lamborghini as I said so why didn't they just put one of their fast shifting dual clutch gearboxes into one of their flagship's fast Supercar things the single clutch gearbox and the Lamborghini Aventador LP 700-4 the Aventador s facelift in 2017 the SV in 2016. the Aventador svj in 2018 the ultimate in 2021. shall I go on I think I don't need to go on at this point but all these models that I have listed so far have had the single clutch gearbox that was found in the base Aventador from 2011 except modified a little bit now I have not had a single problem with the aventador's gearbox for my past experiences it felt very very smooth and the shifts were very very smooth and buttery it wasn't anything like what people claim for it to be where it goes every single time you shift it doesn't do that well either that it could have just been the specific event throw that I wrote and now you might be thinking the one that I wrote in was probably modified no it was not it was completely stock except for the exhaust and the carbon fiber hood that was put onto the car I absolutely love this single clutch gearbox because it literally just makes the car so much more emotional than every other super car now they didn't do a manual gearbox for the Aventador so the best thing they could possibly do with the gearbox the Flappy paddles that they have which was sort of in the modern era if you want to say that for 2011 but the best they could probably do with the Flappy pad of gearbox is not to have it shift fast and everything and have the smooth gear changes to be faster it was to jerk you every single time you shifted and while it jerked you back every single time that did mean for slower gear changes and a slower acceleration speed but it meant you had so much more drama and that is what Lamborghini is all about now let's talk about what if it didn't have all that drama which would mean a dual clutch gearbox so obviously the single clutch box is known for the Aventador so that single clutch gearbox sits literally in between the driver and the passenger seat so you see that giant center console that runs through the entire front or the middle of the car straight down the middle that is exactly where the transmission or the gearbox sits in the Lamborghini Aventador now that center console area was designed specifically to hold that gearbox and now it is not the biggest area ever and the entire interior space of an Aventador is not very big the dashboard is bigger than the entire like interior of the car if you have ever sat in an Aventador or been in one for a long period of time and there isn't much legroom to even like spread out your legs and that is because of that giant center console that holds the transmission of the Aventador now if that was not a single clutch gearbox which is obviously smaller than a dual clutch gearbox it would have to be bigger in size because that's just basic science which means you would have to redesign the entire middle of the car which would mean that you would not be able to even sit inside of the car so the gas pedal in the steering wheel that you see in the Aventador it would be moved all the way to the side of the car which would not be drivable at all which means the entire car would have to be redesigned to be wider the Aventador is already extremely wide so you can't make that thing any wider which is why it had to have a single clutch gearbox now people were expecting a dual clutch Transmission in the S facelift the Aventador s facelift in 2017 but it didn't happen because then the Lamborghini would have to redesign the entire car and it wouldn't look as good as it does the svj didn't have it either neither did the SV the hardcore variants and neither does the ultimate the last ever eventador build that is if you don't count the new invincible and authentica the Xeon Roadster the Xeon coupe fkb-37 the Countach LPI but what I'm trying to say is that the events or would look pretty if it did have a dual clutch transmission yes it would be faster yes it would have to be a lot wider but it would not be proportionally right just tell me your thoughts in the comments down below if you do like the single clutch gearbox in an Aventador and if you have ever Roden one and tell me your experiences about that if you have rodent one so that is basically it for today's video If you enjoyed today's video please give it a like And subscribe down below if you haven't already because it is my dream to become a successful YouTuber I make all types of content on this channel from everything from car reviews Vlogs to my personal opinions the redesigning cards and short videos and even informative videos to basically every single thing a car person would want in a YouTube channel so make sure you hit that subscribe button down below again and turn on post notifications so you'll be notified every single time I make a new video but again watch my video about the Lamborghini revuelto and I have a ton more events or videos coming because it is my favorite car of all time again so again watch this video about the revroletoe or the tormento whatever it's going to be called because I have more videos of the aventador's replacement coming up so I do hope to see you in a future video and bye for now please subscribe LOL I have Big D"
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "Z0XOged4Iis",
       "title": "Buy or Bye: 2011–2022 Lamborghini Aventador — 6.5L NA V12 With $20K Clutch Bills!",
       "url": "https://www.youtube.com/watch?v=Z0XOged4Iis",
       "channel": "Buy or Bye ?",
       "duration_sec": 471,
       "view_count": 53,
-      "thumbnail": "https://i.ytimg.com/vi/Z0XOged4Iis/hqdefault.jpg"
-    },
-    {
-      "source": "YouTube (yt-dlp metadata)",
-      "title": "Lamborghini Aventador Gearbox Issues! ",
-      "url": "https://www.youtube.com/watch?v=W62gKmVN4cc",
-      "channel": "Race Engine Build ltd",
-      "duration_sec": 247,
-      "view_count": 324,
-      "thumbnail": "https://i.ytimg.com/vi/W62gKmVN4cc/hqdefault.jpg"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "24 Hours in Shanghai - City Walk, Speaking Chinese, Local Food & Lamborghini - 上海.webm",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/24_Hours_in_Shanghai_-_City_Walk%2C_Speaking_Chinese%2C_Local_Food_%26_Lamborghini_-_%E4%B8%8A%E6%B5%B7.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/24_Hours_in_Shanghai_-_City_Walk%2C_Speaking_Chinese%2C_Local_Food_%26_Lamborghini_-_%E4%B8%8A%E6%B5%B7.webm/960px-24_Hours_in_Shanghai_-_City_Walk%2C_Speaking_Chinese%2C_Local_Food_%26_Lamborghini_-_%E4%B8%8A%E6%B5%B7.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-      "description_url": "https://commons.wikimedia.org/wiki/File:24_Hours_in_Shanghai_-_City_Walk,_Speaking_Chinese,_Local_Food_%26_Lamborghini_-_%E4%B8%8A%E6%B5%B7.webm",
-      "mime": "video/webm",
-      "size_bytes": 915731257,
-      "width": 1920,
-      "height": 1080,
-      "duration_sec": 1177.6770000000001,
-      "license": "CC BY 3.0",
-      "summary": "Spend 24 hours exploring Shanghai 🇨🇳 — one of the most vibrant and futuristic cities in Asia.\n<p>I’ve always heard Shanghai is the city that never sleeps — and now I finally understand why.\nHope you enjoy the journey with me ✨\n</p><p>📍 High"
+      "thumbnail": "https://i.ytimg.com/vi/Z0XOged4Iis/hqdefault.jpg",
+      "transcript_chars": 7849,
+      "transcript_text": "For 11 solid years, the Lamborghini Aventador was more than just a car. It was pure, unfiltered supercar theater. You know, the poster you had on your wall, the sound that would just shatter a quiet morning, and maybe most importantly, the very last of the great, pure, naturally aspirated V12 Lamborghinis. A true end of an era. So, how did Lamborghini decide to follow up this masterpiece of glorious, wonderful inefficiency? Well, they built the Revuelto, a hybrid that packs on an extra 700 lb of batteries all to chase emissions targets that, let's be honest, a 6.5 L V12 was never, ever going to meet anyway. So, today we're going to look back at the original legend and answer that one big question. Is a used Aventador a smart buy, or is it a catastrophic buy? All right, let's start with the heart of the matter, the absolute dream, that engine. This isn't just any motor, it's the L539, and it's only the second all-new V12 in Lamborghini's entire history. I mean, think about it. It had to follow the legendary Bizzarrini engine that powered every V12 Lambo for nearly 50 years, from the Miura all the way to the Murciélago. And you know what? It absolutely delivered. Right out of the gate, the first LP 704 had a mind-blowing 700 horsepower. But Lamborghini, being Lamborghini, just couldn't leave it alone. Over the next decade, they just kept pushing and pushing all the way up to the final ultimate edition, making a colossal 780 horsepower. All motor, no turbos, no hybrid stuff, just pure atmospheric fury. And this number right here, 8,500 RPM, that's the magic. That redline is an experience that modern twin-turbo engines just can't give you. It's the entire reason you buy a car like this. It's all about chasing that needle, feeling that insane mechanical crescendo just build and build and build. And the sound, oh man, the sound is absolutely everything. It's not just loud, it's this complex, terrifying, and kind of beautiful symphony. It's a sustained mechanical howl that builds and builds into a screaming whale that is just unlike anything else on Earth. It is, without a doubt, the single greatest thing about this car. But, you got to remember the Aventador wasn't just one car. Oh, no. It was a whole family of absolute monsters that evolved over a decade of pure drama. So, let's take a look at how this icon grew up. So, it all kicked off in 2011 with the 700 horsepower original. Then came the SV, the Superveloce, which dialed everything up to 750 horses and dropped a bunch of weight. The S model in 2017 was kind of the clever one, adding four-wheel steering for some much-needed agility. The absolute peak, though, that was the SVJ in 2018. 770 horsepower, this wild active aero system, and a Nürburgring record to prove it was the king of the hill. And finally, the Ultimae came along as the glorious 780 horsepower farewell tour. But listen, for every single ounce of glory in that engine, there's about a pound of reality waiting to just crush your wallet. And that reality starts with the single most controversial, most talked-about part of this car, the gearbox. Lamborghini called it the ISR, or independent shifting rod transmission. Now, they chose this old-school single clutch setup over a much smoother, more modern dual clutch because, they said, it was lighter and it provided more, and I'm quoting here, dramatic shift character. Oh boy, did it ever. So, in Strada, which is supposed to be your comfort mode, the shifts are these slow, jerky, just plain unpleasant things. It feels clumsy. But then you flick it into Sport or Corsa and bam, those shifts become these instant, violent, brutal kicks to the spine. It's literally the only car where comfort mode is the absolute worst way to drive it. And here is the direct result of that dramatic piece of engineering. The clutch pack in that ISR transmission, it's a wear item, a very, very fast wear item. Depending on how you drive, especially if you're in the city, you could need a brand new clutch in as little as 12,000 mi. So, you're asking, how much does that single most common, virtually guaranteed major repair actually cost? You might want to sit down for this. You are looking at a bill that can easily hit $25,000. That's not a typo. 25 grand for a clutch. Which, believe it or not, leads us to one of the most wonderfully absurd facts about this car. Because those slow slipping shifts in Strada mode absolutely murder the clutch. While the fast aggressive shifts in Corsa are much cleaner, this is the only car on Earth where you legitimately save money by driving it harder. Your mechanic will literally thank you for being a hooligan. But hey, don't for a second think the financial pain stops with the transmission. Oh, no, no, no. Owning an Aventador is like conducting a symphony of five-figure repairs. And guess what? You're the one paying the orchestra. So, let's let's just look at the sheet music here. You need new carbon ceramic brakes? That'll be 35 grand, please. The V12's timing chain tensioner starts to go? That's an 8 to $15,000 problem. Just need a major service? That means taking the engine out? The labor alone is 8 grand. Scrape that beautiful carbon fiber front splitter on a curb? Another 8,000. And those super sticky tires? 4,500 bucks. And they might only last 5,000 mi. Oh, and the best part? The infotainment system is straight out of an old Audi, and yeah, it freezes just like one, too. Okay. Okay. I know what you're thinking. All supercars are expensive to run, right? And yeah, you're not wrong. But context here is everything. Let's see how the Aventador's very specific problems stack up against its many rivals. So, the key thing to look at is that transmission column. The Aventador's little brother, the Huracan, reliable dual clutch. The Ferrari 48, dual clutch. The McLaren 720, dual clutch. Now, sure, the McLaren has its own well-known reliability nightmares, and maybe the others have a bit less drama than the V12, but none of them, none, have a guaranteed $25,000 clutch bill baked right into their design. So, after all of that, the absolute glory and the gory financial details, it is time for the final reckoning. We have to make the call. What's it going to be? Is this legendary, last of its kind V12 supercar a buy or is it a buy? Well, here's the thing. For a very, very specific type of buyer, it actually can be a buy. The insane depreciation from its original half-million-dollar price tag creates a real opportunity, and the top models, like the SVJ and the Ultimae, are already starting to appreciate. But, and this is a massive but, that buyer absolutely must have a $50,000 just-in-case fund sitting on the side. That's the price of admission. It's non-negotiable. So, here is our clear, actionable advice. Skip the early, standard LP 700-4 models unless you find one with a perfect service history and a massive discount. You can consider an SVJ or an Ultimae if you're a serious collector with a budget to match. For absolutely everyone else, just buy a Huracan or a Ferrari 488. You'll get 90% of the thrill with like 10% of the financial terror. Bank the difference and spend it on tires and track days, not on paying your mechanic's mortgage. And that really is the ultimate takeaway here. You see that tempting price on a used Aventador, and it looks like a bargain compared to what it cost new. It's not. It's a trap because that brutal, characterful, single-clutch transmission is a ticking financial time bomb. And make no mistake, the clutch will find you. And so, our final verdict on the last pure V12 Lamborghini, truly one of the most dramatic and exciting supercars ever built, has to be a definitive, financially responsible buy. This is a car to admire, to celebrate, to absolutely drool over, but for almost everyone listening, it's not one to own."
     },
     {
       "source": "Wikimedia Commons",
@@ -315,26 +390,12 @@
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Driver_in_Stolen_Lamborghini_Huracan_Crashes_During_High-Speed_Police_Pursuit_in_L.A..webm/960px-Driver_in_Stolen_Lamborghini_Huracan_Crashes_During_High-Speed_Police_Pursuit_in_L.A..webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
       "description_url": "https://commons.wikimedia.org/wiki/File:Driver_in_Stolen_Lamborghini_Huracan_Crashes_During_High-Speed_Police_Pursuit_in_L.A..webm",
       "mime": "video/webm",
-      "size_bytes": 99338416,
+      "original_size_bytes": 99338416,
       "width": 1920,
       "height": 1080,
       "duration_sec": 561.621,
       "license": "Public domain",
-      "summary": "Los Angeles, California — On April 6, 2024, at around 4:58 a.m., West Valley Division Patrol officers were traveling west in the 18500 block of Sherman Way. As they approached the intersection of Sherman Way and Reseda Boulevard, they pulle"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "Lamborghini Gallardo in Saint-Petersburg.ogv",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Lamborghini_Gallardo_in_Saint-Petersburg.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lamborghini_Gallardo_in_Saint-Petersburg.ogv/500px-Lamborghini_Gallardo_in_Saint-Petersburg.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_in_Saint-Petersburg.ogv",
-      "mime": "application/ogg",
-      "size_bytes": 50260816,
-      "width": 768,
-      "height": 576,
-      "duration_sec": 151.64,
-      "license": "CC BY-SA 3.0",
-      "summary": "Видео создано с целью показать людям автомобиль не с точки зрения цифр (литраж двигателя, мощность, сколько топлива расходует и тд), а с точки зрения красоты, как автомобиль может дополнить и украсить городской пейзаж. Автомобилестроение - "
+      "summary": "Los Angeles, California — On April 6, 2024, at around 4:58 a.m., West Valley Division Patrol officers were traveling west in the 18500 block of Sherman Way. As they approached the intersection of Sherman Way and Reseda Boulevard, they pulled up beside a gray, 2019 Lamborghini Huracan, which was stopped for the red traffic light. The officers saw that the driver was sleeping and immediately reposit"
     }
   ]
 }
