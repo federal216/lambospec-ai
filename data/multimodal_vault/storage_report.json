@@ -1,0 +1,31 @@
+{
+  "working_tree_mb": 25.6,
+  "git_history_mb": 28.56,
+  "multimodal_vault_mb": 1.28,
+  "vault_budget_mb": 150.0,
+  "github_single_file_limit_mb": 100.0,
+  "github_recommended_repo_limit_mb": 1000.0,
+  "top_5_largest_files_mb": [
+    {
+      "path": "public/lambospec_vip_female_presenter.mp4",
+      "size_mb": 7.02
+    },
+    {
+      "path": "lambospec_vip_female_presenter.mp4",
+      "size_mb": 7.02
+    },
+    {
+      "path": "public/lambospec_reklam_muzikli.mp4",
+      "size_mb": 3.39
+    },
+    {
+      "path": "public/lambospec_reklam_dikey.mp4",
+      "size_mb": 3.16
+    },
+    {
+      "path": "sample_report.pdf",
+      "size_mb": 0.89
+    }
+  ],
+  "space_warning": false
+}

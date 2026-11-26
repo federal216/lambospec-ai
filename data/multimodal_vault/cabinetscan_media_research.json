@@ -1,0 +1,302 @@
+{
+  "system": "cabinetscan",
+  "display_name": "CabinetScan AI",
+  "harvested_at_utc": "2026-11-26T11:06:20.123643+00:00",
+  "counts": {
+    "images": 10,
+    "audio": 3,
+    "videos": 9
+  },
+  "images": [
+    {
+      "source": "Wikimedia Commons",
+      "title": "Vitamine D3, Etos Winschoten (2020) 01.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Vitamine_D3%2C_Etos_Winschoten_%282020%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Vitamine_D3%2C_Etos_Winschoten_%282020%29_01.jpg/960px-Vitamine_D3%2C_Etos_Winschoten_%282020%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Vitamine_D3,_Etos_Winschoten_(2020)_01.jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 3798060,
+      "width": 2736,
+      "height": 4864,
+      "duration_sec": null,
+      "license": "CC BY-SA 4.0",
+      "summary": "Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt.",
+      "cached_thumbnail": {
+        "local_path": "data/multimodal_vault/thumbnails/cabinetscan/cabinetscan_01_0243bc1243.webp",
+        "bytes": 57684,
+        "sha256": "67ea7d4038f9a427de105071f0c19f9a73af36a6cc11c833dcf2bba483e8e17c"
+      }
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Vitamine D3, Etos Winschoten (2020) 02.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Vitamine_D3%2C_Etos_Winschoten_%282020%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Vitamine_D3%2C_Etos_Winschoten_%282020%29_02.jpg/960px-Vitamine_D3%2C_Etos_Winschoten_%282020%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Vitamine_D3,_Etos_Winschoten_(2020)_02.jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 3831548,
+      "width": 2736,
+      "height": 4864,
+      "duration_sec": null,
+      "license": "CC BY-SA 4.0",
+      "summary": "Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt.",
+      "cached_thumbnail": {
+        "local_path": "data/multimodal_vault/thumbnails/cabinetscan/cabinetscan_02_9c968c17b0.webp",
+        "bytes": 39580,
+        "sha256": "4c9a520e91c8bb08b36be4a86107d6ab66716bcb5dc6fd0d437b52c341fd4c2d"
+      }
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Vitamine D3, Etos Winschoten (2020) 04.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Vitamine_D3%2C_Etos_Winschoten_%282020%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Vitamine_D3%2C_Etos_Winschoten_%282020%29_04.jpg/960px-Vitamine_D3%2C_Etos_Winschoten_%282020%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Vitamine_D3,_Etos_Winschoten_(2020)_04.jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 3882158,
+      "width": 2736,
+      "height": 4864,
+      "duration_sec": null,
+      "license": "CC BY-SA 4.0",
+      "summary": "Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt.",
+      "cached_thumbnail": {
+        "local_path": "data/multimodal_vault/thumbnails/cabinetscan/cabinetscan_03_1ae1bb92fc.webp",
+        "bytes": 53046,
+        "sha256": "423079002c7e2c57207d29d8d1f14923c44ae8e9ffb3e02e42fb85799afb4483"
+      }
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Calcium β-hydroxy β-methylbutyrate monohydrate.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Calcium_%CE%B2-hydroxy_%CE%B2-methylbutyrate_monohydrate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Calcium_%CE%B2-hydroxy_%CE%B2-methylbutyrate_monohydrate.jpg/960px-Calcium_%CE%B2-hydroxy_%CE%B2-methylbutyrate_monohydrate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Calcium_%CE%B2-hydroxy_%CE%B2-methylbutyrate_monohydrate.jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 952267,
+      "width": 2500,
+      "height": 1800,
+      "duration_sec": null,
+      "license": "CC BY-SA 4.0",
+      "summary": "Three <a href=\"https://en.wikipedia.org/wiki/Capsule_(pharmacy)#Standard_sizes_of_two-piece_capsules\" class=\"extiw\" title=\"en:Capsule (pharmacy)\">size 000 gelatin capsules</a>, each containing 1 gram of <a href=\"https://en.wikipedia.org/wik",
+      "cached_thumbnail": {
+        "local_path": "data/multimodal_vault/thumbnails/cabinetscan/cabinetscan_04_2a1ea7f4f5.webp",
+        "bytes": 40992,
+        "sha256": "547fde99e4dd507be9eea0b17336c5c75bd4d04801004073f102c27753d1049d"
+      }
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA (43893894210).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_%2843893894210%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_%2843893894210%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_%2843893894210%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:2018.11.03_Continuous_Glucose_Monitor_14_day,_Washington,_DC_USA_(43893894210).jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 1881752,
+      "width": 1593,
+      "height": 2832,
+      "duration_sec": null,
+      "license": "CC BY-SA 2.0",
+      "summary": "<p>The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time)\n</p><p><br>\nReminders/Disclaimers\n</p><p>I am not interested in telling other people what to ea"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA -2 (43893898340).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:2018.11.03_Continuous_Glucose_Monitor_14_day,_Washington,_DC_USA_-2_(43893898340).jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 4669610,
+      "width": 4240,
+      "height": 2832,
+      "duration_sec": null,
+      "license": "CC BY-SA 2.0",
+      "summary": "<p>The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time)\n</p><p><br>\nReminders/Disclaimers\n</p><p>I am not interested in telling other people what to ea"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893870560).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:2018.11.03_Continuous_Glucose_Monitor_14_day,_Washington,_DC_USA_3458_(43893870560).jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 3179588,
+      "width": 2268,
+      "height": 4032,
+      "duration_sec": null,
+      "license": "CC BY-SA 2.0",
+      "summary": "<p>The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time)\n</p><p><br>\nReminders/Disclaimers\n</p><p>I am not interested in telling other people what to ea"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Ashwagandha (Withania somnifera).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ashwagandha_%28Withania_somnifera%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ashwagandha_%28Withania_somnifera%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Ashwagandha_(Withania_somnifera).jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 418936,
+      "width": 853,
+      "height": 1280,
+      "duration_sec": null,
+      "license": "CC BY 2.0",
+      "summary": ""
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Withania somnifera (ashwagandha), fruit (SaatPilot).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Withania_somnifera_%28ashwagandha%29%2C_fruit_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Withania_somnifera_%28ashwagandha%29%2C_fruit_%28SaatPilot%29.jpg/960px-Withania_somnifera_%28ashwagandha%29%2C_fruit_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Withania_somnifera_(ashwagandha),_fruit_(SaatPilot).jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 434748,
+      "width": 1254,
+      "height": 1254,
+      "duration_sec": null,
+      "license": "CC BY 4.0",
+      "summary": "Withania somnifera, ashwagandha or winter cherry (German: Schlafbeere), is a frost-tender shrubby perennial of the nightshade family, grown as a medicinal and botanical plant for its orange-red berries enclosed in a papery, lantern-like cal"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Withania somnifera MHNT.BOT.2012.10.13.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Withania_somnifera_MHNT.BOT.2012.10.13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Withania_somnifera_MHNT.BOT.2012.10.13.jpg/960px-Withania_somnifera_MHNT.BOT.2012.10.13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Withania_somnifera_MHNT.BOT.2012.10.13.jpg",
+      "mime": "image/jpeg",
+      "size_bytes": 4847051,
+      "width": 3558,
+      "height": 2790,
+      "duration_sec": null,
+      "license": "CC BY-SA 3.0",
+      "summary": "<a href=\"https://en.wikipedia.org/wiki/Withania_somnifera\" class=\"extiw\" title=\"en:Withania somnifera\"> Indian ginseng</a>, <a href=\"https://en.wikipedia.org/wiki/fruit_(botany)\" class=\"extiw\" title=\"en:fruit (botany)\">fruit</a>"
+    }
+  ],
+  "audio": [
+    {
+      "source": "Apple Podcasts Directory",
+      "title": "Trauma, Inflammation, and Neurodegeneration: A New Framework for Alzheimer's | Dr. Caesar Hernandez, MS, PhD | The Metabolic Link Ep. 87",
+      "show": "The Metabolic Link",
+      "feed_url": "https://rss.buzzsprout.com/2103269.rss",
+      "episode_url": "https://www.buzzsprout.com/2103269/episodes/18638804-trauma-inflammation-and-neurodegeneration-a-new-framework-for-alzheimer-s-dr-caesar-hernandez-ms-phd-the-metabolic-link-ep-87.mp3",
+      "track_view_url": "https://podcasts.apple.com/us/podcast/trauma-inflammation-and-neurodegeneration-a/id1666125722?i=1000749058691&uo=4",
+      "duration_ms": 4727000,
+      "release_date": "2026-02-10T10:00:00Z"
+    },
+    {
+      "source": "Apple Podcasts Directory",
+      "title": "Longevity & Human Performance – The Science & Strategies for a Healthier, Longer Life (Part 2)",
+      "show": "Sports Pharmacy Podcast",
+      "feed_url": "https://anchor.fm/s/ea9337b8/podcast/rss",
+      "episode_url": "https://anchor.fm/s/ea9337b8/podcast/play/99907702/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-15%2F396640395-44100-2-7b12facc755f6.m4a",
+      "track_view_url": "https://podcasts.apple.com/us/podcast/longevity-human-performance-the-science-strategies/id1710488736?i=1000699324092&uo=4",
+      "duration_ms": 4166000,
+      "release_date": "2025-03-15T22:58:30Z"
+    },
+    {
+      "source": "Apple Podcasts Directory",
+      "title": "Ep 1 - AI for Longevity Research",
+      "show": "Adding Years",
+      "feed_url": "https://feed.podbean.com/infou4n/feed.xml",
+      "episode_url": "https://mcdn.podbean.com/mf/web/ycp6hboxhqpa24wu/2523741_episodes_17896565-ep-1-ai-for-longevity-research.mp3",
+      "track_view_url": "https://podcasts.apple.com/us/podcast/ep-1-ai-for-longevity-research/id1841788377?i=1000728162035&uo=4",
+      "duration_ms": 1927000,
+      "release_date": "2025-09-24T04:00:00Z"
+    }
+  ],
+  "videos": [
+    {
+      "source": "YouTube (yt-dlp metadata)",
+      "title": "Tacrolimus Drug Interactions🔥 |High Yield Nephrology Board Review!",
+      "url": "https://www.youtube.com/watch?v=VvtvV7dRlks",
+      "channel": null,
+      "duration_sec": 465,
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/VvtvV7dRlks/hqdefault.jpg"
+    },
+    {
+      "source": "YouTube (yt-dlp metadata)",
+      "title": "How Medications Get Absorbed By Your Body",
+      "url": "https://www.youtube.com/watch?v=mH81Q9Dtodc",
+      "channel": null,
+      "duration_sec": 260,
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/mH81Q9Dtodc/hqdefault.jpg"
+    },
+    {
+      "source": "YouTube (yt-dlp metadata)",
+      "title": "Drug   Drug interactions that are inhibitory in the body",
+      "url": "https://www.youtube.com/watch?v=yO3KB1p-rKo",
+      "channel": null,
+      "duration_sec": 351,
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/yO3KB1p-rKo/hqdefault.jpg"
+    },
+    {
+      "source": "YouTube (yt-dlp metadata)",
+      "title": "Why Dexcom CGM's and TYLENOL don't mix.",
+      "url": "https://www.youtube.com/watch?v=nZ6ywuQPsdY",
+      "channel": "typ3me",
+      "duration_sec": 414,
+      "view_count": 1163,
+      "thumbnail": "https://i.ytimg.com/vi/nZ6ywuQPsdY/hqdefault.jpg"
+    },
+    {
+      "source": "YouTube (yt-dlp metadata)",
+      "title": "Why Libre 3 does not work with closed loop systems?",
+      "url": "https://www.youtube.com/watch?v=e0VoqybVJLw",
+      "channel": "Nerdabetic",
+      "duration_sec": 432,
+      "view_count": 8321,
+      "thumbnail": "https://i.ytimg.com/vi/e0VoqybVJLw/hqdefault.jpg"
+    },
+    {
+      "source": "YouTube (yt-dlp metadata)",
+      "title": "Your CGM Is Lying at 3 AM",
+      "url": "https://www.youtube.com/watch?v=YLuXIYBaIOQ",
+      "channel": "SugarMD",
+      "duration_sec": 1301,
+      "view_count": 10210,
+      "thumbnail": "https://i.ytimg.com/vi/YLuXIYBaIOQ/hqdefault.jpg"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Combating Antibiotic Resistance- Vaccines, Therapeutics and Diagnostics.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Combating_Antibiotic_Resistance-_Vaccines%2C_Therapeutics_and_Diagnostics.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Combating_Antibiotic_Resistance-_Vaccines%2C_Therapeutics_and_Diagnostics.webm/960px-Combating_Antibiotic_Resistance-_Vaccines%2C_Therapeutics_and_Diagnostics.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Combating_Antibiotic_Resistance-_Vaccines,_Therapeutics_and_Diagnostics.webm",
+      "mime": "video/webm",
+      "size_bytes": 6863881,
+      "width": 1920,
+      "height": 1080,
+      "duration_sec": 140.744,
+      "license": "Public domain",
+      "summary": "Vaccines can reduce antibiotic use by preventing infections. Diagnostic tools can improve diagnosis accuracy and speed, plus help identify spread when transmission occurs. New antibiotic drugs and microbiome therapies can help improve patie"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Endocytosis-as-a-Biological-Response-in-Receptor-Pharmacology-Evaluation-by-Fluorescence-Microscopy-pone.0122604.s008.ogv",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Endocytosis-as-a-Biological-Response-in-Receptor-Pharmacology-Evaluation-by-Fluorescence-Microscopy-pone.0122604.s008.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Endocytosis-as-a-Biological-Response-in-Receptor-Pharmacology-Evaluation-by-Fluorescence-Microscopy-pone.0122604.s008.ogv/960px-Endocytosis-as-a-Biological-Response-in-Receptor-Pharmacology-Evaluation-by-Fluorescence-Microscopy-pone.0122604.s008.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Endocytosis-as-a-Biological-Response-in-Receptor-Pharmacology-Evaluation-by-Fluorescence-Microscopy-pone.0122604.s008.ogv",
+      "mime": "application/ogg",
+      "size_bytes": 357322,
+      "width": 1004,
+      "height": 1002,
+      "duration_sec": 7.5,
+      "license": "CC BY 4.0",
+      "summary": "Real time images from Flp-In HEK 203 cells transiently expressing DOP-YFP receptors. Cells were treated with 10 µM of DTLET for 30 minutes. Images were acquired every 2 minutes. Clock in the top left corner indicates real elapsed time in mi"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "RNA Therapeutics and DNA Editing Jennifer Doudna.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/RNA_Therapeutics_and_DNA_Editing_Jennifer_Doudna.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/RNA_Therapeutics_and_DNA_Editing_Jennifer_Doudna.webm/960px-RNA_Therapeutics_and_DNA_Editing_Jennifer_Doudna.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "description_url": "https://commons.wikimedia.org/wiki/File:RNA_Therapeutics_and_DNA_Editing_Jennifer_Doudna.webm",
+      "mime": "video/webm",
+      "size_bytes": 48327968,
+      "width": 1920,
+      "height": 1080,
+      "duration_sec": 325.981,
+      "license": "CC BY 3.0",
+      "summary": "Jennifer Doudna from the University of California, Berkeley, introduces her lab’s groundbreaking work. They found that a protein called Cas9 acts like a precision tool that can be programmed to cut double stranded DNA, repair breaks and cor"
+    }
+  ]
+}
