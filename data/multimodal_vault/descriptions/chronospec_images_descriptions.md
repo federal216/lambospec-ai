@@ -1,6 +1,6 @@
 # ChronoSpec AI — Visual Reference Text Descriptions
 
-> **Harvested (UTC):** `2026-11-26 12:03:30 UTC`  
+> **Harvested (UTC):** `2026-11-27 11:55:24 UTC`  
 > **Binary Image Storage Mode:** `Capped WebP (<=120KB) + Text`
 
 ## 1. Rolex-Submariner.jpg

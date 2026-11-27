@@ -1,6 +1,6 @@
 {
-  "working_tree_mb": 25.4,
-  "git_history_mb": 16.4,
+  "working_tree_mb": 27.15,
+  "git_history_mb": 13.83,
   "multimodal_vault_mb": 1.02,
   "thumbnails_mb": 0.89,
   "thumbnail_quota_mb": 50.0,
@@ -30,6 +30,14 @@
       "size_mb": 0.89
     },
     {
+      "path": "lib/pdfs/sample_report.pdf",
+      "size_mb": 0.89
+    },
+    {
+      "path": "lib/pdfs/sample_cabinetscan_dossier.pdf",
+      "size_mb": 0.72
+    },
+    {
       "path": "public/presenter_poster.jpg",
       "size_mb": 0.68
     },
@@ -40,14 +48,6 @@
     {
       "path": "whop_lambospec_cover.jpg",
       "size_mb": 0.19
-    },
-    {
-      "path": "public/index.html",
-      "size_mb": 0.18
-    },
-    {
-      "path": "whop_cabinetscan_cover.jpg",
-      "size_mb": 0.18
     }
   ],
   "space_warning": false

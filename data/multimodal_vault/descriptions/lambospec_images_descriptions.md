@@ -1,6 +1,6 @@
 # LamboSpec AI — Visual Reference Text Descriptions
 
-> **Harvested (UTC):** `2026-11-26 12:02:55 UTC`  
+> **Harvested (UTC):** `2026-11-27 11:54:50 UTC`  
 > **Binary Image Storage Mode:** `Capped WebP (<=120KB) + Text`
 
 ## 1. Lamborghini Huracan Performante, IAA 2017, Frankfurt (1Y7A2827).jpg
@@ -58,7 +58,7 @@
 - **Binary Stored:** No (Text-only description kept)
 - **Visual Description:** Title: Lamborghini Urus SE DSC 8524.jpg | Summary: Lamborghini Urus SE in Böblingen | Original Resolution: 4637x2624 (image/jpeg) | License: CC BY-SA 4.0
 
-## 12. Lamborghini Urus S 1X7A6796.jpg
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/7/74/Lamborghini_Urus_S_1X7A6796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+## 12. Lamborghini Urus S 1X7A6798.jpg
+- **URL:** https://upload.wikimedia.org/wikipedia/commons/1/10/Lamborghini_Urus_S_1X7A6798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Binary Stored:** No (Text-only description kept)
-- **Visual Description:** Title: Lamborghini Urus S 1X7A6796.jpg | Summary: Lamborghini Urus S in Böblingen | Original Resolution: 5000x2681 (image/jpeg) | License: CC BY-SA 4.0
+- **Visual Description:** Title: Lamborghini Urus S 1X7A6798.jpg | Summary: Lamborghini Urus S in Böblingen | Original Resolution: 5726x2988 (image/jpeg) | License: CC BY-SA 4.0
