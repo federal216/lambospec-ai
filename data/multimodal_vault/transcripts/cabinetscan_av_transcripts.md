@@ -1,21 +1,13 @@
 # CabinetScan AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-11-26 12:03:28 UTC`  
+> **Harvested (UTC):** `2026-11-27 11:55:22 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Calcium and Magnesium Absorption Basics – Dr. Berg
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=ApxLTx5M45I
+- **Channel / Show:** Dr. Eric Berg DC
 - **Duration:** 392s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
-## Vitamin D and Calcium Absorption - Biochemistry Lesson
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=YEnxruA-bsk
-- **Duration:** 301s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -24,7 +16,18 @@ _Metadata indexed; no spoken transcript available._
 ## Calcium vs Magnesium: The Right Way to Take Them for Bone Health with Osteoporosis
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=SYMlKoLJUgU
+- **Channel / Show:** The Bone Builder System
 - **Duration:** 560s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## Calcium vs Magnesium: Are You Taking the Right Ratio for Optimal Health?
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=PCoxZNSPMEY
+- **Channel / Show:** High Performance Longevity
+- **Duration:** 51s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -78,9 +81,9 @@ Real time images from HeLa cells transiently expressing MOP-YFP receptors. Cells
 
 ---
 
-## LL-Q1860 (eng)-Neøn-pharmacologic.wav
+## LL-Q1860 (eng)-Aquild-pharmacological.wav
 - **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/5/51/LL-Q1860_%28eng%29-Ne%C3%B8n-pharmacologic.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- **URL:** https://upload.wikimedia.org/wikipedia/commons/7/70/LL-Q1860_%28eng%29-Aquild-pharmacological.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Duration:** 1s
 
 Audio pronunciation file from the Lingua Libre project.
@@ -133,11 +136,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Vitamin D and Calcium Absorption - Biochemistry Lesson
+## Should You Take Vitamin K and Vitamin D Together
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=YEnxruA-bsk
-- **Channel / Show:** JJ Medicine
-- **Duration:** 301s
+- **URL:** https://www.youtube.com/watch?v=OWfpvkkq8ao
+- **Channel / Show:** Talking With Docs
+- **Duration:** 782s
 
 _Metadata indexed; no spoken transcript available._
 

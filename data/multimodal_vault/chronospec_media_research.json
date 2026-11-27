@@ -1,7 +1,7 @@
 {
   "system": "chronospec",
   "display_name": "ChronoSpec AI",
-  "harvested_at_utc": "2026-11-26T12:03:44.005332+00:00",
+  "harvested_at_utc": "2026-11-27T11:55:39.236273+00:00",
   "counts": {
     "images_indexed": 11,
     "images_shrunk_webp": 4,
@@ -218,26 +218,26 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "audio",
-      "id": "huDeNKiThRA",
-      "title": "My Rolex has an issue",
-      "url": "https://www.youtube.com/watch?v=huDeNKiThRA",
-      "channel": "Bruce Williams",
-      "duration_sec": 207,
-      "view_count": 76391,
-      "thumbnail": "https://i.ytimg.com/vi/huDeNKiThRA/hqdefault.jpg",
+      "id": "Q_0abgt3i78",
+      "title": "Rolex Watchmaking – The Perpetual Rotor",
+      "url": "https://www.youtube.com/watch?v=Q_0abgt3i78",
+      "channel": "ROLEX",
+      "duration_sec": 18,
+      "view_count": 75802,
+      "thumbnail": "https://i.ytimg.com/vi/Q_0abgt3i78/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "audio",
-      "id": "Q_0abgt3i78",
-      "title": "Rolex Watchmaking – The Perpetual Rotor",
-      "url": "https://www.youtube.com/watch?v=Q_0abgt3i78",
-      "channel": "ROLEX",
-      "duration_sec": 18,
-      "view_count": 75749,
-      "thumbnail": "https://i.ytimg.com/vi/Q_0abgt3i78/hqdefault.jpg",
+      "id": "huDeNKiThRA",
+      "title": "My Rolex has an issue",
+      "url": "https://www.youtube.com/watch?v=huDeNKiThRA",
+      "channel": "Bruce Williams",
+      "duration_sec": 207,
+      "view_count": 76396,
+      "thumbnail": "https://i.ytimg.com/vi/huDeNKiThRA/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     }
@@ -251,7 +251,7 @@
       "url": "https://www.youtube.com/watch?v=oYY0bI_Aiqc",
       "channel": "Wristcheck",
       "duration_sec": 502,
-      "view_count": 3852399,
+      "view_count": 3856297,
       "thumbnail": "https://i.ytimg.com/vi/oYY0bI_Aiqc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -264,7 +264,7 @@
       "url": "https://www.youtube.com/watch?v=WFNSatG8Avo",
       "channel": "Broke Watch Fanatic",
       "duration_sec": 470,
-      "view_count": 18209,
+      "view_count": 18358,
       "thumbnail": "https://i.ytimg.com/vi/WFNSatG8Avo/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -277,7 +277,7 @@
       "url": "https://www.youtube.com/watch?v=kSRIQnOs6jM",
       "channel": "TheDubaiExpat",
       "duration_sec": 1939,
-      "view_count": 867822,
+      "view_count": 868515,
       "thumbnail": "https://i.ytimg.com/vi/kSRIQnOs6jM/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -303,7 +303,7 @@
       "url": "https://www.youtube.com/watch?v=mYuub_Z5HvQ",
       "channel": "Adrian Barker",
       "duration_sec": 681,
-      "view_count": 213011,
+      "view_count": 213125,
       "thumbnail": "https://i.ytimg.com/vi/mYuub_Z5HvQ/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -316,7 +316,7 @@
       "url": "https://www.youtube.com/watch?v=QtpxHKv9xqQ",
       "channel": "Talking Timepieces",
       "duration_sec": 40,
-      "view_count": 2415,
+      "view_count": 2417,
       "thumbnail": "https://i.ytimg.com/vi/QtpxHKv9xqQ/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""

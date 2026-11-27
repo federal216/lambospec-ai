@@ -1,6 +1,6 @@
 # Multimodal Intelligence Vault (Text Descriptions + 50-100 MB Capped Images + A/V Transcripts)
 
-> **Last Harvested:** `2026-11-26 12:03:44 UTC`  
+> **Last Harvested:** `2026-11-27 11:55:39 UTC`  
 > **Scope:** LamboSpec AI, CabinetScan AI, ChronoSpec AI  
 > **Private Repo Target:** `federal216/lambospec-ai`  
 > **Image Cutoff Policy:** WebP (`<= 120 KB`) stops at `thumbnails >= 50.0 MB` or `repo >= 80.0 MB`; after cutoff, only text descriptions are saved.
@@ -15,8 +15,8 @@
 
 ## 2. GitHub Storage & Quota Monitor (50-100 MB Image Cutoff)
 
-- **Working Tree Size:** `25.4 MB` (Image cutoff: `80.0 MB`)
-- **Git History (`.git`) Size:** `16.4 MB`
+- **Working Tree Size:** `27.15 MB` (Image cutoff: `80.0 MB`)
+- **Git History (`.git`) Size:** `13.83 MB`
 - **Thumbnails Folder Size:** `0.89 MB` (Quota: `50.0 MB`)
 - **Image Cutoff Reached (Text-Only Active):** `False`
 
@@ -26,8 +26,8 @@
 - `public/lambospec_reklam_muzikli.mp4` — `3.39 MB`
 - `public/lambospec_reklam_dikey.mp4` — `3.16 MB`
 - `sample_report.pdf` — `0.89 MB`
+- `lib/pdfs/sample_report.pdf` — `0.89 MB`
+- `lib/pdfs/sample_cabinetscan_dossier.pdf` — `0.72 MB`
 - `public/presenter_poster.jpg` — `0.68 MB`
 - `presenter_poster.jpg` — `0.68 MB`
 - `whop_lambospec_cover.jpg` — `0.19 MB`
-- `public/index.html` — `0.18 MB`
-- `whop_cabinetscan_cover.jpg` — `0.18 MB`

@@ -1,7 +1,7 @@
 {
   "system": "cabinetscan",
   "display_name": "CabinetScan AI",
-  "harvested_at_utc": "2026-11-26T12:03:28.041828+00:00",
+  "harvested_at_utc": "2026-11-27T11:55:22.217886+00:00",
   "counts": {
     "images_indexed": 10,
     "images_shrunk_webp": 4,
@@ -107,21 +107,6 @@
     },
     {
       "source": "Wikimedia Commons",
-      "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA -2 (43893898340).jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:2018.11.03_Continuous_Glucose_Monitor_14_day,_Washington,_DC_USA_-2_(43893898340).jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 4669610,
-      "width": 4240,
-      "height": 2832,
-      "duration_sec": null,
-      "license": "CC BY-SA 2.0",
-      "summary": "The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic,",
-      "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA -2 (43893898340).jpg | Summary: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Original Resolution: 4240x2832 (image/jpeg) | License: CC BY-SA 2.0"
-    },
-    {
-      "source": "Wikimedia Commons",
       "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893870560).jpg",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -134,6 +119,21 @@
       "license": "CC BY-SA 2.0",
       "summary": "The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic,",
       "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893870560).jpg | Summary: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Original Resolution: 2268x4032 (image/jpeg) | License: CC BY-SA 2.0"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893887260).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893887260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893887260%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893887260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:2018.11.03_Continuous_Glucose_Monitor_14_day,_Washington,_DC_USA_3458_(43893887260).jpg",
+      "mime": "image/jpeg",
+      "original_size_bytes": 3179594,
+      "width": 2268,
+      "height": 4032,
+      "duration_sec": null,
+      "license": "CC BY-SA 2.0",
+      "summary": "The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic,",
+      "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893887260).jpg | Summary: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Original Resolution: 2268x4032 (image/jpeg) | License: CC BY-SA 2.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -184,16 +184,16 @@
   "audio": [
     {
       "source": "Wikimedia Commons",
-      "title": "LL-Q1860 (eng)-Neøn-pharmacologic.wav",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/LL-Q1860_%28eng%29-Ne%C3%B8n-pharmacologic.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "LL-Q1860 (eng)-Aquild-pharmacological.wav",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/LL-Q1860_%28eng%29-Aquild-pharmacological.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "thumb_url": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-      "description_url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Ne%C3%B8n-pharmacologic.wav",
+      "description_url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Aquild-pharmacological.wav",
       "mime": "audio/wav",
-      "original_size_bytes": 130092,
+      "original_size_bytes": 117036,
       "width": 0,
       "height": 0,
-      "duration_sec": 1.3546666666666667,
-      "license": "CC0",
+      "duration_sec": 1.2186666666666666,
+      "license": "CC BY 4.0",
       "summary": "Audio pronunciation file from the Lingua Libre project."
     },
     {
@@ -250,7 +250,7 @@
       "url": "https://www.youtube.com/watch?v=JYQL7JEsF_4",
       "channel": "Dr Matt & Dr Mike",
       "duration_sec": 237,
-      "view_count": 372568,
+      "view_count": 372800,
       "thumbnail": "https://i.ytimg.com/vi/JYQL7JEsF_4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -258,13 +258,13 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "audio",
-      "id": "YEnxruA-bsk",
-      "title": "Vitamin D and Calcium Absorption - Biochemistry Lesson",
-      "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
-      "channel": "JJ Medicine",
-      "duration_sec": 301,
-      "view_count": 424850,
-      "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
+      "id": "OWfpvkkq8ao",
+      "title": "Should You Take Vitamin K and Vitamin D Together",
+      "url": "https://www.youtube.com/watch?v=OWfpvkkq8ao",
+      "channel": "Talking With Docs",
+      "duration_sec": 782,
+      "view_count": 782248,
+      "thumbnail": "https://i.ytimg.com/vi/OWfpvkkq8ao/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     }
@@ -276,23 +276,10 @@
       "id": "ApxLTx5M45I",
       "title": "Calcium and Magnesium Absorption Basics – Dr. Berg",
       "url": "https://www.youtube.com/watch?v=ApxLTx5M45I",
-      "channel": null,
+      "channel": "Dr. Eric Berg DC",
       "duration_sec": 392,
-      "view_count": null,
+      "view_count": 784371,
       "thumbnail": "https://i.ytimg.com/vi/ApxLTx5M45I/hqdefault.jpg",
-      "transcript_chars": 0,
-      "transcript_text": ""
-    },
-    {
-      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
-      "media_kind": "video",
-      "id": "YEnxruA-bsk",
-      "title": "Vitamin D and Calcium Absorption - Biochemistry Lesson",
-      "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
-      "channel": null,
-      "duration_sec": 301,
-      "view_count": null,
-      "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -302,10 +289,23 @@
       "id": "SYMlKoLJUgU",
       "title": "Calcium vs Magnesium: The Right Way to Take Them for Bone Health with Osteoporosis",
       "url": "https://www.youtube.com/watch?v=SYMlKoLJUgU",
-      "channel": null,
+      "channel": "The Bone Builder System",
       "duration_sec": 560,
-      "view_count": null,
+      "view_count": 5176,
       "thumbnail": "https://i.ytimg.com/vi/SYMlKoLJUgU/hqdefault.jpg",
+      "transcript_chars": 0,
+      "transcript_text": ""
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "PCoxZNSPMEY",
+      "title": "Calcium vs Magnesium: Are You Taking the Right Ratio for Optimal Health?",
+      "url": "https://www.youtube.com/watch?v=PCoxZNSPMEY",
+      "channel": "High Performance Longevity",
+      "duration_sec": 51,
+      "view_count": 149,
+      "thumbnail": "https://i.ytimg.com/vi/PCoxZNSPMEY/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -317,7 +317,7 @@
       "url": "https://www.youtube.com/watch?v=mH81Q9Dtodc",
       "channel": "Nucleus Medical Media",
       "duration_sec": 260,
-      "view_count": 1505177,
+      "view_count": 1505709,
       "thumbnail": "https://i.ytimg.com/vi/mH81Q9Dtodc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -330,7 +330,7 @@
       "url": "https://www.youtube.com/watch?v=uOcpsXMJcJk",
       "channel": "TED-Ed",
       "duration_sec": 253,
-      "view_count": 4809126,
+      "view_count": 4809447,
       "thumbnail": "https://i.ytimg.com/vi/uOcpsXMJcJk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -343,7 +343,7 @@
       "url": "https://www.youtube.com/watch?v=Y2N8iQ2Khxg",
       "channel": "Nucleus Medical Media",
       "duration_sec": 287,
-      "view_count": 124789,
+      "view_count": 124851,
       "thumbnail": "https://i.ytimg.com/vi/Y2N8iQ2Khxg/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""

@@ -1,7 +1,7 @@
 {
   "system": "lambospec",
   "display_name": "LamboSpec AI",
-  "harvested_at_utc": "2026-11-26T12:03:09.975961+00:00",
+  "harvested_at_utc": "2026-11-27T11:55:04.261419+00:00",
   "counts": {
     "images_indexed": 12,
     "images_shrunk_webp": 4,
@@ -197,18 +197,18 @@
     },
     {
       "source": "Wikimedia Commons",
-      "title": "Lamborghini Urus S 1X7A6796.jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Lamborghini_Urus_S_1X7A6796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lamborghini_Urus_S_1X7A6796.jpg/960px-Lamborghini_Urus_S_1X7A6796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_S_1X7A6796.jpg",
+      "title": "Lamborghini Urus S 1X7A6798.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Lamborghini_Urus_S_1X7A6798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lamborghini_Urus_S_1X7A6798.jpg/960px-Lamborghini_Urus_S_1X7A6798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_S_1X7A6798.jpg",
       "mime": "image/jpeg",
-      "original_size_bytes": 7397257,
-      "width": 5000,
-      "height": 2681,
+      "original_size_bytes": 9220222,
+      "width": 5726,
+      "height": 2988,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Urus S in Böblingen",
-      "text_description": "Title: Lamborghini Urus S 1X7A6796.jpg | Summary: Lamborghini Urus S in Böblingen | Original Resolution: 5000x2681 (image/jpeg) | License: CC BY-SA 4.0"
+      "text_description": "Title: Lamborghini Urus S 1X7A6798.jpg | Summary: Lamborghini Urus S in Böblingen | Original Resolution: 5726x2988 (image/jpeg) | License: CC BY-SA 4.0"
     }
   ],
   "audio": [
@@ -284,19 +284,6 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "audio",
-      "id": "ISYkPu3RC1o",
-      "title": "Lamborghini Huracán GT3 EVO2 testing at Monza: Starts, Pit Limiter, Downshifts & Pure V10 Sound!",
-      "url": "https://www.youtube.com/watch?v=ISYkPu3RC1o",
-      "channel": "19Bozzy92",
-      "duration_sec": 1013,
-      "view_count": 445939,
-      "thumbnail": "https://i.ytimg.com/vi/ISYkPu3RC1o/hqdefault.jpg",
-      "transcript_chars": 0,
-      "transcript_text": ""
-    },
-    {
-      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
-      "media_kind": "audio",
       "id": "DTIiyx3uG1M",
       "title": "NEW Lamborghini Huracan STO Walk-around During Corsa America Rally! | V10 BEAST Startup and SOUND",
       "url": "https://www.youtube.com/watch?v=DTIiyx3uG1M",
@@ -304,6 +291,19 @@
       "duration_sec": 319,
       "view_count": 573,
       "thumbnail": "https://i.ytimg.com/vi/DTIiyx3uG1M/hqdefault.jpg",
+      "transcript_chars": 0,
+      "transcript_text": ""
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "audio",
+      "id": "ISYkPu3RC1o",
+      "title": "Lamborghini Huracán GT3 EVO2 testing at Monza: Starts, Pit Limiter, Downshifts & Pure V10 Sound!",
+      "url": "https://www.youtube.com/watch?v=ISYkPu3RC1o",
+      "channel": "19Bozzy92",
+      "duration_sec": 1013,
+      "view_count": 446100,
+      "thumbnail": "https://i.ytimg.com/vi/ISYkPu3RC1o/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     }
@@ -315,9 +315,9 @@
       "id": "0IDdQ3AF_e0",
       "title": "8 Things to Check Before Buying a Used Lamborghini",
       "url": "https://www.youtube.com/watch?v=0IDdQ3AF_e0",
-      "channel": "LamboView",
+      "channel": null,
       "duration_sec": 981,
-      "view_count": 769,
+      "view_count": null,
       "thumbnail": "https://i.ytimg.com/vi/0IDdQ3AF_e0/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -328,9 +328,9 @@
       "id": "vPWxn0itQc8",
       "title": "What It Actually Costs to Own a Supercar for One Year",
       "url": "https://www.youtube.com/watch?v=vPWxn0itQc8",
-      "channel": "The Price of Luxury",
+      "channel": null,
       "duration_sec": 845,
-      "view_count": 0,
+      "view_count": null,
       "thumbnail": "https://i.ytimg.com/vi/vPWxn0itQc8/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -338,13 +338,13 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "video",
-      "id": "ndPUOCn5oso",
-      "title": "2015 Lamborghini LP610-4",
-      "url": "https://www.youtube.com/watch?v=ndPUOCn5oso",
-      "channel": "Playn Elite Trading ",
-      "duration_sec": 20,
-      "view_count": 36,
-      "thumbnail": "https://i.ytimg.com/vi/ndPUOCn5oso/hqdefault.jpg",
+      "id": "0jFNlTmb_gw",
+      "title": "Everything Wrong With This Abandoned Lamborghini Gallardo!",
+      "url": "https://www.youtube.com/watch?v=0jFNlTmb_gw",
+      "channel": null,
+      "duration_sec": 3743,
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/0jFNlTmb_gw/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -356,7 +356,7 @@
       "url": "https://www.youtube.com/watch?v=OhGVkUUSkWg",
       "channel": "German AutoHaus",
       "duration_sec": 895,
-      "view_count": 7388,
+      "view_count": 7399,
       "thumbnail": "https://i.ytimg.com/vi/OhGVkUUSkWg/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -382,7 +382,7 @@
       "url": "https://www.youtube.com/watch?v=W62gKmVN4cc",
       "channel": "Race Engine Build ltd",
       "duration_sec": 247,
-      "view_count": 324,
+      "view_count": 326,
       "thumbnail": "https://i.ytimg.com/vi/W62gKmVN4cc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""

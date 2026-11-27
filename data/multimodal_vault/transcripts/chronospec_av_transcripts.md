@@ -1,6 +1,6 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-11-26 12:03:44 UTC`  
+> **Harvested (UTC):** `2026-11-27 11:55:39 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane
@@ -99,21 +99,21 @@ This week on the SUPERLATIVE Podcast, host and aBlogtoWatch founder Ariel Adams 
 
 ---
 
-## My Rolex has an issue
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=huDeNKiThRA
-- **Channel / Show:** Bruce Williams
-- **Duration:** 207s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## Rolex Watchmaking – The Perpetual Rotor
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=Q_0abgt3i78
 - **Channel / Show:** ROLEX
 - **Duration:** 18s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## My Rolex has an issue
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=huDeNKiThRA
+- **Channel / Show:** Bruce Williams
+- **Duration:** 207s
 
 _Metadata indexed; no spoken transcript available._
 
