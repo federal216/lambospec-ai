@@ -1,6 +1,6 @@
 # Multimodal Intelligence Vault (Text Descriptions + 50-100 MB Capped Images + A/V Transcripts)
 
-> **Last Harvested:** `2026-11-27 11:55:39 UTC`  
+> **Last Harvested:** `2026-11-28 11:29:51 UTC`  
 > **Scope:** LamboSpec AI, CabinetScan AI, ChronoSpec AI  
 > **Private Repo Target:** `federal216/lambospec-ai`  
 > **Image Cutoff Policy:** WebP (`<= 120 KB`) stops at `thumbnails >= 50.0 MB` or `repo >= 80.0 MB`; after cutoff, only text descriptions are saved.
