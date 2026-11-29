@@ -1,6 +1,6 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-11-28 11:29:51 UTC`  
+> **Harvested (UTC):** `2026-11-29 11:41:39 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
@@ -33,16 +33,6 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## What Happened To My Rolex Hulk ? Does Your Watch Need Service ? Reading A Timegrapher...
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=8pbjpZeoU9E
-- **Channel / Show:** Federico Talks Watches
-- **Duration:** 393s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## How accurate are my watches: Omega, Rolex, Seiko +
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=mYuub_Z5HvQ
@@ -53,11 +43,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Timegrapher Tutorial: Explaining Amplitude, Beat Error, And Lift Angle (Weishi No. 1000)
+## What Happened To My Rolex Hulk ? Does Your Watch Need Service ? Reading A Timegrapher...
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=5id_Usqe1Ls
-- **Channel / Show:** The 1010 Watch Club
-- **Duration:** 704s
+- **URL:** https://www.youtube.com/watch?v=8pbjpZeoU9E
+- **Channel / Show:** Federico Talks Watches
+- **Duration:** 393s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## Quick Closeup - a Rolex Datejust 41 on a watch timegrapher (it needs service)
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=QtpxHKv9xqQ
+- **Channel / Show:** Talking Timepieces
+- **Duration:** 40s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -99,19 +99,21 @@ This week on the SUPERLATIVE Podcast, host and aBlogtoWatch founder Ariel Adams 
 
 ---
 
-## Every Watch Movement Maker Explained in 16 Minutes
+## Rolex Watchmaking – The Perpetual Rotor
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=S1tI5SsxHMo
-- **Duration:** 1002s
+- **URL:** https://www.youtube.com/watch?v=Q_0abgt3i78
+- **Channel / Show:** ROLEX
+- **Duration:** 18s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Miyota 9015 vs Rolex 3235 – Which Automatic Movement Is Better?
+## My Rolex has an issue
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=t2GxAcOw0qw
-- **Duration:** 678s
+- **URL:** https://www.youtube.com/watch?v=huDeNKiThRA
+- **Channel / Show:** Bruce Williams
+- **Duration:** 207s
 
 _Metadata indexed; no spoken transcript available._
 

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Lamborghini Global Owner Forums & Community Intelligence Registry",
-    "last_updated": "2026-11-28T11:28:58.927556+00:00",
+    "last_updated": "2026-11-29T11:40:38.660440+00:00",
     "monitored_communities": [
       "Lamborghini-Talk (Primary Global Registry & DIY Maintenance)",
       "FerrariChat (Exotic Cross-Shoppers & PPI Discussions)",
@@ -137,8 +137,29 @@
         "topic": "Huracan Common Issues",
         "query": "site:lamborghini-talk.com Huracan common problems maintenance costs"
       },
-      "results": [],
-      "crawled_at": "2026-11-28T11:28:26.287366+00:00"
+      "results": [
+        {
+          "title": "Huracan EVO Maintenance/Service costs - Lamborghini Talk",
+          "snippet": "I called over to both Austin and DallasLamborghiniand requested the pricing for the first three years ofmaintenanceon the EVO (see below). This reaffirmed just how good a deal the Lifestyle Pack is, especially, @ $3,400. 3 yearmaintenancepackage is included with the EVO AWD and part of...",
+          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fhuracan%2Devo%2Dmaintenance%2Dservice%2Dcosts.226875%2F&rut=4e0a339a786af00c6c05b51aeb2eee4771183b344bdb2e965c1c720f20fde657"
+        },
+        {
+          "title": "Huracan Problems/Common issues to look for - Lamborghini Talk",
+          "snippet": "It's got about 11,500Km on it. Before buying, is there anycommonissues with these things to look for? Front lift failure, Engine or trannys failures, anycommonelectricalproblems? I just turned 21 and looking for my 2nd supercar, though I can afford the car, I don't know if I can afford to throw in a new Engine or Transmission Lol.",
+          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fhuracan%2Dproblems%2Dcommon%2Dissues%2Dto%2Dlook%2Dfor.231732%2F&rut=ed647bb51e0ec5a7b5ecead53bcd31bec22763d557758e172abf56c923760013"
+        },
+        {
+          "title": "Maintenance my Huracan Qute - Lamborghini Talk",
+          "snippet": "Hi all, I have a dealer quote for themaintenancemyHuracan580 - 2016 with the below details: Engine Oil 10 93156667 385.00 $ Oil Filter 1...",
+          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fmaintenance%2Dmy%2Dhuracan%2Dqute.229977%2F&rut=0494e1d9a66777ea19b1dc12437b210ddffc3412fc8c8ff9bd488b89f2f86125"
+        },
+        {
+          "title": "Maintenance cost questions - Lamborghini Talk",
+          "snippet": "Home ForumsLamborghiniForumsHuracanJohn2219 J Does anyone have the dealer prices for the below repairs to a hurucan? Fogged tail light Serpentine belt replaced O2 sensor replacement New windshield New tires Brakes and rotors Air filter replacement. Pollen filter replacement",
+          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fmaintenance%2Dcost%2Dquestions.234448%2F&rut=148fe25f58a8f3074cd42e22c5d9bd9219225498426e0732bf9ec209cf9b5028"
+        }
+      ],
+      "crawled_at": "2026-11-29T11:40:02.982402+00:00"
     },
     {
       "target": {
@@ -147,7 +168,7 @@
         "query": "site:lamborghini-talk.com Huracan MagneRide leak CCB rotor wear"
       },
       "results": [],
-      "crawled_at": "2026-11-28T11:28:27.867547+00:00"
+      "crawled_at": "2026-11-29T11:40:04.623028+00:00"
     },
     {
       "target": {
@@ -156,7 +177,7 @@
         "query": "site:lamborghini-talk.com Aventador ISR clutch shudder release bearing cost"
       },
       "results": [],
-      "crawled_at": "2026-11-28T11:28:29.088959+00:00"
+      "crawled_at": "2026-11-29T11:40:06.044882+00:00"
     },
     {
       "target": {
@@ -165,7 +186,7 @@
         "query": "site:lamborghini-talk.com Gallardo e-gear snap reading clutch wear"
       },
       "results": [],
-      "crawled_at": "2026-11-28T11:28:30.275356+00:00"
+      "crawled_at": "2026-11-29T11:40:07.592205+00:00"
     },
     {
       "target": {
@@ -174,7 +195,7 @@
         "query": "site:lamborghini-talk.com Murcielago clutch replacement rear main seal"
       },
       "results": [],
-      "crawled_at": "2026-11-28T11:28:31.503420+00:00"
+      "crawled_at": "2026-11-29T11:40:08.712525+00:00"
     },
     {
       "target": {
@@ -183,7 +204,7 @@
         "query": "site:lamborghini-talk.com Diablo VT SV overheating wiring harness"
       },
       "results": [],
-      "crawled_at": "2026-11-28T11:28:32.559081+00:00"
+      "crawled_at": "2026-11-29T11:40:09.848480+00:00"
     },
     {
       "target": {
@@ -192,7 +213,7 @@
         "query": "site:lamborghini-talk.com Urus battery drain coolant leak thermostat"
       },
       "results": [],
-      "crawled_at": "2026-11-28T11:28:34.223958+00:00"
+      "crawled_at": "2026-11-29T11:40:11.342151+00:00"
     },
     {
       "target": {
@@ -201,7 +222,7 @@
         "query": "site:lamborghini-talk.com Revuelto delivery issues problems recall 2025 2026"
       },
       "results": [],
-      "crawled_at": "2026-11-28T11:28:35.761176+00:00"
+      "crawled_at": "2026-11-29T11:40:12.583928+00:00"
     },
     {
       "target": {
@@ -210,7 +231,7 @@
         "query": "site:lamborghini-talk.com Temerario V8 hybrid order waitlist allocation"
       },
       "results": [],
-      "crawled_at": "2026-11-28T11:28:37.255022+00:00"
+      "crawled_at": "2026-11-29T11:40:13.600327+00:00"
     },
     {
       "target": {
@@ -219,7 +240,7 @@
         "query": "site:ferrarichat.com Lamborghini vs Ferrari Huracan 488 reliability PPI"
       },
       "results": [],
-      "crawled_at": "2026-11-28T11:28:38.467064+00:00"
+      "crawled_at": "2026-11-29T11:40:15.282286+00:00"
     },
     {
       "target": {
@@ -228,7 +249,7 @@
         "query": "site:pistonheads.com Lamborghini ownership running costs maintenance"
       },
       "results": [],
-      "crawled_at": "2026-11-28T11:28:39.937642+00:00"
+      "crawled_at": "2026-11-29T11:40:16.538990+00:00"
     },
     {
       "target": {
@@ -237,7 +258,7 @@
         "query": "reddit r/lamborghini daily driving reliability ownership cost"
       },
       "results": [],
-      "crawled_at": "2026-11-28T11:28:41.010772+00:00"
+      "crawled_at": "2026-11-29T11:40:18.195446+00:00"
     }
   ]
 }

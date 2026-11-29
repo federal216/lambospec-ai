@@ -1,6 +1,6 @@
 # CabinetScan AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-11-28 11:29:34 UTC`  
+> **Harvested (UTC):** `2026-11-29 11:41:19 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Calcium and Magnesium Absorption Basics – Dr. Berg
@@ -13,21 +13,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Vitamin D and Calcium Absorption - Biochemistry Lesson
+## Calcium vs Magnesium: The Right Way to Take Them for Bone Health with Osteoporosis
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=YEnxruA-bsk
-- **Channel / Show:** JJ Medicine
-- **Duration:** 301s
+- **URL:** https://www.youtube.com/watch?v=SYMlKoLJUgU
+- **Channel / Show:** The Bone Builder System
+- **Duration:** 560s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Calcium vs Magnesium: Are You Taking the Right Ratio for Optimal Health?
+## Vitamin D and Calcium Absorption - Biochemistry Lesson
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=PCoxZNSPMEY
-- **Channel / Show:** High Performance Longevity
-- **Duration:** 51s
+- **URL:** https://www.youtube.com/watch?v=YEnxruA-bsk
+- **Channel / Show:** JJ Medicine
+- **Duration:** 301s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -53,11 +53,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## How Medications Reach Their Target Sites Within Your Body
+## How Your Body Metabolizes Medications
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=Y2N8iQ2Khxg
+- **URL:** https://www.youtube.com/watch?v=Fzh8mOOYywo
 - **Channel / Show:** Nucleus Medical Media
-- **Duration:** 287s
+- **Duration:** 269s
 
 _Metadata indexed; no spoken transcript available._
 

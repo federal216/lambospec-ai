@@ -1,6 +1,6 @@
 # CabinetScan AI — Visual Reference Text Descriptions
 
-> **Harvested (UTC):** `2026-11-28 11:29:19 UTC`  
+> **Harvested (UTC):** `2026-11-29 11:41:02 UTC`  
 > **Binary Image Storage Mode:** `Capped WebP (<=120KB) + Text`
 
 ## 1. Vitamine D3, Etos Winschoten (2020) 01.jpg

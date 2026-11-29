@@ -1,13 +1,12 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-11-28 11:29:16 UTC`  
+> **Harvested (UTC):** `2026-11-29 11:40:58 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
-## 8 Things to Check Before Buying a Used Lamborghini
+## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=0IDdQ3AF_e0
-- **Channel / Show:** LamboView
-- **Duration:** 981s
+- **URL:** https://www.youtube.com/watch?v=zdVD01CBwow
+- **Duration:** 61s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -16,18 +15,16 @@ _Metadata indexed; no spoken transcript available._
 ## The BEST Huracan! - Lamborghini Huracan Tecnica Review. 
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=hWyKT-48W7Y
-- **Channel / Show:** RichReviews
 - **Duration:** 1412s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
+## 2015 Lamborghini LP610-4
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=zdVD01CBwow
-- **Channel / Show:** 101 Motors
-- **Duration:** 61s
+- **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
+- **Duration:** 20s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -126,21 +123,21 @@ John Temerian is the CEO of a vintage exotic car dealership has the life story t
 
 ---
 
-## NEW Lamborghini Huracan STO Walk-around During Corsa America Rally! | V10 BEAST Startup and SOUND
+## Huracan Performante Startup + Rev
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=DTIiyx3uG1M
-- **Channel / Show:** Everyday Supercar Spotter
-- **Duration:** 319s
+- **URL:** https://www.youtube.com/watch?v=o_WXsvAlGHA
+- **Channel / Show:** People Like Cars
+- **Duration:** 12s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Lamborghini Huracán GT3 EVO2 testing at Monza: Starts, Pit Limiter, Downshifts & Pure V10 Sound!
+## Lamborghini Huracan Acceleration|Revs|Cold Start|POV Drive|V10 Symphony|City Drive
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=ISYkPu3RC1o
-- **Channel / Show:** 19Bozzy92
-- **Duration:** 1013s
+- **URL:** https://www.youtube.com/watch?v=4YlcEeEyHMM
+- **Channel / Show:** Brutal Acceleration
+- **Duration:** 1262s
 
 _Metadata indexed; no spoken transcript available._
 
