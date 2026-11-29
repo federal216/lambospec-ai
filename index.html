@@ -2420,6 +2420,11 @@
 
           if (document.getElementById('optLift')) document.getElementById('optLift').checked = true;
 
+          // PAYWALL: no analysis before payment. Show the checkout wall instead of results.
+          if (!paymentVerified) {
+            openCheckoutModal();
+            return;
+          }
           generateReport();
         }, 1700);
       };
