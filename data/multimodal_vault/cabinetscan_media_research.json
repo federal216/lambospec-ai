@@ -1,7 +1,7 @@
 {
   "system": "cabinetscan",
   "display_name": "CabinetScan AI",
-  "harvested_at_utc": "2026-11-28T11:29:34.399147+00:00",
+  "harvested_at_utc": "2026-11-29T11:41:19.404691+00:00",
   "counts": {
     "images_indexed": 10,
     "images_shrunk_webp": 4,
@@ -250,7 +250,7 @@
       "url": "https://www.youtube.com/watch?v=JYQL7JEsF_4",
       "channel": "Dr Matt & Dr Mike",
       "duration_sec": 237,
-      "view_count": 373090,
+      "view_count": 373472,
       "thumbnail": "https://i.ytimg.com/vi/JYQL7JEsF_4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -263,7 +263,7 @@
       "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
       "channel": "JJ Medicine",
       "duration_sec": 301,
-      "view_count": 425016,
+      "view_count": 425095,
       "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -278,8 +278,21 @@
       "url": "https://www.youtube.com/watch?v=ApxLTx5M45I",
       "channel": "Dr. Eric Berg DC",
       "duration_sec": 392,
-      "view_count": 784400,
+      "view_count": 784423,
       "thumbnail": "https://i.ytimg.com/vi/ApxLTx5M45I/hqdefault.jpg",
+      "transcript_chars": 0,
+      "transcript_text": ""
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "SYMlKoLJUgU",
+      "title": "Calcium vs Magnesium: The Right Way to Take Them for Bone Health with Osteoporosis",
+      "url": "https://www.youtube.com/watch?v=SYMlKoLJUgU",
+      "channel": "The Bone Builder System",
+      "duration_sec": 560,
+      "view_count": 5185,
+      "thumbnail": "https://i.ytimg.com/vi/SYMlKoLJUgU/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -291,21 +304,8 @@
       "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
       "channel": "JJ Medicine",
       "duration_sec": 301,
-      "view_count": 425016,
+      "view_count": 425095,
       "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
-      "transcript_chars": 0,
-      "transcript_text": ""
-    },
-    {
-      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
-      "media_kind": "video",
-      "id": "PCoxZNSPMEY",
-      "title": "Calcium vs Magnesium: Are You Taking the Right Ratio for Optimal Health?",
-      "url": "https://www.youtube.com/watch?v=PCoxZNSPMEY",
-      "channel": "High Performance Longevity",
-      "duration_sec": 51,
-      "view_count": 149,
-      "thumbnail": "https://i.ytimg.com/vi/PCoxZNSPMEY/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -317,7 +317,7 @@
       "url": "https://www.youtube.com/watch?v=mH81Q9Dtodc",
       "channel": "Nucleus Medical Media",
       "duration_sec": 260,
-      "view_count": 1506236,
+      "view_count": 1506727,
       "thumbnail": "https://i.ytimg.com/vi/mH81Q9Dtodc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -330,7 +330,7 @@
       "url": "https://www.youtube.com/watch?v=uOcpsXMJcJk",
       "channel": "TED-Ed",
       "duration_sec": 253,
-      "view_count": 4809791,
+      "view_count": 4810065,
       "thumbnail": "https://i.ytimg.com/vi/uOcpsXMJcJk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -338,13 +338,13 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "video",
-      "id": "Y2N8iQ2Khxg",
-      "title": "How Medications Reach Their Target Sites Within Your Body",
-      "url": "https://www.youtube.com/watch?v=Y2N8iQ2Khxg",
+      "id": "Fzh8mOOYywo",
+      "title": "How Your Body Metabolizes Medications",
+      "url": "https://www.youtube.com/watch?v=Fzh8mOOYywo",
       "channel": "Nucleus Medical Media",
-      "duration_sec": 287,
-      "view_count": 124910,
-      "thumbnail": "https://i.ytimg.com/vi/Y2N8iQ2Khxg/hqdefault.jpg",
+      "duration_sec": 269,
+      "view_count": 636634,
+      "thumbnail": "https://i.ytimg.com/vi/Fzh8mOOYywo/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
