@@ -1,21 +1,23 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-11-29 11:40:58 UTC`  
+> **Harvested (UTC):** `2026-11-30 13:10:23 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
-## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
+## 8 Things to Check Before Buying a Used Lamborghini
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=zdVD01CBwow
-- **Duration:** 61s
+- **URL:** https://www.youtube.com/watch?v=0IDdQ3AF_e0
+- **Channel / Show:** LamboView
+- **Duration:** 981s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## The BEST Huracan! - Lamborghini Huracan Tecnica Review. 
+## What It Actually Costs to Own a Supercar for One Year
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=hWyKT-48W7Y
-- **Duration:** 1412s
+- **URL:** https://www.youtube.com/watch?v=vPWxn0itQc8
+- **Channel / Show:** The Price of Luxury
+- **Duration:** 845s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -24,6 +26,7 @@ _Metadata indexed; no spoken transcript available._
 ## 2015 Lamborghini LP610-4
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
+- **Channel / Show:** Playn Elite Trading 
 - **Duration:** 20s
 
 _Metadata indexed; no spoken transcript available._
@@ -50,11 +53,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Lamborghini Aventador Gearbox Issues! 
+## Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=W62gKmVN4cc
-- **Channel / Show:** Race Engine Build ltd
-- **Duration:** 247s
+- **URL:** https://www.youtube.com/watch?v=hCuk-0HKUsE
+- **Channel / Show:** TheCarKraze
+- **Duration:** 412s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -123,21 +126,21 @@ John Temerian is the CEO of a vintage exotic car dealership has the life story t
 
 ---
 
-## Huracan Performante Startup + Rev
+## NEW Lamborghini Huracan STO Walk-around During Corsa America Rally! | V10 BEAST Startup and SOUND
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=o_WXsvAlGHA
-- **Channel / Show:** People Like Cars
-- **Duration:** 12s
+- **URL:** https://www.youtube.com/watch?v=DTIiyx3uG1M
+- **Channel / Show:** Everyday Supercar Spotter
+- **Duration:** 319s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Lamborghini Huracan Acceleration|Revs|Cold Start|POV Drive|V10 Symphony|City Drive
+## Lamborghini Huracán GT3 EVO2 testing at Monza: Starts, Pit Limiter, Downshifts & Pure V10 Sound!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=4YlcEeEyHMM
-- **Channel / Show:** Brutal Acceleration
-- **Duration:** 1262s
+- **URL:** https://www.youtube.com/watch?v=ISYkPu3RC1o
+- **Channel / Show:** 19Bozzy92
+- **Duration:** 1013s
 
 _Metadata indexed; no spoken transcript available._
 
