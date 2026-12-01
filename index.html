@@ -819,7 +819,7 @@
 
     
 
-    // ── Auto-download PDF on Paddle success return ──
+    // ── Auto-download PDF on checkout success return ──
     window.addEventListener('DOMContentLoaded', function() {
       if (paymentVerified) {
         setTimeout(function() { generateDossierPDF(); }, 600);
@@ -923,13 +923,6 @@
     }
   </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-  <!-- Paddle.js Checkout Overlay -->
-  <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
-  <script>
-    Paddle.Initialize({
-      token: 'live_04886bdb934a01da2532ef576a3'
-    });
-  </script>
 </head>
 <body class="min-h-screen font-sans selection:bg-orange-500 selection:text-white carbon-mesh">
 
@@ -974,14 +967,14 @@
       Don't buy a used Lamborghini until you run a <span class="text-transparent bg-clip-text badge-gradient">LamboSpec Audit</span>.
     </h1>
 
-    <!-- Prominent "Gerçek Değerinde Satın Alın" Value Proposition -->
+    <!-- Prominent fair-market-value proposition -->
     <div class="mt-5 max-w-2xl mx-auto bg-gradient-to-r from-emerald-950/60 via-zinc-900/90 to-emerald-950/60 border-2 border-emerald-500/40 rounded-2xl p-4 shadow-xl">
       <p class="text-sm sm:text-base font-extrabold text-white flex items-center justify-center gap-2">
         <span class="text-emerald-400 text-lg">🛡️</span>
         <span>Acquire Your Lamborghini at Genuine Fair Market Value.</span>
       </p>
       <p class="text-xs sm:text-sm text-emerald-200/90 font-medium mt-1.5 leading-relaxed">
-        Lamborghini aracınızı şişirilmiş galeri kârıyla değil; canlı müzayede emsalleri, eksik opsiyon cezaları ve gerçek mekanik kondisyonuyla tam değerinde satın alın.
+        Buy based on live auction comparables, deductions for missing options, and actual mechanical condition—not inflated dealer margins.
       </p>
     </div>
 
@@ -1736,7 +1729,7 @@
   </section>
 
   <!-- FOOTER -->
-  <!-- FOOTER WITH PADDLE COMPLIANCE LINKS (Terms, Privacy, Refund) -->
+  <!-- FOOTER WITH COMPLIANCE LINKS (Terms, Privacy, Refund) -->
   
   <!-- ════════════════════════════════════════════════════════════════════════════════ -->
   <!-- AUTONOMOUS HIGH-VALUE INTELLIGENCE ENGINES NETWORK (CROSS-DOMAIN AUTHORITY HUB) -->
@@ -1809,7 +1802,7 @@
           <span class="text-white font-extrabold text-sm tracking-wider">LAMBOSPEC AI</span>
           <span class="text-zinc-500 text-[11px] block sm:inline sm:ml-2">Autonomous Supercar Pre-Purchase Intelligence</span>
         </div>
-        <!-- Required Paddle Compliance Links -->
+        <!-- Required Compliance Links -->
         <div class="flex items-center space-x-4 text-xs font-semibold text-zinc-300">
           <button type="button" onclick="openLegalModal('terms')" class="hover:text-orange-400 transition cursor-pointer underline">Terms of Service</button>
           <span class="text-zinc-600">·</span>
@@ -1859,7 +1852,7 @@
         <h3 class="text-xl font-black text-white border-b border-zinc-800 pb-3">Privacy Notice</h3>
         <p class="text-zinc-400">Last updated: November 20, 2026</p>
         <p><strong>1. Information Collection:</strong> We collect customer email addresses solely for transaction receipts, dossier fulfillment, and customer support inquiries. Vehicle VINs or listing URLs submitted for analysis are stored confidentially.</p>
-        <p><strong>2. Payment Security:</strong> We do not store or process payment card numbers or banking credentials on our servers. All credit card, Apple Pay, and Google Pay transactions are securely processed by Paddle (PCI-DSS Level 1 certified).</p>
+        <p><strong>2. Payment Security:</strong> We do not store or process payment card numbers or banking credentials on our servers. All credit card, Apple Pay, and Google Pay transactions are securely processed by Whop and Dodo Payments (PCI-DSS Level 1 certified).</p>
         <p><strong>3. Third-Party Non-Disclosure:</strong> We never sell, lease, or distribute private client transaction data or target acquisition details to dealerships or third parties.</p>
         <p><strong>4. Contact & Inquiries:</strong> For data inquiries, please contact our Data Protection Officer at: <a href="mailto:lamborginichallenge2026@gmail.com" class="text-orange-400 underline">lamborginichallenge2026@gmail.com</a>.</p>
       </div>
@@ -1870,7 +1863,7 @@
         <p class="text-zinc-400">Last updated: November 20, 2026</p>
         <p><strong>1. 100% Satisfaction Guarantee:</strong> We stand behind our algorithmic supercar audits. If your LamboSpec Dossier fails to generate, contains verifiable valuation errors, or fails to uncover applicable chassis service alerts, you are entitled to a full refund.</p>
         <p><strong>2. Refund Window:</strong> Refund requests may be submitted within 14 calendar days of purchase by emailing your transaction reference ID to <a href="mailto:lamborginichallenge2026@gmail.com" class="text-orange-400 underline font-mono">lamborginichallenge2026@gmail.com</a>.</p>
-        <p><strong>3. Processing:</strong> Approved refunds are credited back to your original payment method within 3 to 5 business days via Paddle.</p>
+        <p><strong>3. Processing:</strong> Approved refunds are credited back to your original payment method within 3 to 7 business days via Whop or Dodo Payments.</p>
       </div>
 
       <div class="mt-6 pt-4 border-t border-zinc-800 text-right">
@@ -1981,7 +1974,7 @@
           </button>
         </div>
 
-        <!-- TAB 1: CARD (PADDLE ACTIVE) -->
+        <!-- TAB 1: CARD (DODO / WHOP ACTIVE) -->
         <div id="tabCardContent" class="space-y-4">
           <!-- Live Validation Error Box for Card -->
           <div id="cardErrorBox" class="hidden p-3 rounded-xl bg-rose-950/80 border border-rose-500 text-rose-300 text-xs font-mono flex items-center space-x-2 shadow-lg">
@@ -2218,8 +2211,6 @@
     // =====================================================
     //  PAYMENT GATEWAY CONFIG
     // =====================================================
-    // ── Paddle.js Checkout Config ──
-    const PADDLE_PRICE_ID = 'pri_01m7wnbynzbf08mydbbj8vgkd5';
     const CONTACT_EMAIL       = 'lamborginichallenge2026@gmail.com';
     const LAMBO_API_BASE_KEY  = 'FEDERAL216_API_BASE';
     const LAMBO_PENDING_KEY   = 'LAMBOSPEC_PENDING_ORDER';
@@ -2317,54 +2308,81 @@
       return null;
     }
 
-    // Detect Dodo / Whop / Payment success redirect (?paid=true, ?status=success, etc.)
-    (function() {
+    // Detect Dodo / Whop / Payment success redirect (?dodo_paid=true&payment_id=..., ?whop_paid=true)
+    (async function() {
       const p = new URLSearchParams(window.location.search);
-      if (p.get('paddle_success') || p.get('p_id') || p.get('checkout_id') || p.get('paid') || p.get('unlocked') || p.get('dodo_paid') || p.get('whop_paid') || p.get('payment_success') || p.get('status') === 'success' || p.get('payment_id')) {
-        paymentVerified = true;
-        setTimeout(function() {
-          if (typeof openCheckoutModal === 'function') openCheckoutModal();
-          var container = document.getElementById('checkoutFormContainer');
-          var success = document.getElementById('paySuccessState');
-          if (container) container.classList.add('hidden');
-          if (success) success.classList.remove('hidden');
+      const paymentId = p.get('payment_id') || p.get('paymentId') || '';
+      let pending = {};
+      try { pending = JSON.parse(localStorage.getItem(LAMBO_PENDING_KEY) || '{}'); } catch {}
+      const sessionId = p.get('session_id') || pending.sessionId || '';
+      const isWhopReturn = p.get('whop_paid') === 'true';
+      const isDodoReturn = Boolean(p.get('dodo_paid') === 'true' || p.get('payment_success') === 'true' || p.get('status') === 'success' || paymentId);
 
-          let pending = {};
-          try { pending = JSON.parse(localStorage.getItem(LAMBO_PENDING_KEY) || '{}'); } catch {}
-          const savedEmail = pending.email || getLamboCustomerEmail();
-          const succEmail = document.getElementById('succEmail');
-          if (succEmail && savedEmail) succEmail.innerText = savedEmail;
-          const succMethod = document.getElementById('succCardDetails');
-          if (succMethod) succMethod.innerText = p.get('whop_paid') ? 'Whop Checkout' : 'Dodo Payments';
-          const paymentId = p.get('payment_id') || p.get('paymentId') || '';
-          const sessionId = p.get('session_id') || pending.sessionId || '';
-          const succTxn = document.getElementById('succTxnId');
-          if (succTxn && (paymentId || sessionId)) succTxn.innerText = paymentId || sessionId;
+      if (!isWhopReturn && !isDodoReturn) return;
 
-          if (typeof generateDossierPDF === 'function') generateDossierPDF();
+      if (!isWhopReturn) {
+        if (!paymentId && !sessionId) return;
+        try {
+          const vRes = await fetch(getLamboApiUrl('/api/verify-payment'), {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              productKey: 'lambospec',
+              paymentMethod: 'dodo',
+              paymentId,
+              sessionId
+            })
+          });
+          const vData = await vRes.json().catch(() => ({}));
+          if (!vRes.ok || !vData.verified) {
+            console.warn('Dodo payment verification pending or unconfirmed:', vData);
+            return;
+          }
+        } catch (err) {
+          console.warn('Dodo payment verify request failed:', err);
+          return;
+        }
+      }
 
-          if (!sessionStorage.getItem('LAMBOSPEC_RETURN_DELIVERED')) {
-            sessionStorage.setItem('LAMBOSPEC_RETURN_DELIVERED', 'true');
-            const method = p.get('whop_paid') === 'true' ? 'whop' : (pending.paymentMethod || 'dodo');
-            if (paymentId || sessionId) {
-              deliverLamboPdfByEmail({
-                paymentMethod: method,
-                paymentId,
-                sessionId,
-                customerEmail: savedEmail
-              });
-            } else {
-              const banner = document.getElementById('lamboEmailDeliveryBanner');
-              if (banner) {
-                banner.classList.remove('hidden');
-                banner.innerText = savedEmail
-                  ? `📧 Official PDF Dossier is dispatched automatically to ${savedEmail} and karakoc.i@gmail.com.`
-                  : '📧 Official PDF Dossier is dispatched automatically to your checkout email and karakoc.i@gmail.com.';
-              }
+      paymentVerified = true;
+      setTimeout(function() {
+        if (typeof openCheckoutModal === 'function') openCheckoutModal();
+        var container = document.getElementById('checkoutFormContainer');
+        var success = document.getElementById('paySuccessState');
+        if (container) container.classList.add('hidden');
+        if (success) success.classList.remove('hidden');
+
+        const savedEmail = pending.email || getLamboCustomerEmail();
+        const succEmail = document.getElementById('succEmail');
+        if (succEmail && savedEmail) succEmail.innerText = savedEmail;
+        const succMethod = document.getElementById('succCardDetails');
+        if (succMethod) succMethod.innerText = isWhopReturn ? 'Whop Checkout' : 'Dodo Payments';
+        const succTxn = document.getElementById('succTxnId');
+        if (succTxn && (paymentId || sessionId)) succTxn.innerText = paymentId || sessionId;
+
+        if (typeof generateDossierPDF === 'function') generateDossierPDF();
+
+        if (!sessionStorage.getItem('LAMBOSPEC_RETURN_DELIVERED')) {
+          sessionStorage.setItem('LAMBOSPEC_RETURN_DELIVERED', 'true');
+          const method = isWhopReturn ? 'whop' : (pending.paymentMethod || 'dodo');
+          if (paymentId || sessionId) {
+            deliverLamboPdfByEmail({
+              paymentMethod: method,
+              paymentId,
+              sessionId,
+              customerEmail: savedEmail
+            });
+          } else {
+            const banner = document.getElementById('lamboEmailDeliveryBanner');
+            if (banner) {
+              banner.classList.remove('hidden');
+              banner.innerText = savedEmail
+                ? `📧 Official PDF Dossier is dispatched automatically to ${savedEmail} and karakoc.i@gmail.com.`
+                : '📧 Official PDF Dossier is dispatched automatically to your checkout email and karakoc.i@gmail.com.';
             }
           }
-        }, 800);
-      }
+        }
+      }, 400);
     })();
 
     
@@ -2710,7 +2728,7 @@
         }
         saveLamboPendingOrder({ paymentMethod: 'dodo' });
         const returnUrl = `${window.location.origin}${window.location.pathname}?payment_success=true&dodo_paid=true`;
-        const directDodoUrl = `https://test.checkout.dodopayments.com/buy/pdt_0NsdXpb0AXJ8AeTfGANYe?email=${encodeURIComponent(email)}`;
+        const directDodoUrl = `https://checkout.dodopayments.com/buy/pdt_0NsdaQ7P6h6NjAauG3k4P?quantity=1&email=${encodeURIComponent(email)}`;
         try {
           const res = await fetch(getLamboApiUrl('/api/dodo/initialize'), {
             method: 'POST',
@@ -3090,7 +3108,7 @@
           Autonomous pre-purchase defect forensics, historical auction valuation comps, and dealer negotiation counter-scripts for all 106 Lamborghini production models.
         </p>
         <p class="text-[11px] text-zinc-500 leading-relaxed max-w-md">
-          <strong>Merchant of Record Notice:</strong> Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries and returns.
+          <strong>Merchant of Record Notice:</strong> Orders are processed by our authorized global payment partners <strong>Whop</strong> and <strong>Dodo Payments</strong> (Apple Pay, Google Pay, Visa, Mastercard, Amex), alongside direct on-chain USDT/USDC settlement.
         </p>
       </div>
       <div class="space-y-3">
@@ -3119,7 +3137,7 @@
       <div class="flex items-center space-x-4 text-zinc-500">
         <span>🔒 256-bit SSL Encrypted</span>
         <span>•</span>
-        <span>Verified Merchant of Record: Paddle.com</span>
+        <span>Verified Checkout: Whop &amp; Dodo Payments</span>
       </div>
     </div>
         <!-- LEGAL COMPLIANCE & NON-AFFILIATION NOTICE -->

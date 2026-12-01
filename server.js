@@ -59,9 +59,11 @@ app.all('/api/dodo/initialize', dodoInitialize);
  * PDF Email Delivery & Payment Webhooks (Customer + karakoc.i@gmail.com)
  */
 const deliverPdf = require('./api/deliver-pdf');
+const verifyPayment = require('./api/verify-payment');
 const dodoWebhook = require('./api/webhooks/dodo');
 const whopWebhook = require('./api/webhooks/whop');
 app.all('/api/deliver-pdf', deliverPdf);
+app.all('/api/verify-payment', verifyPayment);
 app.all('/api/webhooks/dodo', dodoWebhook);
 app.all('/api/webhooks/whop', whopWebhook);
 
