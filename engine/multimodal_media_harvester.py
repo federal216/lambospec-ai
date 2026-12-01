@@ -2,24 +2,17 @@
 # -*- coding: utf-8 -*-
 """
 multimodal_media_harvester.py
-Autonomous Multimodal (Image -> Text + Capped WebP, Audio/Video -> Text Transcript)
-Intelligence Harvester for:
+Autonomous Multimodal Text-Only Synthesis Engine (Image/Video/Audio -> Detailed Written Descriptions + Takeaways):
   - LamboSpec AI (Supercar Pre-Purchase & CCB/ECU Forensics)
   - CabinetScan AI (Clinical Pharmacovigilance, Supplement Clashes & Wearables)
   - ChronoSpec AI (Rolex & Luxury Horology Counterfeit & Acoustic Forensics)
 
-Storage & Quota Rules:
-  1. IMAGES (50-100 MB Hard Cutoff):
-     - Shrinks large images to <= 120 KB WebP thumbnails ONLY while total repo
-       working tree < 80 MB AND thumbnail vault < 50 MB.
-     - Once the 50-100 MB cutoff is reached, NO more image binaries are added;
-       ONLY detailed written descriptions of images are saved.
-     - Every image always gets a detailed written description (via Gemini Vision /
-       LLaVA when available, plus Wikimedia metadata) in descriptions/*.md.
-  2. AUDIO & VIDEO (Transcribe -> Delete Binaries):
-     - Extracts YouTube transcripts (--js-runtimes node, with optional local
-       faster-whisper fallback) and Podcast RSS show notes.
-     - Temporary audio/video files are deleted immediately after text extraction.
+Strict Zero-Binary Storage Rules (Directive 2026-12-01):
+  1. ZERO MEDIA ARCHIVING: Never keep downloaded images, audio, or video files on GitHub or laptop.
+  2. DETAILED WRITTEN SYNTHESIS: Every inspected image or long-form video/podcast is converted into
+     exhaustive written visual/technical descriptions (`descriptions/*.md`) and full transcripts/notes
+     (`transcripts/*.md`), plus actionable structured insights in `pdf_improvement_insights.{md,json}`.
+  3. INSTANT CLEANUP: Any temporary media inspected via Vision/Whisper is deleted immediately.
 """
 
 import hashlib
@@ -58,12 +51,13 @@ HEADERS = {
     "User-Agent": "Federal216MultimodalVault/4.0 (https://github.com/federal216/lambospec-ai)"
 }
 
-# 50-100 MB image cutoff & compression settings
+# Strict text-only policy: zero image/video/audio binary files archived
+ALLOW_MEDIA_ARCHIVING = False
 MAX_IMAGE_WIDTH = 800
-MAX_IMAGE_BYTES = 120 * 1024       # Each WebP thumbnail <= 120 KB
-MAX_IMAGES_PER_SYSTEM = 4
-THUMB_VAULT_MAX_MB = 50.0          # Stop adding image binaries once thumbnails >= 50 MB
-REPO_IMAGE_CUTOFF_MB = 80.0        # Stop adding image binaries once repo >= 80 MB (50-100 MB guard)
+MAX_IMAGE_BYTES = 0
+MAX_IMAGES_PER_SYSTEM = 0
+THUMB_VAULT_MAX_MB = 0.0
+REPO_IMAGE_CUTOFF_MB = 0.0
 GITHUB_HARD_FILE_LIMIT_MB = 100.0
 
 SYSTEM_TARGETS = {
@@ -209,17 +203,17 @@ def query_wikimedia_media(search_query: str, filetype=None, limit: int = 4):
 
 
 def describe_image_text(img_path: Path, item: dict, focus: str) -> str:
-    """Produces a detailed text description of an image (via Orkestra Vision AI if available, else metadata)."""
+    """Produces a detailed written visual breakdown & PDF-ready engineering takeaway (via Orkestra Vision AI if available)."""
     analyzer = Path(r"C:\orkestra\vision_audio_analyzer.py")
     if analyzer.exists() and img_path and img_path.exists():
         prompt = (
-            f"Concisely describe the technical visual details in this reference image "
-            f"(focus: {focus}) in 2-3 factual sentences."
+            f"Provide a thorough written forensic description of every relevant detail in this reference image "
+            f"(domain focus: {focus}) and list concrete verification takeaways useful for an audit PDF."
         )
         try:
             res = subprocess.run(
-                [sys.executable, str(analyzer), str(img_path), "--prompt", prompt],
-                capture_output=True, text=True, timeout=30, encoding="utf-8", errors="replace"
+                [sys.executable, str(analyzer), str(img_path), "--prompt", prompt, "--delete-after"],
+                capture_output=True, text=True, timeout=45, encoding="utf-8", errors="replace"
             )
             if res.returncode == 0 and res.stdout.strip():
                 return res.stdout.strip()
@@ -227,72 +221,23 @@ def describe_image_text(img_path: Path, item: dict, focus: str) -> str:
             pass
     parts = [f"Title: {item.get('title', 'Unknown')}"]
     if item.get("summary"):
-        parts.append(f"Summary: {item['summary']}")
+        parts.append(f"Visual Context: {item['summary']}")
     if item.get("width") and item.get("height"):
-        parts.append(f"Original Resolution: {item['width']}x{item['height']} ({item.get('mime', 'image')})")
+        parts.append(f"Source Dimensions: {item['width']}x{item['height']} ({item.get('mime', 'image')})")
     if item.get("license"):
-        parts.append(f"License: {item['license']}")
+        parts.append(f"Attribution: {item['license']}")
     return " | ".join(parts)
 
 
 def process_image_with_quota(item: dict, sys_key: str, index_num: int, focus: str, allow_binary: bool):
     """
-    If within 50-100 MB image quota: shrinks image to <=120KB WebP and describes it in text.
-    If over quota (or binary disabled): inspects temporarily in memory/tmp, writes text description,
-    and deletes the image binary immediately.
+    Zero-archive mode: fetches image only into an ephemeral temp folder if vision analysis is available,
+    generates a detailed written description, and immediately deletes the temporary image binary.
     """
     dl_url = item.get("thumb_url") or item.get("url")
     if not dl_url:
         return None, describe_image_text(None, item, focus)
 
-    sys_dir = THUMBS_DIR / sys_key
-    h_short = hashlib.sha256(item["url"].encode("utf-8")).hexdigest()[:10]
-    out_path = sys_dir / f"{sys_key}_{index_num:02d}_{h_short}.webp"
-
-    if allow_binary and HAS_PIL:
-        sys_dir.mkdir(parents=True, exist_ok=True)
-        if out_path.exists() and out_path.stat().st_size <= MAX_IMAGE_BYTES:
-            desc = describe_image_text(out_path, item, focus)
-            return {
-                "local_path": str(out_path.relative_to(BASE_DIR)).replace("\\", "/"),
-                "bytes": out_path.stat().st_size,
-                "sha256": hashlib.sha256(out_path.read_bytes()).hexdigest(),
-            }, desc
-
-        try:
-            raw = http_get_bytes(dl_url, timeout=25, max_bytes=12 * 1024 * 1024)
-            img = Image.open(io.BytesIO(raw)).convert("RGB")
-            width_target = MAX_IMAGE_WIDTH
-            data = b""
-            resized = img
-            while width_target >= 320:
-                resized = img
-                if img.width > width_target:
-                    new_h = int(img.height * (width_target / img.width))
-                    resized = img.resize((width_target, max(1, new_h)), Image.Resampling.LANCZOS)
-                for q in (78, 66, 54, 42):
-                    buf = io.BytesIO()
-                    resized.save(buf, format="WEBP", quality=q, method=6)
-                    data = buf.getvalue()
-                    if len(data) <= MAX_IMAGE_BYTES:
-                        break
-                if len(data) <= MAX_IMAGE_BYTES:
-                    break
-                width_target -= 160
-            out_path.write_bytes(data)
-            saved_info = {
-                "local_path": str(out_path.relative_to(BASE_DIR)).replace("\\", "/"),
-                "bytes": len(data),
-                "width": resized.width,
-                "height": resized.height,
-                "sha256": hashlib.sha256(data).hexdigest(),
-            }
-            desc = describe_image_text(out_path, item, focus)
-            return saved_info, desc
-        except Exception as e:
-            print(f"    [!] Image shrink skip ({dl_url[:45]}): {e}")
-
-    # Text-only mode (after 50-100 MB cutoff or if binary skipped): inspect via tmp & delete
     if Path(r"C:\orkestra\vision_audio_analyzer.py").exists():
         try:
             with tempfile.TemporaryDirectory() as tmpdir:
@@ -481,11 +426,10 @@ def measure_repo_storage():
     }
 
 
-def harvest_system(sys_key: str, cfg: dict, allow_image_binaries: bool):
-    mode_lbl = "WebP+Text" if allow_image_binaries else "TEXT-ONLY (50-100MB Cap Reached)"
-    print(f"\n[*] Harvesting {cfg['display_name']} ({sys_key}) | Image Mode: {mode_lbl}")
+def harvest_system(sys_key: str, cfg: dict, allow_image_binaries: bool = False):
+    print(f"\n[*] Harvesting {cfg['display_name']} ({sys_key}) | Storage Policy: TEXT-ONLY SYNTHESIS (0 Media Binaries)")
 
-    # 1. IMAGES -> Text descriptions (plus <=120KB WebP only while under 50-100 MB cap)
+    # 1. IMAGES -> Exhaustive written descriptions only (temporary binary deleted immediately)
     images = []
     seen_img = set()
     for q in cfg["image_queries"]:
@@ -501,15 +445,13 @@ def harvest_system(sys_key: str, cfg: dict, allow_image_binaries: bool):
         f"# {cfg['display_name']} — Visual Reference Text Descriptions",
         "",
         f"> **Harvested (UTC):** `{datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')}`  ",
-        f"> **Binary Image Storage Mode:** `{'Capped WebP (<=120KB) + Text' if allow_image_binaries else 'Text-Only (50-100 MB cap reached)'}`",
+        "> **Binary Image Storage Mode:** `Text-Only Synthesis (Zero Archived Media Policy)`",
         "",
     ]
 
     for idx, item in enumerate(images, 1):
-        mime = (item.get("mime") or "").lower()
-        store_bin = allow_image_binaries and (shrunk_count < MAX_IMAGES_PER_SYSTEM) and mime in ("image/jpeg", "image/png", "image/webp")
         saved_info, text_desc = process_image_with_quota(
-            item, sys_key, shrunk_count + 1, cfg["vision_focus"], allow_binary=store_bin
+            item, sys_key, idx, cfg["vision_focus"], allow_binary=False
         )
         item["text_description"] = text_desc
         if saved_info:
@@ -601,35 +543,53 @@ def harvest_system(sys_key: str, cfg: dict, allow_image_binaries: bool):
 def write_summary_reports(results: dict, storage: dict):
     now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
     lines = [
-        "# Multimodal Intelligence Vault (Text Descriptions + 50-100 MB Capped Images + A/V Transcripts)",
+        "# Multimodal Intelligence Vault (Text-Only Descriptions, Transcripts & PDF Insights)",
         "",
         f"> **Last Harvested:** `{now_str}`  ",
         "> **Scope:** LamboSpec AI, CabinetScan AI, ChronoSpec AI  ",
         "> **Private Repo Target:** `federal216/lambospec-ai`  ",
-        f"> **Image Cutoff Policy:** WebP (`<= {storage['max_image_kb']} KB`) stops at `thumbnails >= {storage['thumbnail_quota_mb']} MB` or `repo >= {storage['repo_image_cutoff_mb']} MB`; after cutoff, only text descriptions are saved.",
+        "> **Media Storage Policy:** ZERO archived image/video/audio binaries. Visual & long-form A/V sources are converted into detailed written descriptions, transcripts, and PDF improvement takeaways only.",
         "",
-        "## 1. Harvested Media, Visual Text Descriptions & Transcripts",
+        "## 1. Harvested Text Descriptions, Transcripts & Takeaways",
         "",
-        "| AI System | WebP / Text Desc | Audio | Videos | Transcripts | Text Vaults |",
+        "| AI System | Text Desc | Audio | Videos | Transcripts | Text Vaults |",
         "|---|---:|---:|---:|---:|---|",
+    ]
+    insights_payload = {"generated_utc": now_str, "policy": "text-only-no-media-archives", "systems": {}}
+    insight_md = [
+        "# Actionable PDF Improvement Takeaways (Derived From Visual & A/V Text Synthesis)",
+        "",
+        f"> **Generated (UTC):** `{now_str}`  ",
+        "> **Policy:** No images or videos stored on GitHub or laptop; insights feed directly into dossier PDF enhancements.",
+        "",
     ]
     for k, r in results.items():
         c = r["counts"]
         lines.append(
-            f"| **{r['display_name']}** | {c['images_shrunk_webp']} / {c['images_indexed']} | "
+            f"| **{r['display_name']}** | {c['images_indexed']} | "
             f"{c['audio_indexed']} | {c['videos_indexed']} | "
             f"{c['items_with_text_transcript_or_notes']} | "
             f"`descriptions/{k}_images_descriptions.md` & `transcripts/{k}_av_transcripts.md` |"
         )
+        key_takeaways = [
+            (it.get("title") or "Untitled", (it.get("text_description") or it.get("transcript_text") or it.get("transcript_or_notes") or it.get("summary") or "")[:320])
+            for it in (r.get("images", [])[:4] + r.get("videos", [])[:4] + r.get("audio", [])[:3])
+            if (it.get("text_description") or it.get("transcript_text") or it.get("transcript_or_notes") or it.get("summary"))
+        ]
+        insights_payload["systems"][k] = [{"title": t, "excerpt": ex} for t, ex in key_takeaways]
+        insight_md.append(f"## {r['display_name']} (`{k}`)")
+        for t, ex in key_takeaways:
+            insight_md.append(f"- **{t}:** {ex}")
+        insight_md.append("")
 
     lines.extend([
         "",
-        "## 2. GitHub Storage & Quota Monitor (50-100 MB Image Cutoff)",
+        "## 2. GitHub Storage Monitor (Zero Media Archive Enforced)",
         "",
-        f"- **Working Tree Size:** `{storage['working_tree_mb']} MB` (Image cutoff: `{storage['repo_image_cutoff_mb']} MB`)",
+        f"- **Working Tree Size:** `{storage['working_tree_mb']} MB`",
         f"- **Git History (`.git`) Size:** `{storage['git_history_mb']} MB`",
-        f"- **Thumbnails Folder Size:** `{storage['thumbnails_mb']} MB` (Quota: `{storage['thumbnail_quota_mb']} MB`)",
-        f"- **Image Cutoff Reached (Text-Only Active):** `{storage['image_quota_reached_text_only']}`",
+        f"- **Thumbnails Folder Size:** `{storage['thumbnails_mb']} MB` (Target: `0.0 MB`)",
+        f"- **Text-Only Policy Active:** `True`",
         "",
         "### Largest Files Currently in Repository",
     ])
@@ -638,18 +598,30 @@ def write_summary_reports(results: dict, storage: dict):
 
     (VAULT_DIR / "MULTIMODAL_VAULT_INDEX.md").write_text("\n".join(lines), encoding="utf-8")
     (VAULT_DIR / "storage_report.json").write_text(json.dumps(storage, indent=2), encoding="utf-8")
+    (VAULT_DIR / "pdf_improvement_insights.md").write_text("\n".join(insight_md), encoding="utf-8")
+    (VAULT_DIR / "pdf_improvement_insights.json").write_text(json.dumps(insights_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def purge_archived_media():
+    """Remove any leftover archived image/video binaries in thumbnails/ (descriptions remain intact)."""
+    removed = 0
+    if THUMBS_DIR.exists():
+        for p in THUMBS_DIR.rglob("*"):
+            if p.is_file() and p.suffix.lower() in {".webp", ".jpg", ".jpeg", ".png", ".mp4", ".webm", ".mkv", ".mp3", ".wav", ".ogg"}:
+                p.unlink(missing_ok=True)
+                removed += 1
+    if removed:
+        print(f"    [*] Purged {removed} archived media binary files (text-only policy).")
 
 
 def main():
     print("=" * 75)
-    print("  MULTIMODAL TRANSCRIPTION + TEXT-DESCRIPTION + 50-100MB IMAGE GUARD")
+    print("  MULTIMODAL TEXT-ONLY SYNTHESIS (ZERO MEDIA ARCHIVING + PDF INSIGHTS)")
     print("  Targets: LamboSpec AI | CabinetScan AI | ChronoSpec AI")
     print("=" * 75)
 
-    pre_storage = measure_repo_storage()
-    allow_img_bin = not pre_storage["image_quota_reached_text_only"]
-    if not allow_img_bin:
-        print(f"[!] Image cutoff reached (Repo {pre_storage['working_tree_mb']} MB / Thumbs {pre_storage['thumbnails_mb']} MB). Switching to TEXT-ONLY image descriptions!")
+    purge_archived_media()
+    allow_img_bin = False
 
     results = {}
     for sys_key, cfg in SYSTEM_TARGETS.items():
@@ -659,7 +631,7 @@ def main():
     write_summary_reports(results, post_storage)
 
     print("\n" + "=" * 75)
-    print(f"[✓] Complete! Working tree: {post_storage['working_tree_mb']} MB | .git: {post_storage['git_history_mb']} MB | Thumbs: {post_storage['thumbnails_mb']} MB")
+    print(f"[OK] Complete! Text-only mode | Working tree: {post_storage['working_tree_mb']} MB | Thumbs: {post_storage['thumbnails_mb']} MB")
     print("=" * 75)
 
 
