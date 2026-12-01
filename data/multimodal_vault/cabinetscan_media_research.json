@@ -1,7 +1,7 @@
 {
   "system": "cabinetscan",
   "display_name": "CabinetScan AI",
-  "harvested_at_utc": "2026-12-01T14:10:20.533707+00:00",
+  "harvested_at_utc": "2026-12-01T20:40:58.363435+00:00",
   "counts": {
     "images_indexed": 10,
     "images_shrunk_webp": 0,
@@ -230,7 +230,7 @@
       "url": "https://www.youtube.com/watch?v=JYQL7JEsF_4",
       "channel": "Dr Matt & Dr Mike",
       "duration_sec": 237,
-      "view_count": 374305,
+      "view_count": 374471,
       "thumbnail": "https://i.ytimg.com/vi/JYQL7JEsF_4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -238,13 +238,13 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "audio",
-      "id": "OWfpvkkq8ao",
-      "title": "Should You Take Vitamin K and Vitamin D Together",
-      "url": "https://www.youtube.com/watch?v=OWfpvkkq8ao",
-      "channel": "Talking With Docs",
-      "duration_sec": 782,
-      "view_count": 785117,
-      "thumbnail": "https://i.ytimg.com/vi/OWfpvkkq8ao/hqdefault.jpg",
+      "id": "YEnxruA-bsk",
+      "title": "Vitamin D and Calcium Absorption - Biochemistry Lesson",
+      "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
+      "channel": "JJ Medicine",
+      "duration_sec": 301,
+      "view_count": 425340,
+      "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     }
@@ -258,8 +258,21 @@
       "url": "https://www.youtube.com/watch?v=ApxLTx5M45I",
       "channel": "Dr. Eric Berg DC",
       "duration_sec": 392,
-      "view_count": 784477,
+      "view_count": 784480,
       "thumbnail": "https://i.ytimg.com/vi/ApxLTx5M45I/hqdefault.jpg",
+      "transcript_chars": 0,
+      "transcript_text": ""
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "YEnxruA-bsk",
+      "title": "Vitamin D and Calcium Absorption - Biochemistry Lesson",
+      "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
+      "channel": "JJ Medicine",
+      "duration_sec": 301,
+      "view_count": 425338,
+      "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -279,25 +292,12 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "video",
-      "id": "YEnxruA-bsk",
-      "title": "Vitamin D and Calcium Absorption - Biochemistry Lesson",
-      "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
-      "channel": "JJ Medicine",
-      "duration_sec": 301,
-      "view_count": 425322,
-      "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
-      "transcript_chars": 0,
-      "transcript_text": ""
-    },
-    {
-      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
-      "media_kind": "video",
       "id": "mH81Q9Dtodc",
       "title": "How Medications Get Absorbed By Your Body",
       "url": "https://www.youtube.com/watch?v=mH81Q9Dtodc",
       "channel": "Nucleus Medical Media",
       "duration_sec": 260,
-      "view_count": 1507904,
+      "view_count": 1508109,
       "thumbnail": "https://i.ytimg.com/vi/mH81Q9Dtodc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -310,7 +310,7 @@
       "url": "https://www.youtube.com/watch?v=uOcpsXMJcJk",
       "channel": "TED-Ed",
       "duration_sec": 253,
-      "view_count": 4810877,
+      "view_count": 4811036,
       "thumbnail": "https://i.ytimg.com/vi/uOcpsXMJcJk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -318,13 +318,13 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "video",
-      "id": "kkUxUBoM-hM",
-      "title": "Pharmacokinetics | Drug Absorption",
-      "url": "https://www.youtube.com/watch?v=kkUxUBoM-hM",
-      "channel": "Ninja Nerd",
-      "duration_sec": 2572,
-      "view_count": 1204203,
-      "thumbnail": "https://i.ytimg.com/vi/kkUxUBoM-hM/hqdefault.jpg",
+      "id": "L1W0q1kEof4",
+      "title": "Pharmacokinetics: How Drugs Move Through the Body",
+      "url": "https://www.youtube.com/watch?v=L1W0q1kEof4",
+      "channel": "Professor Dave Explains",
+      "duration_sec": 475,
+      "view_count": 499837,
+      "thumbnail": "https://i.ytimg.com/vi/L1W0q1kEof4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },

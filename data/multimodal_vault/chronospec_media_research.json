@@ -1,7 +1,7 @@
 {
   "system": "chronospec",
   "display_name": "ChronoSpec AI",
-  "harvested_at_utc": "2026-12-01T14:10:39.581165+00:00",
+  "harvested_at_utc": "2026-12-01T20:41:16.650917+00:00",
   "counts": {
     "images_indexed": 11,
     "images_shrunk_webp": 0,
@@ -203,7 +203,7 @@
       "url": "https://www.youtube.com/watch?v=Q_0abgt3i78",
       "channel": "ROLEX",
       "duration_sec": 18,
-      "view_count": 76119,
+      "view_count": 76154,
       "thumbnail": "https://i.ytimg.com/vi/Q_0abgt3i78/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -211,13 +211,13 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "audio",
-      "id": "LKKQ6tGFiC0",
-      "title": "How to Wind a Rolex Watch",
-      "url": "https://www.youtube.com/watch?v=LKKQ6tGFiC0",
-      "channel": "Bob's Watches - Buy & Sell Rolex",
-      "duration_sec": 134,
-      "view_count": 620561,
-      "thumbnail": "https://i.ytimg.com/vi/LKKQ6tGFiC0/hqdefault.jpg",
+      "id": "huDeNKiThRA",
+      "title": "My Rolex has an issue",
+      "url": "https://www.youtube.com/watch?v=huDeNKiThRA",
+      "channel": "Bruce Williams",
+      "duration_sec": 207,
+      "view_count": 76414,
+      "thumbnail": "https://i.ytimg.com/vi/huDeNKiThRA/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     }
@@ -231,7 +231,7 @@
       "url": "https://www.youtube.com/watch?v=WFNSatG8Avo",
       "channel": "Broke Watch Fanatic",
       "duration_sec": 470,
-      "view_count": 19037,
+      "view_count": 19084,
       "thumbnail": "https://i.ytimg.com/vi/WFNSatG8Avo/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -244,7 +244,7 @@
       "url": "https://www.youtube.com/watch?v=oYY0bI_Aiqc",
       "channel": "Wristcheck",
       "duration_sec": 502,
-      "view_count": 3873499,
+      "view_count": 3874446,
       "thumbnail": "https://i.ytimg.com/vi/oYY0bI_Aiqc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -257,8 +257,21 @@
       "url": "https://www.youtube.com/watch?v=kSRIQnOs6jM",
       "channel": "TheDubaiExpat",
       "duration_sec": 1939,
-      "view_count": 871637,
+      "view_count": 871726,
       "thumbnail": "https://i.ytimg.com/vi/kSRIQnOs6jM/hqdefault.jpg",
+      "transcript_chars": 0,
+      "transcript_text": ""
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "mYuub_Z5HvQ",
+      "title": "How accurate are my watches: Omega, Rolex, Seiko +",
+      "url": "https://www.youtube.com/watch?v=mYuub_Z5HvQ",
+      "channel": "Adrian Barker",
+      "duration_sec": 681,
+      "view_count": 213429,
+      "thumbnail": "https://i.ytimg.com/vi/mYuub_Z5HvQ/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -270,21 +283,8 @@
       "url": "https://www.youtube.com/watch?v=5id_Usqe1Ls",
       "channel": "The 1010 Watch Club",
       "duration_sec": 704,
-      "view_count": 167204,
+      "view_count": 167254,
       "thumbnail": "https://i.ytimg.com/vi/5id_Usqe1Ls/hqdefault.jpg",
-      "transcript_chars": 0,
-      "transcript_text": ""
-    },
-    {
-      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
-      "media_kind": "video",
-      "id": "8pbjpZeoU9E",
-      "title": "What Happened To My Rolex Hulk ? Does Your Watch Need Service ? Reading A Timegrapher...",
-      "url": "https://www.youtube.com/watch?v=8pbjpZeoU9E",
-      "channel": "Federico Talks Watches",
-      "duration_sec": 393,
-      "view_count": 28875,
-      "thumbnail": "https://i.ytimg.com/vi/8pbjpZeoU9E/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },

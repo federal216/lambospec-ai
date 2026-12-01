@@ -1,6 +1,6 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-01 14:09:59 UTC`  
+> **Harvested (UTC):** `2026-12-01 20:40:39 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## 8 Things to Check Before Buying a Used Lamborghini
@@ -13,21 +13,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
+## What It Actually Costs to Own a Supercar for One Year
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=zdVD01CBwow
-- **Channel / Show:** 101 Motors
-- **Duration:** 61s
+- **URL:** https://www.youtube.com/watch?v=vPWxn0itQc8
+- **Channel / Show:** The Price of Luxury
+- **Duration:** 845s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## The BEST Huracan! - Lamborghini Huracan Tecnica Review. 
+## Everything Wrong With This Abandoned Lamborghini Gallardo!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=hWyKT-48W7Y
-- **Channel / Show:** RichReviews
-- **Duration:** 1412s
+- **URL:** https://www.youtube.com/watch?v=0jFNlTmb_gw
+- **Channel / Show:** REPerformance UK
+- **Duration:** 3743s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -53,11 +53,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Lamborghini Aventador Gearbox Issues! 
+## Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=W62gKmVN4cc
-- **Channel / Show:** Race Engine Build ltd
-- **Duration:** 247s
+- **URL:** https://www.youtube.com/watch?v=hCuk-0HKUsE
+- **Channel / Show:** TheCarKraze
+- **Duration:** 412s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -126,21 +126,21 @@ John Temerian is the CEO of a vintage exotic car dealership has the life story t
 
 ---
 
-## NEW Lamborghini Huracan STO Walk-around During Corsa America Rally! | V10 BEAST Startup and SOUND
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=DTIiyx3uG1M
-- **Channel / Show:** Everyday Supercar Spotter
-- **Duration:** 319s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## Lamborghini Huracán GT3 EVO2 testing at Monza: Starts, Pit Limiter, Downshifts & Pure V10 Sound!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=ISYkPu3RC1o
 - **Channel / Show:** 19Bozzy92
 - **Duration:** 1013s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## NEW Lamborghini Huracan STO Walk-around During Corsa America Rally! | V10 BEAST Startup and SOUND
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=DTIiyx3uG1M
+- **Channel / Show:** Everyday Supercar Spotter
+- **Duration:** 319s
 
 _Metadata indexed; no spoken transcript available._
 
