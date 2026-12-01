@@ -4,8 +4,8 @@ LamboSpec provides a general 10-page Lamborghini inspection and negotiation refe
 
 ## Access
 
-- **[Open the LamboSpec website](https://federal216.github.io/)**
-- **[Download the limited illustrative sample PDF](https://federal216.github.io/sample_report.pdf)** (6 pages)
+- **[Open the LamboSpec website](https://federal216.github.io/lambospec-ai/)**
+- **[Download the limited illustrative sample PDF](https://federal216.github.io/lambospec-ai/sample_report.pdf)** (6 pages)
 - Regenerate the generic sample with `python engine/generate_sample_report.py`; it contains no vehicle-specific facts or market figures.
 - The paid guide is emailed only after server-side payment verification. Checkout is available only when live provider, replay-protection, and email-delivery configuration is complete.
 - Before enabling a payment provider, configure the secrets listed in `.env.example` and follow `EMAIL_DELIVERY_SETUP.md`. Do not send customers to a standalone provider checkout until fulfillment is live.
