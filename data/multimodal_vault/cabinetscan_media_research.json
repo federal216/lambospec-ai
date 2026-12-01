@@ -1,10 +1,10 @@
 {
   "system": "cabinetscan",
   "display_name": "CabinetScan AI",
-  "harvested_at_utc": "2026-11-30T13:10:42.216648+00:00",
+  "harvested_at_utc": "2026-12-01T14:10:20.533707+00:00",
   "counts": {
     "images_indexed": 10,
-    "images_shrunk_webp": 4,
+    "images_shrunk_webp": 0,
     "audio_indexed": 7,
     "videos_indexed": 8,
     "items_with_text_transcript_or_notes": 7
@@ -23,12 +23,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt.",
-      "text_description": "Title: Vitamine D3, Etos Winschoten (2020) 01.jpg | Summary: Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt. | Original Resolution: 2736x4864 (image/jpeg) | License: CC BY-SA 4.0",
-      "shrunk_webp": {
-        "local_path": "data/multimodal_vault/thumbnails/cabinetscan/cabinetscan_01_2621613be0.webp",
-        "bytes": 96256,
-        "sha256": "0698b68a46c7fa8e96e1ef4fd41c638ec63b0dd6b22ac42e85dd59db3e2816a6"
-      }
+      "text_description": "Title: Vitamine D3, Etos Winschoten (2020) 01.jpg | Visual Context: Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt. | Source Dimensions: 2736x4864 (image/jpeg) | Attribution: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -43,12 +38,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt.",
-      "text_description": "Title: Vitamine D3, Etos Winschoten (2020) 02.jpg | Summary: Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt. | Original Resolution: 2736x4864 (image/jpeg) | License: CC BY-SA 4.0",
-      "shrunk_webp": {
-        "local_path": "data/multimodal_vault/thumbnails/cabinetscan/cabinetscan_02_d3f4f4e078.webp",
-        "bytes": 82166,
-        "sha256": "990ccb6c71152040d78256fa1342ade926b8934851d68b588798b11f59925191"
-      }
+      "text_description": "Title: Vitamine D3, Etos Winschoten (2020) 02.jpg | Visual Context: Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt. | Source Dimensions: 2736x4864 (image/jpeg) | Attribution: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -63,12 +53,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt.",
-      "text_description": "Title: Vitamine D3, Etos Winschoten (2020) 04.jpg | Summary: Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt. | Original Resolution: 2736x4864 (image/jpeg) | License: CC BY-SA 4.0",
-      "shrunk_webp": {
-        "local_path": "data/multimodal_vault/thumbnails/cabinetscan/cabinetscan_03_29630a9950.webp",
-        "bytes": 102342,
-        "sha256": "f5c938e5a12f8c7b4ae1e4fa0e3d6f9c2a3a2972f0a73dd11974cea4c06aa714"
-      }
+      "text_description": "Title: Vitamine D3, Etos Winschoten (2020) 04.jpg | Visual Context: Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt. | Source Dimensions: 2736x4864 (image/jpeg) | Attribution: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -83,12 +68,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Three size 000 gelatin capsules , each containing 1 gram of calcium β-hydroxy β-methylbutyrate monohydrate and an unspecified amount of microcrystalline cellulose and magnesium stearate. These capsules are from the \"Optimum Nutrition\" brand of calcium HMB.",
-      "text_description": "Title: Calcium β-hydroxy β-methylbutyrate monohydrate.jpg | Summary: Three size 000 gelatin capsules , each containing 1 gram of calcium β-hydroxy β-methylbutyrate monohydrate and an unspecified amount of microcrystalline cellulose and magnesium stearate. These capsules are from the \"Optimum Nutrition\" brand of calcium HMB. | Original Resolution: 2500x1800 (image/jpeg) | License: CC BY-SA 4.0",
-      "shrunk_webp": {
-        "local_path": "data/multimodal_vault/thumbnails/cabinetscan/cabinetscan_04_07d4f7b635.webp",
-        "bytes": 62926,
-        "sha256": "c4b83b105390483f1cd6b00d8a911e19d2e81ed80fcc594c4d849c9bc2ce0b70"
-      }
+      "text_description": "Title: Calcium β-hydroxy β-methylbutyrate monohydrate.jpg | Visual Context: Three size 000 gelatin capsules , each containing 1 gram of calcium β-hydroxy β-methylbutyrate monohydrate and an unspecified amount of microcrystalline cellulose and magnesium stearate. These capsules are from the \"Optimum Nutrition\" brand of calcium HMB. | Source Dimensions: 2500x1800 (image/jpeg) | Attribution: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -103,7 +83,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 2.0",
       "summary": "The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic,",
-      "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA (43893894210).jpg | Summary: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Original Resolution: 1593x2832 (image/jpeg) | License: CC BY-SA 2.0"
+      "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA (43893894210).jpg | Visual Context: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Source Dimensions: 1593x2832 (image/jpeg) | Attribution: CC BY-SA 2.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -118,7 +98,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 2.0",
       "summary": "The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic,",
-      "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893870560).jpg | Summary: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Original Resolution: 2268x4032 (image/jpeg) | License: CC BY-SA 2.0"
+      "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893870560).jpg | Visual Context: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Source Dimensions: 2268x4032 (image/jpeg) | Attribution: CC BY-SA 2.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -133,7 +113,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 2.0",
       "summary": "The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic,",
-      "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893887260).jpg | Summary: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Original Resolution: 2268x4032 (image/jpeg) | License: CC BY-SA 2.0"
+      "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893887260).jpg | Visual Context: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Source Dimensions: 2268x4032 (image/jpeg) | Attribution: CC BY-SA 2.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -148,7 +128,7 @@
       "duration_sec": null,
       "license": "CC BY 2.0",
       "summary": "",
-      "text_description": "Title: Ashwagandha (Withania somnifera).jpg | Original Resolution: 853x1280 (image/jpeg) | License: CC BY 2.0"
+      "text_description": "Title: Ashwagandha (Withania somnifera).jpg | Source Dimensions: 853x1280 (image/jpeg) | Attribution: CC BY 2.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -163,7 +143,7 @@
       "duration_sec": null,
       "license": "CC BY 4.0",
       "summary": "Withania somnifera, ashwagandha or winter cherry (German: Schlafbeere), is a frost-tender shrubby perennial of the nightshade family, grown as a medicinal and botanical plant for its orange-red berries enclosed in a papery, lantern-like calyx, and for its roots. In cool climates it is treated as a container plant or a summer annual. Sow the seed in a well-drained compost at around 22–24 °C, grow t",
-      "text_description": "Title: Withania somnifera (ashwagandha), fruit (SaatPilot).jpg | Summary: Withania somnifera, ashwagandha or winter cherry (German: Schlafbeere), is a frost-tender shrubby perennial of the nightshade family, grown as a medicinal and botanical plant for its orange-red berries enclosed in a papery, lantern-like calyx, and for its roots. In cool climates it is treated as a container plant or a summer annual. Sow the seed in a well-drained compost at around 22–24 °C, grow t | Original Resolution: 1254x1254 (image/jpeg) | License: CC BY 4.0"
+      "text_description": "Title: Withania somnifera (ashwagandha), fruit (SaatPilot).jpg | Visual Context: Withania somnifera, ashwagandha or winter cherry (German: Schlafbeere), is a frost-tender shrubby perennial of the nightshade family, grown as a medicinal and botanical plant for its orange-red berries enclosed in a papery, lantern-like calyx, and for its roots. In cool climates it is treated as a container plant or a summer annual. Sow the seed in a well-drained compost at around 22–24 °C, grow t | Source Dimensions: 1254x1254 (image/jpeg) | Attribution: CC BY 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -178,7 +158,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 3.0",
       "summary": "Indian ginseng , fruit",
-      "text_description": "Title: Withania somnifera MHNT.BOT.2012.10.13.jpg | Summary: Indian ginseng , fruit | Original Resolution: 3558x2790 (image/jpeg) | License: CC BY-SA 3.0"
+      "text_description": "Title: Withania somnifera MHNT.BOT.2012.10.13.jpg | Visual Context: Indian ginseng , fruit | Source Dimensions: 3558x2790 (image/jpeg) | Attribution: CC BY-SA 3.0"
     }
   ],
   "audio": [
@@ -250,7 +230,7 @@
       "url": "https://www.youtube.com/watch?v=JYQL7JEsF_4",
       "channel": "Dr Matt & Dr Mike",
       "duration_sec": 237,
-      "view_count": 373868,
+      "view_count": 374305,
       "thumbnail": "https://i.ytimg.com/vi/JYQL7JEsF_4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -263,7 +243,7 @@
       "url": "https://www.youtube.com/watch?v=OWfpvkkq8ao",
       "channel": "Talking With Docs",
       "duration_sec": 782,
-      "view_count": 784400,
+      "view_count": 785117,
       "thumbnail": "https://i.ytimg.com/vi/OWfpvkkq8ao/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -278,21 +258,8 @@
       "url": "https://www.youtube.com/watch?v=ApxLTx5M45I",
       "channel": "Dr. Eric Berg DC",
       "duration_sec": 392,
-      "view_count": 784453,
+      "view_count": 784477,
       "thumbnail": "https://i.ytimg.com/vi/ApxLTx5M45I/hqdefault.jpg",
-      "transcript_chars": 0,
-      "transcript_text": ""
-    },
-    {
-      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
-      "media_kind": "video",
-      "id": "YEnxruA-bsk",
-      "title": "Vitamin D and Calcium Absorption - Biochemistry Lesson",
-      "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
-      "channel": "JJ Medicine",
-      "duration_sec": 301,
-      "view_count": 425212,
-      "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -304,8 +271,21 @@
       "url": "https://www.youtube.com/watch?v=SYMlKoLJUgU",
       "channel": "The Bone Builder System",
       "duration_sec": 560,
-      "view_count": 5189,
+      "view_count": 5192,
       "thumbnail": "https://i.ytimg.com/vi/SYMlKoLJUgU/hqdefault.jpg",
+      "transcript_chars": 0,
+      "transcript_text": ""
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "YEnxruA-bsk",
+      "title": "Vitamin D and Calcium Absorption - Biochemistry Lesson",
+      "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
+      "channel": "JJ Medicine",
+      "duration_sec": 301,
+      "view_count": 425322,
+      "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -317,7 +297,7 @@
       "url": "https://www.youtube.com/watch?v=mH81Q9Dtodc",
       "channel": "Nucleus Medical Media",
       "duration_sec": 260,
-      "view_count": 1507303,
+      "view_count": 1507904,
       "thumbnail": "https://i.ytimg.com/vi/mH81Q9Dtodc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -330,7 +310,7 @@
       "url": "https://www.youtube.com/watch?v=uOcpsXMJcJk",
       "channel": "TED-Ed",
       "duration_sec": 253,
-      "view_count": 4810509,
+      "view_count": 4810877,
       "thumbnail": "https://i.ytimg.com/vi/uOcpsXMJcJk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -343,7 +323,7 @@
       "url": "https://www.youtube.com/watch?v=kkUxUBoM-hM",
       "channel": "Ninja Nerd",
       "duration_sec": 2572,
-      "view_count": 1201929,
+      "view_count": 1204203,
       "thumbnail": "https://i.ytimg.com/vi/kkUxUBoM-hM/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""

@@ -1,6 +1,6 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-11-30 13:10:58 UTC`  
+> **Harvested (UTC):** `2026-12-01 14:10:39 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
@@ -33,21 +33,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## How accurate are my watches: Omega, Rolex, Seiko +
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=mYuub_Z5HvQ
-- **Channel / Show:** Adrian Barker
-- **Duration:** 681s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## Timegrapher Tutorial: Explaining Amplitude, Beat Error, And Lift Angle (Weishi No. 1000)
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=5id_Usqe1Ls
 - **Channel / Show:** The 1010 Watch Club
 - **Duration:** 704s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## What Happened To My Rolex Hulk ? Does Your Watch Need Service ? Reading A Timegrapher...
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=8pbjpZeoU9E
+- **Channel / Show:** Federico Talks Watches
+- **Duration:** 393s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -99,21 +99,21 @@ This week on the SUPERLATIVE Podcast, host and aBlogtoWatch founder Ariel Adams 
 
 ---
 
-## My Rolex has an issue
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=huDeNKiThRA
-- **Channel / Show:** Bruce Williams
-- **Duration:** 207s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## Rolex Watchmaking – The Perpetual Rotor
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=Q_0abgt3i78
 - **Channel / Show:** ROLEX
 - **Duration:** 18s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## How to Wind a Rolex Watch
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=LKKQ6tGFiC0
+- **Channel / Show:** Bob's Watches - Buy & Sell Rolex
+- **Duration:** 134s
 
 _Metadata indexed; no spoken transcript available._
 

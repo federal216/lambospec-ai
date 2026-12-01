@@ -1,10 +1,10 @@
 {
   "system": "chronospec",
   "display_name": "ChronoSpec AI",
-  "harvested_at_utc": "2026-11-30T13:10:58.846738+00:00",
+  "harvested_at_utc": "2026-12-01T14:10:39.581165+00:00",
   "counts": {
     "images_indexed": 11,
-    "images_shrunk_webp": 4,
+    "images_shrunk_webp": 0,
     "audio_indexed": 4,
     "videos_indexed": 8,
     "items_with_text_transcript_or_notes": 4
@@ -23,12 +23,7 @@
       "duration_sec": null,
       "license": "Public domain",
       "summary": "Rolex Submariner-Date model 16610, with a water resistance of 300 meters (1000 feet). The model 16610 was produced from the year 1989 to 2010. The Rolex Submariner 16610 was introduced in 1989 as the successor to the 168000. Since 1999 it is fitted with a SuperLuminova dial. Eearlier watches had the Luminova and Tritium dials. Tritium dials can be identified by a 'Swiss-T<25' signature at six o'cl",
-      "text_description": "Title: Rolex-Submariner.jpg | Summary: Rolex Submariner-Date model 16610, with a water resistance of 300 meters (1000 feet). The model 16610 was produced from the year 1989 to 2010. The Rolex Submariner 16610 was introduced in 1989 as the successor to the 168000. Since 1999 it is fitted with a SuperLuminova dial. Eearlier watches had the Luminova and Tritium dials. Tritium dials can be identified by a 'Swiss-T<25' signature at six o'cl | Original Resolution: 550x826 (image/jpeg) | License: Public domain",
-      "shrunk_webp": {
-        "local_path": "data/multimodal_vault/thumbnails/chronospec/chronospec_01_e24ffd0f17.webp",
-        "bytes": 39344,
-        "sha256": "12adb2c55ab52a709dd3acd3b6aa8ec8f5bfe6df561f69ab1a2879ce21ff7ab7"
-      }
+      "text_description": "Title: Rolex-Submariner.jpg | Visual Context: Rolex Submariner-Date model 16610, with a water resistance of 300 meters (1000 feet). The model 16610 was produced from the year 1989 to 2010. The Rolex Submariner 16610 was introduced in 1989 as the successor to the 168000. Since 1999 it is fitted with a SuperLuminova dial. Eearlier watches had the Luminova and Tritium dials. Tritium dials can be identified by a 'Swiss-T<25' signature at six o'cl | Source Dimensions: 550x826 (image/jpeg) | Attribution: Public domain"
     },
     {
       "source": "Wikimedia Commons",
@@ -43,12 +38,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 3.0",
       "summary": "Rolex Submariner 300m Chonometer",
-      "text_description": "Title: Rolex Submariner 300m Chonometer.jpg | Summary: Rolex Submariner 300m Chonometer | Original Resolution: 1134x753 (image/jpeg) | License: CC BY-SA 3.0",
-      "shrunk_webp": {
-        "local_path": "data/multimodal_vault/thumbnails/chronospec/chronospec_02_6fbcecd727.webp",
-        "bytes": 92858,
-        "sha256": "25a2b4633d72b32ac18dd55fca5c3dee3115a9a2050a6752e08baedd0d5c77f3"
-      }
+      "text_description": "Title: Rolex Submariner 300m Chonometer.jpg | Visual Context: Rolex Submariner 300m Chonometer | Source Dimensions: 1134x753 (image/jpeg) | Attribution: CC BY-SA 3.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -63,12 +53,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Rolex Submariner reference16610LV and GMT Master II reference 16710.",
-      "text_description": "Title: Rolex Submariner and GMT Master II.jpg | Summary: Rolex Submariner reference16610LV and GMT Master II reference 16710. | Original Resolution: 1905x2540 (image/jpeg) | License: CC BY-SA 4.0",
-      "shrunk_webp": {
-        "local_path": "data/multimodal_vault/thumbnails/chronospec/chronospec_03_86941ce540.webp",
-        "bytes": 120146,
-        "sha256": "bf78ff70e57193fb2dce7b207eae8d63b6a55fb47bdf23b831a72349f93ebaa5"
-      }
+      "text_description": "Title: Rolex Submariner and GMT Master II.jpg | Visual Context: Rolex Submariner reference16610LV and GMT Master II reference 16710. | Source Dimensions: 1905x2540 (image/jpeg) | Attribution: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -83,12 +68,7 @@
       "duration_sec": null,
       "license": "CC BY 2.0",
       "summary": "Detailed view on chronograph pushers and crown of a Rolex Daytona, Amsterdam, 2017",
-      "text_description": "Title: Detailed view on chronograph pushers and crown of a Rolex Daytona \"Black and diamonds\" (cropped).jpg | Summary: Detailed view on chronograph pushers and crown of a Rolex Daytona, Amsterdam, 2017 | Original Resolution: 1178x1833 (image/jpeg) | License: CC BY 2.0",
-      "shrunk_webp": {
-        "local_path": "data/multimodal_vault/thumbnails/chronospec/chronospec_04_918c73bd05.webp",
-        "bytes": 97498,
-        "sha256": "573de85cb4239b4d2b5f4209d0e014656acda748ddf75a02f597bc99a441e151"
-      }
+      "text_description": "Title: Detailed view on chronograph pushers and crown of a Rolex Daytona \"Black and diamonds\" (cropped).jpg | Visual Context: Detailed view on chronograph pushers and crown of a Rolex Daytona, Amsterdam, 2017 | Source Dimensions: 1178x1833 (image/jpeg) | Attribution: CC BY 2.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -103,7 +83,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 3.0",
       "summary": "Daytona 16528 S serial",
-      "text_description": "Title: Detailed view on chronograph pushers and crown of wristwatch Rolex Daytona (cropped).jpg | Summary: Daytona 16528 S serial | Original Resolution: 692x880 (image/jpeg) | License: CC BY-SA 3.0"
+      "text_description": "Title: Detailed view on chronograph pushers and crown of wristwatch Rolex Daytona (cropped).jpg | Visual Context: Daytona 16528 S serial | Source Dimensions: 692x880 (image/jpeg) | Attribution: CC BY-SA 3.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -118,7 +98,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 3.0",
       "summary": "Selbst fotografiert",
-      "text_description": "Title: Rolex Daytona Cosmograph.jpg | Summary: Selbst fotografiert | Original Resolution: 480x640 (image/jpeg) | License: CC BY-SA 3.0"
+      "text_description": "Title: Rolex Daytona Cosmograph.jpg | Visual Context: Selbst fotografiert | Source Dimensions: 480x640 (image/jpeg) | Attribution: CC BY-SA 3.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -133,7 +113,7 @@
       "duration_sec": null,
       "license": "CC0",
       "summary": "The Rolex caliber 3175 was released in 1988 up until 1999 and used in the GMT-Master 16700. It is, like all recent Rolex calibers, a self-winding mechanical movement, developed by Rolex, incorporating a perpetual rotor. The Rolex caliber 3175 was the last fixed GMT movement that did not have an independently adjustable GMT hand. The free high-resolution photo of watch, hand, clock, repair, movemen",
-      "text_description": "Title: Mechanics movement feinmechanik wrist watch clock automatic gmt master gmt-932709.jpg!d.jpg | Summary: The Rolex caliber 3175 was released in 1988 up until 1999 and used in the GMT-Master 16700. It is, like all recent Rolex calibers, a self-winding mechanical movement, developed by Rolex, incorporating a perpetual rotor. The Rolex caliber 3175 was the last fixed GMT movement that did not have an independently adjustable GMT hand. The free high-resolution photo of watch, hand, clock, repair, movemen | Original Resolution: 1920x1440 (image/jpeg) | License: CC0"
+      "text_description": "Title: Mechanics movement feinmechanik wrist watch clock automatic gmt master gmt-932709.jpg!d.jpg | Visual Context: The Rolex caliber 3175 was released in 1988 up until 1999 and used in the GMT-Master 16700. It is, like all recent Rolex calibers, a self-winding mechanical movement, developed by Rolex, incorporating a perpetual rotor. The Rolex caliber 3175 was the last fixed GMT movement that did not have an independently adjustable GMT hand. The free high-resolution photo of watch, hand, clock, repair, movemen | Source Dimensions: 1920x1440 (image/jpeg) | Attribution: CC0"
     },
     {
       "source": "Wikimedia Commons",
@@ -148,7 +128,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Solar Aqua watch with Rolex movement marked RWC",
-      "text_description": "Title: Rolex Caliber 59 FHF30.jpg | Summary: Solar Aqua watch with Rolex movement marked RWC | Original Resolution: 1232x1080 (image/jpeg) | License: CC BY-SA 4.0"
+      "text_description": "Title: Rolex Caliber 59 FHF30.jpg | Visual Context: Solar Aqua watch with Rolex movement marked RWC | Source Dimensions: 1232x1080 (image/jpeg) | Attribution: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -163,7 +143,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Rolex GMT Master II - 16710",
-      "text_description": "Title: Rolex GMT Master II - 16710 in it sitting on top of the box.jpg | Summary: Rolex GMT Master II - 16710 | Original Resolution: 2214x1476 (image/jpeg) | License: CC BY-SA 4.0"
+      "text_description": "Title: Rolex GMT Master II - 16710 in it sitting on top of the box.jpg | Visual Context: Rolex GMT Master II - 16710 | Source Dimensions: 2214x1476 (image/jpeg) | Attribution: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -178,7 +158,7 @@
       "duration_sec": null,
       "license": "Public domain",
       "summary": "GMT-Master II nicknamed “Batman”",
-      "text_description": "Title: Rolex GMT Master II 116710BLNR Batman.jpg | Summary: GMT-Master II nicknamed “Batman” | Original Resolution: 750x750 (image/jpeg) | License: Public domain"
+      "text_description": "Title: Rolex GMT Master II 116710BLNR Batman.jpg | Visual Context: GMT-Master II nicknamed “Batman” | Source Dimensions: 750x750 (image/jpeg) | Attribution: Public domain"
     },
     {
       "source": "Wikimedia Commons",
@@ -193,7 +173,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Rolex GMT Master II Pepsi reference 16710 from 1989",
-      "text_description": "Title: Rolex GMT Master II Pepsi.jpg | Summary: Rolex GMT Master II Pepsi reference 16710 from 1989 | Original Resolution: 3024x4032 (image/jpeg) | License: CC BY-SA 4.0"
+      "text_description": "Title: Rolex GMT Master II Pepsi.jpg | Visual Context: Rolex GMT Master II Pepsi reference 16710 from 1989 | Source Dimensions: 3024x4032 (image/jpeg) | Attribution: CC BY-SA 4.0"
     }
   ],
   "audio": [
@@ -218,26 +198,26 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "audio",
-      "id": "huDeNKiThRA",
-      "title": "My Rolex has an issue",
-      "url": "https://www.youtube.com/watch?v=huDeNKiThRA",
-      "channel": "Bruce Williams",
-      "duration_sec": 207,
-      "view_count": 76410,
-      "thumbnail": "https://i.ytimg.com/vi/huDeNKiThRA/hqdefault.jpg",
+      "id": "Q_0abgt3i78",
+      "title": "Rolex Watchmaking – The Perpetual Rotor",
+      "url": "https://www.youtube.com/watch?v=Q_0abgt3i78",
+      "channel": "ROLEX",
+      "duration_sec": 18,
+      "view_count": 76119,
+      "thumbnail": "https://i.ytimg.com/vi/Q_0abgt3i78/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "audio",
-      "id": "Q_0abgt3i78",
-      "title": "Rolex Watchmaking – The Perpetual Rotor",
-      "url": "https://www.youtube.com/watch?v=Q_0abgt3i78",
-      "channel": "ROLEX",
-      "duration_sec": 18,
-      "view_count": 76039,
-      "thumbnail": "https://i.ytimg.com/vi/Q_0abgt3i78/hqdefault.jpg",
+      "id": "LKKQ6tGFiC0",
+      "title": "How to Wind a Rolex Watch",
+      "url": "https://www.youtube.com/watch?v=LKKQ6tGFiC0",
+      "channel": "Bob's Watches - Buy & Sell Rolex",
+      "duration_sec": 134,
+      "view_count": 620561,
+      "thumbnail": "https://i.ytimg.com/vi/LKKQ6tGFiC0/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     }
@@ -251,7 +231,7 @@
       "url": "https://www.youtube.com/watch?v=WFNSatG8Avo",
       "channel": "Broke Watch Fanatic",
       "duration_sec": 470,
-      "view_count": 18830,
+      "view_count": 19037,
       "thumbnail": "https://i.ytimg.com/vi/WFNSatG8Avo/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -264,7 +244,7 @@
       "url": "https://www.youtube.com/watch?v=oYY0bI_Aiqc",
       "channel": "Wristcheck",
       "duration_sec": 502,
-      "view_count": 3869491,
+      "view_count": 3873499,
       "thumbnail": "https://i.ytimg.com/vi/oYY0bI_Aiqc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -277,21 +257,8 @@
       "url": "https://www.youtube.com/watch?v=kSRIQnOs6jM",
       "channel": "TheDubaiExpat",
       "duration_sec": 1939,
-      "view_count": 870826,
+      "view_count": 871637,
       "thumbnail": "https://i.ytimg.com/vi/kSRIQnOs6jM/hqdefault.jpg",
-      "transcript_chars": 0,
-      "transcript_text": ""
-    },
-    {
-      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
-      "media_kind": "video",
-      "id": "mYuub_Z5HvQ",
-      "title": "How accurate are my watches: Omega, Rolex, Seiko +",
-      "url": "https://www.youtube.com/watch?v=mYuub_Z5HvQ",
-      "channel": "Adrian Barker",
-      "duration_sec": 681,
-      "view_count": 213323,
-      "thumbnail": "https://i.ytimg.com/vi/mYuub_Z5HvQ/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -303,8 +270,21 @@
       "url": "https://www.youtube.com/watch?v=5id_Usqe1Ls",
       "channel": "The 1010 Watch Club",
       "duration_sec": 704,
-      "view_count": 167125,
+      "view_count": 167204,
       "thumbnail": "https://i.ytimg.com/vi/5id_Usqe1Ls/hqdefault.jpg",
+      "transcript_chars": 0,
+      "transcript_text": ""
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "8pbjpZeoU9E",
+      "title": "What Happened To My Rolex Hulk ? Does Your Watch Need Service ? Reading A Timegrapher...",
+      "url": "https://www.youtube.com/watch?v=8pbjpZeoU9E",
+      "channel": "Federico Talks Watches",
+      "duration_sec": 393,
+      "view_count": 28875,
+      "thumbnail": "https://i.ytimg.com/vi/8pbjpZeoU9E/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },

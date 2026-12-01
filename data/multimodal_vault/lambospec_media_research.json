@@ -1,10 +1,10 @@
 {
   "system": "lambospec",
   "display_name": "LamboSpec AI",
-  "harvested_at_utc": "2026-11-30T13:10:23.332004+00:00",
+  "harvested_at_utc": "2026-12-01T14:09:59.646589+00:00",
   "counts": {
     "images_indexed": 12,
-    "images_shrunk_webp": 4,
+    "images_shrunk_webp": 0,
     "audio_indexed": 8,
     "videos_indexed": 7,
     "items_with_text_transcript_or_notes": 7
@@ -23,12 +23,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Huracán Performante, IAA 2017",
-      "text_description": "Title: Lamborghini Huracan Performante, IAA 2017, Frankfurt (1Y7A2827).jpg | Summary: Lamborghini Huracán Performante, IAA 2017 | Original Resolution: 5760x3840 (image/jpeg) | License: CC BY-SA 4.0",
-      "shrunk_webp": {
-        "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_01_7437a6f912.webp",
-        "bytes": 61462,
-        "sha256": "b219b200baa6f0fd40007fad56239af5db16bf42181ac057bdf344152cc574fa"
-      }
+      "text_description": "Title: Lamborghini Huracan Performante, IAA 2017, Frankfurt (1Y7A2827).jpg | Visual Context: Lamborghini Huracán Performante, IAA 2017 | Source Dimensions: 5760x3840 (image/jpeg) | Attribution: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -43,12 +38,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Huracán Tecnica in Böblingen",
-      "text_description": "Title: Lamborghini Huracán Tecnica 1X7A7430.jpg | Summary: Lamborghini Huracán Tecnica in Böblingen | Original Resolution: 5478x2323 (image/jpeg) | License: CC BY-SA 4.0",
-      "shrunk_webp": {
-        "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_02_51d114599c.webp",
-        "bytes": 61618,
-        "sha256": "b5113c34ba189c7ec4d16380ae437e703334c4efcb88b2b346f4a057a55cd0de"
-      }
+      "text_description": "Title: Lamborghini Huracán Tecnica 1X7A7430.jpg | Visual Context: Lamborghini Huracán Tecnica in Böblingen | Source Dimensions: 5478x2323 (image/jpeg) | Attribution: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -63,12 +53,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Huracán Tecnica in Böblingen",
-      "text_description": "Title: Lamborghini Huracán Tecnica 1X7A7432.jpg | Summary: Lamborghini Huracán Tecnica in Böblingen | Original Resolution: 6039x2868 (image/jpeg) | License: CC BY-SA 4.0",
-      "shrunk_webp": {
-        "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_03_7de4425810.webp",
-        "bytes": 73998,
-        "sha256": "76a74e37f7f9d24ff1cb1b69be62928237c7ad7f77c846e0aab1f1c9408cc59e"
-      }
+      "text_description": "Title: Lamborghini Huracán Tecnica 1X7A7432.jpg | Visual Context: Lamborghini Huracán Tecnica in Böblingen | Source Dimensions: 6039x2868 (image/jpeg) | Attribution: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -83,12 +68,22 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Aventador J, Geneva International Motor Show 2018",
-      "text_description": "Title: Geneva International Motor Show 2018, Le Grand-Saconnex (1X7A1486).jpg | Summary: Lamborghini Aventador J, Geneva International Motor Show 2018 | Original Resolution: 5744x3833 (image/jpeg) | License: CC BY-SA 4.0",
-      "shrunk_webp": {
-        "local_path": "data/multimodal_vault/thumbnails/lambospec/lambospec_04_058bb3d151.webp",
-        "bytes": 46812,
-        "sha256": "81612a0eaa7977932dd4661756ace0a6e43232d0bf313559dd3b6ff62b38525e"
-      }
+      "text_description": "Title: Geneva International Motor Show 2018, Le Grand-Saconnex (1X7A1486).jpg | Visual Context: Lamborghini Aventador J, Geneva International Motor Show 2018 | Source Dimensions: 5744x3833 (image/jpeg) | Attribution: CC BY-SA 4.0"
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "Lamborghini Aventador, BAS 24, Brussels (P1170470).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Lamborghini_Aventador%2C_BAS_24%2C_Brussels_%28P1170470%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Lamborghini_Aventador%2C_BAS_24%2C_Brussels_%28P1170470%29.jpg/960px-Lamborghini_Aventador%2C_BAS_24%2C_Brussels_%28P1170470%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador,_BAS_24,_Brussels_(P1170470).jpg",
+      "mime": "image/jpeg",
+      "original_size_bytes": 4503502,
+      "width": 4001,
+      "height": 2667,
+      "duration_sec": null,
+      "license": "CC BY-SA 4.0",
+      "summary": "Lamborghini Aventador, at Brussels Auto Show 2024",
+      "text_description": "Title: Lamborghini Aventador, BAS 24, Brussels (P1170470).jpg | Visual Context: Lamborghini Aventador, at Brussels Auto Show 2024 | Source Dimensions: 4001x2667 (image/jpeg) | Attribution: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -103,22 +98,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Aventador, Motortreff Bella Italia 2024 at Motorworld Munich",
-      "text_description": "Title: Lamborghini Aventador, Motortreff Bella Italia 2024, Munich (P1190389-RR).jpg | Summary: Lamborghini Aventador, Motortreff Bella Italia 2024 at Motorworld Munich | Original Resolution: 4608x3072 (image/jpeg) | License: CC BY-SA 4.0"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "Lamborghini Aventador S Roadster Back IMG 0717.jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Lamborghini_Aventador_S_Roadster_Back_IMG_0717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Lamborghini_Aventador_S_Roadster_Back_IMG_0717.jpg/960px-Lamborghini_Aventador_S_Roadster_Back_IMG_0717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_Roadster_Back_IMG_0717.jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 7791296,
-      "width": 5459,
-      "height": 3616,
-      "duration_sec": null,
-      "license": "CC BY-SA 4.0",
-      "summary": "Lamborghini Aventador S Roadster",
-      "text_description": "Title: Lamborghini Aventador S Roadster Back IMG 0717.jpg | Summary: Lamborghini Aventador S Roadster | Original Resolution: 5459x3616 (image/jpeg) | License: CC BY-SA 4.0"
+      "text_description": "Title: Lamborghini Aventador, Motortreff Bella Italia 2024, Munich (P1190389-RR).jpg | Visual Context: Lamborghini Aventador, Motortreff Bella Italia 2024 at Motorworld Munich | Source Dimensions: 4608x3072 (image/jpeg) | Attribution: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -133,7 +113,7 @@
       "duration_sec": null,
       "license": "CC BY 4.0",
       "summary": "Surface detail of a carbon ceramic brake disc (Lamborghini Gallardo).",
-      "text_description": "Title: Carbon ceramic brake surface detail 2014 01.jpg | Summary: Surface detail of a carbon ceramic brake disc (Lamborghini Gallardo). | Original Resolution: 2780x1846 (image/jpeg) | License: CC BY 4.0"
+      "text_description": "Title: Carbon ceramic brake surface detail 2014 01.jpg | Visual Context: Surface detail of a carbon ceramic brake disc (Lamborghini Gallardo). | Source Dimensions: 2780x1846 (image/jpeg) | Attribution: CC BY 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -148,7 +128,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 3.0",
       "summary": "The disc brake assembly of a Ferrari F430 Challenge at New Jersey Motorsports Park.",
-      "text_description": "Title: Ferrari F430 Challenge Brake.JPG | Summary: The disc brake assembly of a Ferrari F430 Challenge at New Jersey Motorsports Park. | Original Resolution: 2272x1704 (image/jpeg) | License: CC BY-SA 3.0"
+      "text_description": "Title: Ferrari F430 Challenge Brake.JPG | Visual Context: The disc brake assembly of a Ferrari F430 Challenge at New Jersey Motorsports Park. | Source Dimensions: 2272x1704 (image/jpeg) | Attribution: CC BY-SA 3.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -163,7 +143,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 2.0",
       "summary": "Yellow calipers indicate ceramic discs. DSC_0551",
-      "text_description": "Title: Wheel, tire and red brake shoe- Red means Carbon disc I believe... (6289321316).jpg | Summary: Yellow calipers indicate ceramic discs. DSC_0551 | Original Resolution: 3872x2592 (image/jpeg) | License: CC BY-SA 2.0"
+      "text_description": "Title: Wheel, tire and red brake shoe- Red means Carbon disc I believe... (6289321316).jpg | Visual Context: Yellow calipers indicate ceramic discs. DSC_0551 | Source Dimensions: 3872x2592 (image/jpeg) | Attribution: CC BY-SA 2.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -178,7 +158,7 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Urus Performante in Böblingen",
-      "text_description": "Title: Lamborghini Urus Performante 1X7A6805.jpg | Summary: Lamborghini Urus Performante in Böblingen | Original Resolution: 3666x2799 (image/jpeg) | License: CC BY-SA 4.0"
+      "text_description": "Title: Lamborghini Urus Performante 1X7A6805.jpg | Visual Context: Lamborghini Urus Performante in Böblingen | Source Dimensions: 3666x2799 (image/jpeg) | Attribution: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -193,22 +173,22 @@
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Urus SE in Böblingen",
-      "text_description": "Title: Lamborghini Urus SE DSC 8524.jpg | Summary: Lamborghini Urus SE in Böblingen | Original Resolution: 4637x2624 (image/jpeg) | License: CC BY-SA 4.0"
+      "text_description": "Title: Lamborghini Urus SE DSC 8524.jpg | Visual Context: Lamborghini Urus SE in Böblingen | Source Dimensions: 4637x2624 (image/jpeg) | Attribution: CC BY-SA 4.0"
     },
     {
       "source": "Wikimedia Commons",
-      "title": "Lamborghini Urus S 1X7A6798.jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Lamborghini_Urus_S_1X7A6798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lamborghini_Urus_S_1X7A6798.jpg/960px-Lamborghini_Urus_S_1X7A6798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_S_1X7A6798.jpg",
+      "title": "Lamborghini Urus S 1X7A6796.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Lamborghini_Urus_S_1X7A6796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lamborghini_Urus_S_1X7A6796.jpg/960px-Lamborghini_Urus_S_1X7A6796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_S_1X7A6796.jpg",
       "mime": "image/jpeg",
-      "original_size_bytes": 9220222,
-      "width": 5726,
-      "height": 2988,
+      "original_size_bytes": 7397257,
+      "width": 5000,
+      "height": 2681,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Urus S in Böblingen",
-      "text_description": "Title: Lamborghini Urus S 1X7A6798.jpg | Summary: Lamborghini Urus S in Böblingen | Original Resolution: 5726x2988 (image/jpeg) | License: CC BY-SA 4.0"
+      "text_description": "Title: Lamborghini Urus S 1X7A6796.jpg | Visual Context: Lamborghini Urus S in Böblingen | Source Dimensions: 5000x2681 (image/jpeg) | Attribution: CC BY-SA 4.0"
     }
   ],
   "audio": [
@@ -302,7 +282,7 @@
       "url": "https://www.youtube.com/watch?v=ISYkPu3RC1o",
       "channel": "19Bozzy92",
       "duration_sec": 1013,
-      "view_count": 446677,
+      "view_count": 446882,
       "thumbnail": "https://i.ytimg.com/vi/ISYkPu3RC1o/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -317,7 +297,7 @@
       "url": "https://www.youtube.com/watch?v=0IDdQ3AF_e0",
       "channel": "LamboView",
       "duration_sec": 981,
-      "view_count": 776,
+      "view_count": 777,
       "thumbnail": "https://i.ytimg.com/vi/0IDdQ3AF_e0/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -325,26 +305,26 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "video",
-      "id": "vPWxn0itQc8",
-      "title": "What It Actually Costs to Own a Supercar for One Year",
-      "url": "https://www.youtube.com/watch?v=vPWxn0itQc8",
-      "channel": "The Price of Luxury",
-      "duration_sec": 845,
-      "view_count": 2,
-      "thumbnail": "https://i.ytimg.com/vi/vPWxn0itQc8/hqdefault.jpg",
+      "id": "zdVD01CBwow",
+      "title": "2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ",
+      "url": "https://www.youtube.com/watch?v=zdVD01CBwow",
+      "channel": "101 Motors",
+      "duration_sec": 61,
+      "view_count": 63,
+      "thumbnail": "https://i.ytimg.com/vi/zdVD01CBwow/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "video",
-      "id": "ndPUOCn5oso",
-      "title": "2015 Lamborghini LP610-4",
-      "url": "https://www.youtube.com/watch?v=ndPUOCn5oso",
-      "channel": "Playn Elite Trading ",
-      "duration_sec": 20,
-      "view_count": 36,
-      "thumbnail": "https://i.ytimg.com/vi/ndPUOCn5oso/hqdefault.jpg",
+      "id": "hWyKT-48W7Y",
+      "title": "The BEST Huracan! - Lamborghini Huracan Tecnica Review. ",
+      "url": "https://www.youtube.com/watch?v=hWyKT-48W7Y",
+      "channel": "RichReviews",
+      "duration_sec": 1412,
+      "view_count": 16891,
+      "thumbnail": "https://i.ytimg.com/vi/hWyKT-48W7Y/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -356,7 +336,7 @@
       "url": "https://www.youtube.com/watch?v=OhGVkUUSkWg",
       "channel": "German AutoHaus",
       "duration_sec": 895,
-      "view_count": 7413,
+      "view_count": 7419,
       "thumbnail": "https://i.ytimg.com/vi/OhGVkUUSkWg/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -377,13 +357,13 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "video",
-      "id": "hCuk-0HKUsE",
-      "title": "Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?",
-      "url": "https://www.youtube.com/watch?v=hCuk-0HKUsE",
-      "channel": "TheCarKraze",
-      "duration_sec": 412,
-      "view_count": 6531,
-      "thumbnail": "https://i.ytimg.com/vi/hCuk-0HKUsE/hqdefault.jpg",
+      "id": "W62gKmVN4cc",
+      "title": "Lamborghini Aventador Gearbox Issues! ",
+      "url": "https://www.youtube.com/watch?v=W62gKmVN4cc",
+      "channel": "Race Engine Build ltd",
+      "duration_sec": 247,
+      "view_count": 332,
+      "thumbnail": "https://i.ytimg.com/vi/W62gKmVN4cc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },

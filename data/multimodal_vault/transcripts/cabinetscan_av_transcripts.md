@@ -1,6 +1,6 @@
 # CabinetScan AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-11-30 13:10:42 UTC`  
+> **Harvested (UTC):** `2026-12-01 14:10:20 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Calcium and Magnesium Absorption Basics – Dr. Berg
@@ -13,21 +13,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Vitamin D and Calcium Absorption - Biochemistry Lesson
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=YEnxruA-bsk
-- **Channel / Show:** JJ Medicine
-- **Duration:** 301s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## Calcium vs Magnesium: The Right Way to Take Them for Bone Health with Osteoporosis
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=SYMlKoLJUgU
 - **Channel / Show:** The Bone Builder System
 - **Duration:** 560s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## Vitamin D and Calcium Absorption - Biochemistry Lesson
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=YEnxruA-bsk
+- **Channel / Show:** JJ Medicine
+- **Duration:** 301s
 
 _Metadata indexed; no spoken transcript available._
 

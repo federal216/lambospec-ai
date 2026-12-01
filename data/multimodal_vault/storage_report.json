@@ -1,12 +1,12 @@
 {
-  "working_tree_mb": 27.16,
-  "git_history_mb": 13.83,
-  "multimodal_vault_mb": 1.02,
-  "thumbnails_mb": 0.89,
-  "thumbnail_quota_mb": 50.0,
-  "repo_image_cutoff_mb": 80.0,
-  "image_quota_reached_text_only": false,
-  "max_image_kb": 120,
+  "working_tree_mb": 30.56,
+  "git_history_mb": 18.41,
+  "multimodal_vault_mb": 0.12,
+  "thumbnails_mb": 0.0,
+  "thumbnail_quota_mb": 0.0,
+  "repo_image_cutoff_mb": 0.0,
+  "image_quota_reached_text_only": true,
+  "max_image_kb": 0,
   "github_hard_file_limit_mb": 100.0,
   "top_10_largest_files_mb": [
     {
@@ -27,28 +27,28 @@
     },
     {
       "path": "sample_report.pdf",
-      "size_mb": 0.89
+      "size_mb": 1.55
+    },
+    {
+      "path": "public/sample_report.pdf",
+      "size_mb": 1.55
     },
     {
       "path": "lib/pdfs/sample_report.pdf",
-      "size_mb": 0.89
+      "size_mb": 1.54
+    },
+    {
+      "path": "lib/pdfs/sample_chronospec_dossier.pdf",
+      "size_mb": 1.36
     },
     {
       "path": "lib/pdfs/sample_cabinetscan_dossier.pdf",
-      "size_mb": 0.72
+      "size_mb": 0.84
     },
     {
       "path": "public/presenter_poster.jpg",
       "size_mb": 0.68
-    },
-    {
-      "path": "presenter_poster.jpg",
-      "size_mb": 0.68
-    },
-    {
-      "path": "whop_lambospec_cover.jpg",
-      "size_mb": 0.19
     }
   ],
-  "space_warning": false
+  "space_warning": true
 }

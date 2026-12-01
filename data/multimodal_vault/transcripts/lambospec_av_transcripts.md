@@ -1,6 +1,6 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-11-30 13:10:23 UTC`  
+> **Harvested (UTC):** `2026-12-01 14:09:59 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## 8 Things to Check Before Buying a Used Lamborghini
@@ -13,21 +13,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## What It Actually Costs to Own a Supercar for One Year
+## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=vPWxn0itQc8
-- **Channel / Show:** The Price of Luxury
-- **Duration:** 845s
+- **URL:** https://www.youtube.com/watch?v=zdVD01CBwow
+- **Channel / Show:** 101 Motors
+- **Duration:** 61s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## 2015 Lamborghini LP610-4
+## The BEST Huracan! - Lamborghini Huracan Tecnica Review. 
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
-- **Channel / Show:** Playn Elite Trading 
-- **Duration:** 20s
+- **URL:** https://www.youtube.com/watch?v=hWyKT-48W7Y
+- **Channel / Show:** RichReviews
+- **Duration:** 1412s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -53,11 +53,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?
+## Lamborghini Aventador Gearbox Issues! 
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=hCuk-0HKUsE
-- **Channel / Show:** TheCarKraze
-- **Duration:** 412s
+- **URL:** https://www.youtube.com/watch?v=W62gKmVN4cc
+- **Channel / Show:** Race Engine Build ltd
+- **Duration:** 247s
 
 _Metadata indexed; no spoken transcript available._
 
