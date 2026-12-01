@@ -6,7 +6,6 @@
       "use": "@vercel/node",
       "config": {
         "includeFiles": [
-          "sample_report.pdf",
           "lib/**"
         ]
       }
@@ -16,15 +15,11 @@
       "use": "@vercel/static"
     },
     {
-      "src": "*.pdf",
+      "src": "sample_report.pdf",
       "use": "@vercel/static"
     },
     {
       "src": "public/**",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "data/**",
       "use": "@vercel/static"
     }
   ],

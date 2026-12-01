@@ -3,10 +3,6 @@ const https = require('https');
 const querystring = require('querystring');
 const { savePaytrOrder } = require('../../lib/paytrOrders');
 
-const merchantId = process.env.PAYTR_MERCHANT_ID || 'dummy_id';
-const merchantKey = process.env.PAYTR_MERCHANT_KEY || 'dummy_key';
-const merchantSalt = process.env.PAYTR_MERCHANT_SALT || 'dummy_salt';
-
 const DEFAULT_PRICE_USD = process.env.PRICE_USD || '79.00';
 const DEFAULT_PRICE_TRY = process.env.PRICE_TRY || '2750.00';
 
@@ -26,10 +22,19 @@ module.exports = async (req, res) => {
   }
 
   try {
+    const merchantId = process.env.PAYTR_MERCHANT_ID;
+    const merchantKey = process.env.PAYTR_MERCHANT_KEY;
+    const merchantSalt = process.env.PAYTR_MERCHANT_SALT;
     const { email, modelName, currency = 'USD', buyerName = 'VIP Collector', phone = '05350000000' } = req.body || {};
 
-    if (!email) {
-      return res.status(400).json({ status: 'failed', reason: 'Email address is required.' });
+    if (!email || !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]{2,}$/.test(String(email).trim())) {
+      return res.status(400).json({ status: 'failed', reason: 'A valid delivery email address is required.' });
+    }
+    if (!merchantId || !merchantKey || !merchantSalt) {
+      return res.status(503).json({ status: 'failed', reason: 'PayTR is not configured.' });
+    }
+    if (process.env.NODE_ENV === 'production' && process.env.PAYTR_TEST_MODE === '1') {
+      return res.status(503).json({ status: 'failed', reason: 'Test-mode PayTR checkout cannot be used in production.' });
     }
 
     const isTry = (currency || '').toUpperCase() === 'TRY' || (currency || '').toUpperCase() === 'TL';
@@ -65,7 +70,7 @@ module.exports = async (req, res) => {
     const timeout_limit = '30';
     const no_installment = '1'; // 1: Tek çekim (Yurt dışı kartlar için ideal)
     const max_installment = '0';
-    const test_mode = process.env.PAYTR_TEST_MODE === '0' ? '0' : '1';
+    const test_mode = process.env.PAYTR_TEST_MODE === '1' ? '1' : '0';
 
     // Hash calculation:
     // merchant_id + user_ip + merchant_oid + email + payment_amount + user_basket + no_installment + max_installment + currency + test_mode

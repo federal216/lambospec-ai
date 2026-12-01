@@ -1,11 +1,6 @@
 const https = require('https');
 const { isAllowedReturnUrl } = require('../../lib/handlers');
-
-const LIVE_API_KEY = process.env.DODO_PAYMENTS_LIVE_KEY || 'REDACTED_ROTATED_SECRET';
-const LIVE_PRODUCT_ID = process.env.DODO_LIVE_PRODUCT_ID || 'pdt_0NsdaQ7P6h6NjAauG3k4P';
-
-const TEST_API_KEY = process.env.DODO_PAYMENTS_TEST_KEY || 'REDACTED_ROTATED_SECRET';
-const TEST_PRODUCT_ID = process.env.DODO_TEST_PRODUCT_ID || 'pdt_0NsdXpb0AXJ8AeTfGANYe';
+const { getConfiguredProvider } = require('../../lib/mailer');
 
 function createCheckoutSession(host, apiKey, productId, email, buyerName, modelName, returnUrl) {
   return new Promise((resolve, reject) => {
@@ -64,69 +59,55 @@ module.exports = async (req, res) => {
   if (req.method !== 'POST') return res.status(405).json({ status: 'failed', reason: 'Method Not Allowed' });
 
   try {
-    const { email, modelName, buyerName = 'VIP Collector', returnUrl: clientReturnUrl } = req.body || {};
+    const { email, modelName, buyerName = 'LamboSpec Buyer', returnUrl: clientReturnUrl } = req.body || {};
 
-    if (!email) {
+    if (!email || !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]{2,}$/.test(String(email).trim())) {
       return res.status(400).json({ status: 'failed', reason: 'Email address is required.' });
     }
+    const liveKey = process.env.DODO_PAYMENTS_LIVE_KEY;
+    const liveProductId = process.env.DODO_LIVE_PRODUCT_ID || 'pdt_0NsdaQ7P6h6NjAauG3k4P';
+    if (!liveKey || !process.env.DODO_WEBHOOK_SECRET ||
+        !process.env.PAYMENT_LEDGER_REST_URL || !process.env.PAYMENT_LEDGER_REST_TOKEN ||
+        !getConfiguredProvider()) {
+      return res.status(503).json({ status: 'failed', reason: 'Live payment verification and fulfillment are not fully configured.' });
+    }
 
-    const host = req.headers['x-forwarded-host'] || req.headers.host || 'lambospec.ai';
-    const protocol = req.headers['x-forwarded-proto'] || 'https';
     const returnUrl = isAllowedReturnUrl(clientReturnUrl)
       ? clientReturnUrl
-      : (process.env.DODO_RETURN_URL || `${protocol}://${host}/?payment_success=true&dodo_paid=true`);
+      : (process.env.DODO_RETURN_URL || 'https://lambospec.ai/?payment_return=dodo');
 
-    // 1. First attempt: Live Mode API
-    let liveResult = null;
+    const mode = 'live';
+    const gatewayHost = 'live.dodopayments.com';
+    const apiKey = liveKey;
+    const productId = liveProductId;
+    let checkout;
     try {
-      liveResult = await createCheckoutSession(
-        'live.dodopayments.com',
-        LIVE_API_KEY,
-        LIVE_PRODUCT_ID,
+      checkout = await createCheckoutSession(
+        gatewayHost,
+        apiKey,
+        productId,
         email,
         buyerName,
         modelName,
         returnUrl
       );
     } catch (err) {
-      console.warn('Live mode request network error:', err.message);
+      console.error('Dodo checkout initialization failed:', err);
+      return res.status(502).json({ status: 'failed', reason: 'Unable to initialize Dodo checkout.' });
     }
 
-    if (liveResult && liveResult.statusCode >= 200 && liveResult.statusCode < 300 && liveResult.data.checkout_url) {
-      console.log('✅ Live Dodo Payments Checkout session created successfully');
+    if (checkout.statusCode >= 200 && checkout.statusCode < 300 && checkout.data.checkout_url) {
       return res.json({
         status: 'success',
-        mode: 'live',
-        sessionId: liveResult.data.session_id,
-        checkoutUrl: liveResult.data.checkout_url
+        mode,
+        sessionId: checkout.data.session_id,
+        checkoutUrl: checkout.data.checkout_url
       });
     }
 
-    // 2. If Live mode is awaiting merchant underwriting (e.g. MERCHANT_NOT_LIVE), fallback seamlessly to Test Mode
-    console.log('Live mode not active yet (underwriting in review), falling back to verified Test Mode session...');
-    const testResult = await createCheckoutSession(
-      'test.dodopayments.com',
-      TEST_API_KEY,
-      TEST_PRODUCT_ID,
-      email,
-      buyerName,
-      modelName,
-      returnUrl
-    );
-
-    if (testResult && testResult.statusCode >= 200 && testResult.statusCode < 300 && testResult.data.checkout_url) {
-      return res.json({
-        status: 'success',
-        mode: 'test',
-        sessionId: testResult.data.session_id,
-        checkoutUrl: testResult.data.checkout_url
-      });
-    }
-
-    // If both failed
-    return res.status(400).json({
+    return res.status(502).json({
       status: 'failed',
-      reason: testResult?.data?.message || 'Failed to create Dodo checkout session'
+      reason: checkout.data?.message || 'Failed to create Dodo checkout session.'
     });
 
   } catch (err) {

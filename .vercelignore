@@ -4,3 +4,8 @@ node_modules
 .env.*
 __pycache__
 *.tmp
+data/**
+test/**
+.github/**
+public/*.pdf
+public/**/*.pdf

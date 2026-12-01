@@ -1,42 +1,36 @@
-# Automatic PDF Email Delivery Setup (Customer + karakoc.i@gmail.com)
+# Secure Payment Verification and PDF Delivery
 
-All purchase flows (**Dodo Payments**, **Whop**, **USDT TRC20 / USDC ERC20 Crypto**, and **PayTR**) are wired to send the PDF dossier to **both** the customer's email and `karakoc.i@gmail.com`.
+The public site contains only a six-page, generic illustrative sample PDF. It contains no real or fictional vehicle identity, appraisal values, or market claims. Regenerate it with `python engine/generate_sample_report.py`. The paid LamboSpec master is a general buyer reference guide—not a vehicle-specific inspection or valuation—and is stored under `lib/pdfs/`. It is included only in the serverless API bundle for server-side email fulfillment. The static site and Express static route do not serve that file. Regenerate the paid guide with `python engine/generate_master_dossier.py` when intentionally updating it.
 
-Because GitHub Pages (`federal216.github.io`, `hseenglish.app`) hosts static files only, live email delivery requires deploying the included Node.js / Vercel Serverless API (`api/`) with SMTP or Resend credentials.
+## Production setup
 
-## 1. Deploy Backend (`vercel.json` is already included)
-Deploy the repository to Vercel (free Hobby tier works):
-- Endpoints exposed automatically:
-  - `POST /api/deliver-pdf` (verifies Dodo payment or Crypto TxID on-chain, then emails PDF to customer + `karakoc.i@gmail.com`)
-  - `POST /api/webhooks/dodo` (Dodo Payments `payment.succeeded` webhook -> emails PDF to customer + `karakoc.i@gmail.com`)
-  - `POST /api/webhooks/whop` (Whop `payment.succeeded` / `membership.went_valid` webhook -> emails PDF to customer + `karakoc.i@gmail.com`)
-  - `POST /api/dodo/initialize` (creates Dodo Checkout sessions with customer email & allowed redirect URL)
-  - `GET /api/status` (shows `emailConfigured: true/false`)
+Deploy the API and set these values in the deployment platform's encrypted environment variables:
 
-## 2. Set Environment Variables (Vercel Project Settings -> Environment Variables)
+- `DODO_PAYMENTS_LIVE_KEY`, `DODO_LIVE_PRODUCT_ID`, and `DODO_WEBHOOK_SECRET`.
+- `WHOP_API_KEY` and `WHOP_WEBHOOK_SECRET` if Whop checkout is enabled.
+- `PAYMENT_LEDGER_REST_URL` and `PAYMENT_LEDGER_REST_TOKEN` for a durable Upstash-compatible Redis REST store.
+- An email provider, such as `SMTP_USER` plus `GMAIL_APP_PASSWORD`, or `RESEND_API_KEY` plus `RESEND_FROM`.
+- `OWNER_EMAIL` for the archive recipient.
+- `PAYTR_MERCHANT_ID`, `PAYTR_MERCHANT_KEY`, and `PAYTR_MERCHANT_SALT` only if PayTR checkout is intentionally enabled.
 
-### Option A: Gmail SMTP (Fastest, sends to any customer email)
-1. Enable 2-Step Verification on your Google account (`karakoc.i@gmail.com`).
-2. Create an App Password at Google Account -> Security -> App Passwords.
-3. Set in Vercel:
-   - `OWNER_EMAIL=karakoc.i@gmail.com`
-   - `SMTP_USER=karakoc.i@gmail.com`
-   - `GMAIL_APP_PASSWORD=<16-character app password>`
+The payment ledger is required. Without it, fulfillment returns an error rather than issuing a PDF. It stores a payment-reference binding to the verified product and recipient, and records webhook event IDs to prevent cross-customer replay.
 
-### Option B: Resend API (with a verified custom domain)
-- `OWNER_EMAIL=karakoc.i@gmail.com`
-- `RESEND_API_KEY=re_...`
-- `RESEND_FROM=Support <noreply@yourdomain.com>`
+## Provider configuration
 
-## 3. Configure Payment Gateways (Guaranteed Delivery Even If Buyer Closes Browser)
-- **Dodo Payments Dashboard -> Webhooks**:
-  - Endpoint URL: `https://<your-vercel-app>.vercel.app/api/webhooks/dodo`
-  - Subscribe to: `payment.succeeded`, `checkout.session.completed`
-  - Copy Signing Secret into Vercel env var: `DODO_WEBHOOK_SECRET=whsec_...`
-- **Whop Dashboard -> Webhooks**:
-  - Endpoint URL: `https://<your-vercel-app>.vercel.app/api/webhooks/whop`
-  - Subscribe to: `payment.succeeded`, `membership.went_valid`
-  - Copy Secret into Vercel env var: `WHOP_WEBHOOK_SECRET=...`
+- Dodo webhooks: configure `/api/webhooks/dodo` for completed payment events and use the Standard Webhooks signing secret as `DODO_WEBHOOK_SECRET`.
+- Whop webhooks: configure `/api/webhooks/whop` for `payment.succeeded` events and set the Standard Webhooks signing secret as `WHOP_WEBHOOK_SECRET`. `WHOP_API_KEY` is also required to corroborate each event with Whop's API.
+- PayTR: production callbacks are accepted only with live credentials, a locally known order, the exact expected amount, and an available payment ledger.
+- Crypto: customers submit a transaction hash; the server checks the exact amount, configured token contract, and receiving wallet before fulfillment. Browser-side chain scans do not authorize delivery.
 
-## 4. Connect GitHub Pages Frontend to Vercel API (For Crypto & Dynamic Dodo Sessions)
-In `index.html`, set `window.FEDERAL216_API_BASE = 'https://<your-vercel-app>.vercel.app'` (or store `localStorage.setItem('FEDERAL216_API_BASE', 'https://<your-vercel-app>.vercel.app')`) if serving the UI from `federal216.github.io` / `hseenglish.app`. When visiting the Vercel URL directly, same-origin `/api/*` works with zero changes.
+Webhook signatures must be fresh (within five minutes). Payment IDs, amount, currency, product, and customer email are checked server-side; URL flags and browser state do not grant access.
+
+## Deployment notes
+
+- GitHub Pages builds a curated `_site` directory, removes any PDFs inherited from `public/`, then copies only the reviewed root `sample_report.pdf`. It does not publish `lib/`, `data/`, tests, or paid master PDFs.
+- The Vercel API bundle includes `lib/pdfs/` for mail attachments. Its static PDF build explicitly allows only the reviewed `sample_report.pdf`; PDFs under `public/` are excluded.
+- Set the frontend's `window.FEDERAL216_API_BASE` to the deployed API origin when serving the site from a separate static host.
+- Test checkout flags are permitted only outside production and do not authorize production delivery.
+
+## Exposed credential response
+
+Provider credentials or recovery information previously committed to Git must be considered compromised. Revoke and rotate the affected API keys and webhook secrets, invalidate exposed recovery codes, and review provider access logs. Removing a value in a later commit does not remove it from Git history, clones, caches, or deployment artifacts.

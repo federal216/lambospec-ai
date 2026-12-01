@@ -16,9 +16,6 @@ app.use(express.json({
 }));
 app.use(express.urlencoded({ extended: true }));
 
-// Serve static frontend files
-app.use(express.static(path.join(__dirname)));
-
 // URLs
 const BASE_HOST = process.env.APP_BASE_URL || `http://localhost:${PORT}`;
 const SUCCESS_REDIRECT = process.env.APP_SUCCESS_URL || `${BASE_HOST}/?payment_success=true`;
@@ -64,6 +61,40 @@ const whopWebhook = require('./api/webhooks/whop');
 app.all('/api/deliver-pdf', deliverPdf);
 app.all('/api/webhooks/dodo', dodoWebhook);
 app.all('/api/webhooks/whop', whopWebhook);
+
+app.get('/', (req, res) => res.sendFile(path.join(__dirname, 'index.html')));
+app.use('/public', express.static(path.join(__dirname, 'public'), { dotfiles: 'deny', index: false }));
+
+const publicRootFiles = new Set([
+  'index.html',
+  'pricing.html',
+  'privacy.html',
+  'refund.html',
+  'terms.html',
+  'robots.txt',
+  'sitemap.xml',
+  'manifest.json',
+  'googled99f91aa3a1ea7aa.html',
+  'lambospec_vip_female_presenter.mp4',
+  'presenter_poster.jpg',
+  'whop_lambospec_cover.jpg',
+  'whop_cabinetscan_cover.jpg',
+  'whop_chronospec_cover.jpg',
+  'sample_report.pdf'
+]);
+
+app.use((req, res, next) => {
+  let pathname;
+  try {
+    pathname = decodeURIComponent(req.path).toLowerCase();
+  } catch {
+    return res.status(400).end();
+  }
+  if (publicRootFiles.has(pathname.slice(1))) return next();
+  return res.status(404).end();
+});
+
+app.use(express.static(path.join(__dirname), { dotfiles: 'deny', index: false }));
 
 if (require.main === module) {
   app.listen(PORT, () => {
