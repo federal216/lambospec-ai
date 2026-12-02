@@ -1,12 +1,11 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-01 20:41:16 UTC`  
+> **Harvested (UTC):** `2026-12-02 19:21:33 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=WFNSatG8Avo
-- **Channel / Show:** Broke Watch Fanatic
 - **Duration:** 470s
 
 _Metadata indexed; no spoken transcript available._
@@ -16,28 +15,16 @@ _Metadata indexed; no spoken transcript available._
 ## The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=oYY0bI_Aiqc
-- **Channel / Show:** Wristcheck
 - **Duration:** 502s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## $600 Super Clone vs. Rolex Submariner Date  - How to spot a fake Rolex Watch 2025
+## This Fake Rolex Is Scarily Good! How to Spot a Fake Submariner
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=kSRIQnOs6jM
-- **Channel / Show:** TheDubaiExpat
-- **Duration:** 1939s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
-## How accurate are my watches: Omega, Rolex, Seiko +
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=mYuub_Z5HvQ
-- **Channel / Show:** Adrian Barker
-- **Duration:** 681s
+- **URL:** https://www.youtube.com/watch?v=zLez8tsypOg
+- **Duration:** 801s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -48,6 +35,16 @@ _Metadata indexed; no spoken transcript available._
 - **URL:** https://www.youtube.com/watch?v=5id_Usqe1Ls
 - **Channel / Show:** The 1010 Watch Club
 - **Duration:** 704s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## What Happened To My Rolex Hulk ? Does Your Watch Need Service ? Reading A Timegrapher...
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=8pbjpZeoU9E
+- **Channel / Show:** Federico Talks Watches
+- **Duration:** 393s
 
 _Metadata indexed; no spoken transcript available._
 

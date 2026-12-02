@@ -1,7 +1,7 @@
 {
   "system": "lambospec",
   "display_name": "LamboSpec AI",
-  "harvested_at_utc": "2026-12-01T20:40:39.649772+00:00",
+  "harvested_at_utc": "2026-12-02T19:20:54.657226+00:00",
   "counts": {
     "images_indexed": 12,
     "images_shrunk_webp": 0,
@@ -177,18 +177,18 @@
     },
     {
       "source": "Wikimedia Commons",
-      "title": "Lamborghini Urus S 1X7A6796.jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Lamborghini_Urus_S_1X7A6796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lamborghini_Urus_S_1X7A6796.jpg/960px-Lamborghini_Urus_S_1X7A6796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_S_1X7A6796.jpg",
+      "title": "Lamborghini Urus S 1X7A6798.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Lamborghini_Urus_S_1X7A6798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lamborghini_Urus_S_1X7A6798.jpg/960px-Lamborghini_Urus_S_1X7A6798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_S_1X7A6798.jpg",
       "mime": "image/jpeg",
-      "original_size_bytes": 7397257,
-      "width": 5000,
-      "height": 2681,
+      "original_size_bytes": 9220222,
+      "width": 5726,
+      "height": 2988,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Urus S in Böblingen",
-      "text_description": "Title: Lamborghini Urus S 1X7A6796.jpg | Visual Context: Lamborghini Urus S in Böblingen | Source Dimensions: 5000x2681 (image/jpeg) | Attribution: CC BY-SA 4.0"
+      "text_description": "Title: Lamborghini Urus S 1X7A6798.jpg | Visual Context: Lamborghini Urus S in Böblingen | Source Dimensions: 5726x2988 (image/jpeg) | Attribution: CC BY-SA 4.0"
     }
   ],
   "audio": [
@@ -236,21 +236,21 @@
     },
     {
       "source": "Apple Podcasts (Text Notes Extracted)",
-      "title": "Working Man's Exotics; Lambo Engine Crate; Macan E update; Q&A",
-      "show": "The Smoking Tire",
-      "track_view_url": "https://podcasts.apple.com/us/podcast/working-mans-exotics-lambo-engine-crate-macan-e-update-q-a/id496797178?i=1000663084846&uo=4",
-      "duration_ms": 4774000,
-      "release_date": "2024-07-23T12:00:00Z",
-      "transcript_or_notes": "What's the cheap way to get an exotic cars experience? What new or used car can you buy to similar fizz to a Ferrari, 911, Lamborghini, 812, Nissan GT-R, or 488? We have answers! Plus, Matt ships and engine and gets a ride in the Macan electric. Plus we answer questions about when an LC500 is better than a Panamera; a rental idea for people don't trust Turo; can you own a convertible if you live in a wintry place; and more! Recorded July 16, 2024 Today get 20% off your DeleteMe plan when you go to Joindeleteme.com/TIRE and use promo code TIRE at checkout. New merch! Grab a shirt or hoodie and support us! https://thesmokingtireshop.com/ Use Off The Record! and ALWAYS fight your tickets! Enter code TSTPOD for a 10% discount on your first case on the Off The Record app, or go to https://www.offtherecord.com/TST Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Tweet at us! https://www.Twitter.com/thesmokingtire https://www.Twitter.com/zackklapman Instagram: https://www.Instagram.com/thesmokingtire https://www.Instagram.com/therealzackklapman Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Use Off The Record! and ALWAYS fight your tickets! Enter code TST10 for a 10% discount on your first case on the Off The Record app, or go to http://www.offt"
-    },
-    {
-      "source": "Apple Podcasts (Text Notes Extracted)",
       "title": "The Real Report - Tony Yayo & Uncle Murda Go Luxury Car Shopping at AutoBahn Exotics",
       "show": "Joe and Jada",
       "track_view_url": "https://podcasts.apple.com/us/podcast/the-real-report-tony-yayo-uncle-murda-go-luxury-car/id1812462068?i=1000763846124&uo=4",
       "duration_ms": 4798000,
       "release_date": "2026-04-27T17:25:00Z",
       "transcript_or_notes": "Tony Yayo and Uncle Murda pull up to Autobahn Exotics in New York to link with Mo and get an up-close look at some of the most elite whips in the game, from sleek Mercedes-Benz models to high-powered Lamborghinis and Ferraris. Surrounded by exotic cars and luxury energy, the guys talk ownership, pricing, and what it really takes to live that fast life, while Murda steps out of his comfort zone to learn how to drive and even attempts a wild burnout. It’s a mix of car culture, comedy, and real talk as Yayo and Murda take The Real Report out of the studio and into the driver’s seat. See omnystudio.com/listener for privacy information."
+    },
+    {
+      "source": "Apple Podcasts (Text Notes Extracted)",
+      "title": "Working Man's Exotics; Lambo Engine Crate; Macan E update; Q&A",
+      "show": "The Smoking Tire",
+      "track_view_url": "https://podcasts.apple.com/us/podcast/working-mans-exotics-lambo-engine-crate-macan-e-update-q-a/id496797178?i=1000663084846&uo=4",
+      "duration_ms": 4774000,
+      "release_date": "2024-07-23T12:00:00Z",
+      "transcript_or_notes": "What's the cheap way to get an exotic cars experience? What new or used car can you buy to similar fizz to a Ferrari, 911, Lamborghini, 812, Nissan GT-R, or 488? We have answers! Plus, Matt ships and engine and gets a ride in the Macan electric. Plus we answer questions about when an LC500 is better than a Panamera; a rental idea for people don't trust Turo; can you own a convertible if you live in a wintry place; and more! Recorded July 16, 2024 Today get 20% off your DeleteMe plan when you go to Joindeleteme.com/TIRE and use promo code TIRE at checkout. New merch! Grab a shirt or hoodie and support us! https://thesmokingtireshop.com/ Use Off The Record! and ALWAYS fight your tickets! Enter code TSTPOD for a 10% discount on your first case on the Off The Record app, or go to https://www.offtherecord.com/TST Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Tweet at us! https://www.Twitter.com/thesmokingtire https://www.Twitter.com/zackklapman Instagram: https://www.Instagram.com/thesmokingtire https://www.Instagram.com/therealzackklapman Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Use Off The Record! and ALWAYS fight your tickets! Enter code TST10 for a 10% discount on your first case on the Off The Record app, or go to http://www.offt"
     },
     {
       "source": "Apple Podcasts (Text Notes Extracted)",
@@ -264,19 +264,6 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "audio",
-      "id": "ISYkPu3RC1o",
-      "title": "Lamborghini Huracán GT3 EVO2 testing at Monza: Starts, Pit Limiter, Downshifts & Pure V10 Sound!",
-      "url": "https://www.youtube.com/watch?v=ISYkPu3RC1o",
-      "channel": "19Bozzy92",
-      "duration_sec": 1013,
-      "view_count": 446954,
-      "thumbnail": "https://i.ytimg.com/vi/ISYkPu3RC1o/hqdefault.jpg",
-      "transcript_chars": 0,
-      "transcript_text": ""
-    },
-    {
-      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
-      "media_kind": "audio",
       "id": "DTIiyx3uG1M",
       "title": "NEW Lamborghini Huracan STO Walk-around During Corsa America Rally! | V10 BEAST Startup and SOUND",
       "url": "https://www.youtube.com/watch?v=DTIiyx3uG1M",
@@ -284,6 +271,19 @@
       "duration_sec": 319,
       "view_count": 573,
       "thumbnail": "https://i.ytimg.com/vi/DTIiyx3uG1M/hqdefault.jpg",
+      "transcript_chars": 0,
+      "transcript_text": ""
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "audio",
+      "id": "ISYkPu3RC1o",
+      "title": "Lamborghini Huracán GT3 EVO2 testing at Monza: Starts, Pit Limiter, Downshifts & Pure V10 Sound!",
+      "url": "https://www.youtube.com/watch?v=ISYkPu3RC1o",
+      "channel": "19Bozzy92",
+      "duration_sec": 1013,
+      "view_count": 447154,
+      "thumbnail": "https://i.ytimg.com/vi/ISYkPu3RC1o/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     }
@@ -318,13 +318,13 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "video",
-      "id": "0jFNlTmb_gw",
-      "title": "Everything Wrong With This Abandoned Lamborghini Gallardo!",
-      "url": "https://www.youtube.com/watch?v=0jFNlTmb_gw",
-      "channel": "REPerformance UK",
-      "duration_sec": 3743,
-      "view_count": 109894,
-      "thumbnail": "https://i.ytimg.com/vi/0jFNlTmb_gw/hqdefault.jpg",
+      "id": "ndPUOCn5oso",
+      "title": "2015 Lamborghini LP610-4",
+      "url": "https://www.youtube.com/watch?v=ndPUOCn5oso",
+      "channel": "Playn Elite Trading ",
+      "duration_sec": 20,
+      "view_count": 36,
+      "thumbnail": "https://i.ytimg.com/vi/ndPUOCn5oso/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -336,7 +336,7 @@
       "url": "https://www.youtube.com/watch?v=OhGVkUUSkWg",
       "channel": "German AutoHaus",
       "duration_sec": 895,
-      "view_count": 7420,
+      "view_count": 7423,
       "thumbnail": "https://i.ytimg.com/vi/OhGVkUUSkWg/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -357,13 +357,13 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "video",
-      "id": "hCuk-0HKUsE",
-      "title": "Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?",
-      "url": "https://www.youtube.com/watch?v=hCuk-0HKUsE",
-      "channel": "TheCarKraze",
-      "duration_sec": 412,
-      "view_count": 6534,
-      "thumbnail": "https://i.ytimg.com/vi/hCuk-0HKUsE/hqdefault.jpg",
+      "id": "W62gKmVN4cc",
+      "title": "Lamborghini Aventador Gearbox Issues! ",
+      "url": "https://www.youtube.com/watch?v=W62gKmVN4cc",
+      "channel": "Race Engine Build ltd",
+      "duration_sec": 247,
+      "view_count": 333,
+      "thumbnail": "https://i.ytimg.com/vi/W62gKmVN4cc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },

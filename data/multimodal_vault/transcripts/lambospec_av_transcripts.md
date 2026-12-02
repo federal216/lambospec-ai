@@ -1,6 +1,6 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-01 20:40:39 UTC`  
+> **Harvested (UTC):** `2026-12-02 19:20:54 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## 8 Things to Check Before Buying a Used Lamborghini
@@ -23,11 +23,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Everything Wrong With This Abandoned Lamborghini Gallardo!
+## 2015 Lamborghini LP610-4
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=0jFNlTmb_gw
-- **Channel / Show:** REPerformance UK
-- **Duration:** 3743s
+- **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
+- **Channel / Show:** Playn Elite Trading 
+- **Duration:** 20s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -53,11 +53,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?
+## Lamborghini Aventador Gearbox Issues! 
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=hCuk-0HKUsE
-- **Channel / Show:** TheCarKraze
-- **Duration:** 412s
+- **URL:** https://www.youtube.com/watch?v=W62gKmVN4cc
+- **Channel / Show:** Race Engine Build ltd
+- **Duration:** 247s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -99,21 +99,21 @@ Lamborghini Espada engine and exhaust sound (start-up, revving or acceleration).
 
 ---
 
-## Working Man's Exotics; Lambo Engine Crate; Macan E update; Q&A
-- **Source:** Apple Podcasts (Text Notes Extracted)
-- **URL:** https://podcasts.apple.com/us/podcast/working-mans-exotics-lambo-engine-crate-macan-e-update-q-a/id496797178?i=1000663084846&uo=4
-- **Channel / Show:** The Smoking Tire
-
-What's the cheap way to get an exotic cars experience? What new or used car can you buy to similar fizz to a Ferrari, 911, Lamborghini, 812, Nissan GT-R, or 488? We have answers! Plus, Matt ships and engine and gets a ride in the Macan electric. Plus we answer questions about when an LC500 is better than a Panamera; a rental idea for people don't trust Turo; can you own a convertible if you live in a wintry place; and more! Recorded July 16, 2024 Today get 20% off your DeleteMe plan when you go to Joindeleteme.com/TIRE and use promo code TIRE at checkout. New merch! Grab a shirt or hoodie and support us! https://thesmokingtireshop.com/ Use Off The Record! and ALWAYS fight your tickets! Enter code TSTPOD for a 10% discount on your first case on the Off The Record app, or go to https://www.offtherecord.com/TST Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Tweet at us! https://www.Twitter.com/thesmokingtire https://www.Twitter.com/zackklapman Instagram: https://www.Instagram.com/thesmokingtire https://www.Instagram.com/therealzackklapman Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Use Off The Record! and ALWAYS fight your tickets! Enter code TST10 for a 10% discount on your first case on the Off The Record app, or go to http://www.offt
-
----
-
 ## The Real Report - Tony Yayo & Uncle Murda Go Luxury Car Shopping at AutoBahn Exotics
 - **Source:** Apple Podcasts (Text Notes Extracted)
 - **URL:** https://podcasts.apple.com/us/podcast/the-real-report-tony-yayo-uncle-murda-go-luxury-car/id1812462068?i=1000763846124&uo=4
 - **Channel / Show:** Joe and Jada
 
 Tony Yayo and Uncle Murda pull up to Autobahn Exotics in New York to link with Mo and get an up-close look at some of the most elite whips in the game, from sleek Mercedes-Benz models to high-powered Lamborghinis and Ferraris. Surrounded by exotic cars and luxury energy, the guys talk ownership, pricing, and what it really takes to live that fast life, while Murda steps out of his comfort zone to learn how to drive and even attempts a wild burnout. It’s a mix of car culture, comedy, and real talk as Yayo and Murda take The Real Report out of the studio and into the driver’s seat. See omnystudio.com/listener for privacy information.
+
+---
+
+## Working Man's Exotics; Lambo Engine Crate; Macan E update; Q&A
+- **Source:** Apple Podcasts (Text Notes Extracted)
+- **URL:** https://podcasts.apple.com/us/podcast/working-mans-exotics-lambo-engine-crate-macan-e-update-q-a/id496797178?i=1000663084846&uo=4
+- **Channel / Show:** The Smoking Tire
+
+What's the cheap way to get an exotic cars experience? What new or used car can you buy to similar fizz to a Ferrari, 911, Lamborghini, 812, Nissan GT-R, or 488? We have answers! Plus, Matt ships and engine and gets a ride in the Macan electric. Plus we answer questions about when an LC500 is better than a Panamera; a rental idea for people don't trust Turo; can you own a convertible if you live in a wintry place; and more! Recorded July 16, 2024 Today get 20% off your DeleteMe plan when you go to Joindeleteme.com/TIRE and use promo code TIRE at checkout. New merch! Grab a shirt or hoodie and support us! https://thesmokingtireshop.com/ Use Off The Record! and ALWAYS fight your tickets! Enter code TSTPOD for a 10% discount on your first case on the Off The Record app, or go to https://www.offtherecord.com/TST Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Tweet at us! https://www.Twitter.com/thesmokingtire https://www.Twitter.com/zackklapman Instagram: https://www.Instagram.com/thesmokingtire https://www.Instagram.com/therealzackklapman Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Use Off The Record! and ALWAYS fight your tickets! Enter code TST10 for a 10% discount on your first case on the Off The Record app, or go to http://www.offt
 
 ---
 
@@ -126,21 +126,21 @@ John Temerian is the CEO of a vintage exotic car dealership has the life story t
 
 ---
 
-## Lamborghini Huracán GT3 EVO2 testing at Monza: Starts, Pit Limiter, Downshifts & Pure V10 Sound!
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=ISYkPu3RC1o
-- **Channel / Show:** 19Bozzy92
-- **Duration:** 1013s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## NEW Lamborghini Huracan STO Walk-around During Corsa America Rally! | V10 BEAST Startup and SOUND
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=DTIiyx3uG1M
 - **Channel / Show:** Everyday Supercar Spotter
 - **Duration:** 319s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## Lamborghini Huracán GT3 EVO2 testing at Monza: Starts, Pit Limiter, Downshifts & Pure V10 Sound!
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=ISYkPu3RC1o
+- **Channel / Show:** 19Bozzy92
+- **Duration:** 1013s
 
 _Metadata indexed; no spoken transcript available._
 

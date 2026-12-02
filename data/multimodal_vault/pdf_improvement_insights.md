@@ -1,6 +1,6 @@
 # Actionable PDF Improvement Takeaways (Derived From Visual & A/V Text Synthesis)
 
-> **Generated (UTC):** `2026-12-01 20:41:16 UTC`  
+> **Generated (UTC):** `2026-12-02 19:21:33 UTC`  
 > **Policy:** No images or videos stored on GitHub or laptop; insights feed directly into dossier PDF enhancements.
 
 ## LamboSpec AI (`lambospec`)
@@ -17,7 +17,7 @@
 - **Vitamine D3, Etos Winschoten (2020) 02.jpg:** Title: Vitamine D3, Etos Winschoten (2020) 02.jpg | Visual Context: Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt. | Source Dimensions: 2736x4864 (image/jpeg) | Attribution: CC BY-SA 4.0
 - **Vitamine D3, Etos Winschoten (2020) 04.jpg:** Title: Vitamine D3, Etos Winschoten (2020) 04.jpg | Visual Context: Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt. | Source Dimensions: 2736x4864 (image/jpeg) | Attribution: CC BY-SA 4.0
 - **Calcium β-hydroxy β-methylbutyrate monohydrate.jpg:** Title: Calcium β-hydroxy β-methylbutyrate monohydrate.jpg | Visual Context: Three size 000 gelatin capsules , each containing 1 gram of calcium β-hydroxy β-methylbutyrate monohydrate and an unspecified amount of microcrystalline cellulose and magnesium stearate. These capsules are from the "Optimum Nutrition" brand of 
-- **LL-Q1860 (eng)-Aquild-pharmacological.wav:** Audio pronunciation file from the Lingua Libre project.
+- **LL-Q1860 (eng)-Neøn-pharmacologic.wav:** Audio pronunciation file from the Lingua Libre project.
 - **LL-Q1860 (eng)-Vealhurl-pharmacological.wav:** Audio pronunciation file from the Lingua Libre project.
 - **LL-Q1860 (eng)-Vininn126-pharmacology.wav:** Audio pronunciation file from the Lingua Libre project.
 
