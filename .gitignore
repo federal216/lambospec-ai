@@ -5,6 +5,7 @@
 __pycache__
 *.pyc
 apply_dual_gateway.py
+data/PAYMENT_GATEWAYS_ACCOUNT_REGISTRY.md
 
 .vercel
 .vercel

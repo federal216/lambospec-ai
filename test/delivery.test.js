@@ -75,6 +75,7 @@ describe(`${DEFAULT_KEY} PDF email delivery & verification`, () => {
     delete process.env.WHOP_WEBHOOK_SECRET;
     delete process.env.WHOP_API_KEY;
     delete process.env.DELIVERY_TEST_TOKEN;
+    process.env.DODO_PAYMENTS_LIVE_KEY = 'dodo_live_mock_test_key';
 
     await new Promise(resolve => {
       server = app.listen(0, '127.0.0.1', resolve);

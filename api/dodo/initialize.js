@@ -1,10 +1,10 @@
 const https = require('https');
 const { isAllowedReturnUrl } = require('../../lib/handlers');
 
-const LIVE_API_KEY = process.env.DODO_PAYMENTS_LIVE_KEY || 'REDACTED_ROTATED_SECRET';
+const LIVE_API_KEY = process.env.DODO_PAYMENTS_LIVE_KEY || '';
 const LIVE_PRODUCT_ID = process.env.DODO_LIVE_PRODUCT_ID || 'pdt_0NsdaQ7P6h6NjAauG3k4P';
 
-const TEST_API_KEY = process.env.DODO_PAYMENTS_TEST_KEY || 'REDACTED_ROTATED_SECRET';
+const TEST_API_KEY = process.env.DODO_PAYMENTS_TEST_KEY || '';
 const TEST_PRODUCT_ID = process.env.DODO_TEST_PRODUCT_ID || 'pdt_0NsdXpb0AXJ8AeTfGANYe';
 
 function createCheckoutSession(host, apiKey, productId, email, buyerName, modelName, returnUrl) {
@@ -78,18 +78,20 @@ module.exports = async (req, res) => {
 
     // 1. First attempt: Live Mode API
     let liveResult = null;
-    try {
-      liveResult = await createCheckoutSession(
-        'live.dodopayments.com',
-        LIVE_API_KEY,
-        LIVE_PRODUCT_ID,
-        email,
-        buyerName,
-        modelName,
-        returnUrl
-      );
-    } catch (err) {
-      console.warn('Live mode request network error:', err.message);
+    if (LIVE_API_KEY) {
+      try {
+        liveResult = await createCheckoutSession(
+          'live.dodopayments.com',
+          LIVE_API_KEY,
+          LIVE_PRODUCT_ID,
+          email,
+          buyerName,
+          modelName,
+          returnUrl
+        );
+      } catch (err) {
+        console.warn('Live mode request network error:', err.message);
+      }
     }
 
     if (liveResult && liveResult.statusCode >= 200 && liveResult.statusCode < 300 && liveResult.data.checkout_url) {
@@ -103,16 +105,19 @@ module.exports = async (req, res) => {
     }
 
     // 2. If Live mode is awaiting merchant underwriting (e.g. MERCHANT_NOT_LIVE), fallback seamlessly to Test Mode
-    console.log('Live mode not active yet (underwriting in review), falling back to verified Test Mode session...');
-    const testResult = await createCheckoutSession(
-      'test.dodopayments.com',
-      TEST_API_KEY,
-      TEST_PRODUCT_ID,
-      email,
-      buyerName,
-      modelName,
-      returnUrl
-    );
+    let testResult = null;
+    if (TEST_API_KEY) {
+      console.log('Live mode not active yet (underwriting in review), falling back to verified Test Mode session...');
+      testResult = await createCheckoutSession(
+        'test.dodopayments.com',
+        TEST_API_KEY,
+        TEST_PRODUCT_ID,
+        email,
+        buyerName,
+        modelName,
+        returnUrl
+      );
+    }
 
     if (testResult && testResult.statusCode >= 200 && testResult.statusCode < 300 && testResult.data.checkout_url) {
       return res.json({

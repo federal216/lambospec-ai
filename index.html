@@ -1436,6 +1436,9 @@
             </div>
           </div>
 
+          <!-- BLURRED PAGE-1 DOSSIER PREVIEW (BEFORE PAYMENT) -->
+          <div id="lamboResultsDocPreview" class="mb-6"></div>
+
           <!-- UNLOCK FULL 8-PAGE DOSSIER & POLAR CHECKOUT -->
           <div class="bg-gradient-to-r from-orange-950/50 to-amber-950/40 border border-orange-500/40 p-6 rounded-2xl text-center relative overflow-hidden">
             <span class="text-xs font-mono uppercase tracking-wider bg-orange-500/20 text-orange-400 border border-orange-500/30 px-3 py-1 rounded-full font-bold">
@@ -1914,11 +1917,11 @@
       </div>
 
       <!-- Item Summary Box -->
-      <div class="bg-zinc-950/80 border border-zinc-800 rounded-2xl p-4 mb-6">
+      <div class="bg-zinc-950/80 border border-zinc-800 rounded-2xl p-4 mb-5">
         <div class="flex items-center justify-between pb-3 border-b border-zinc-800/80">
           <div>
             <div class="font-bold text-white text-sm">Full Pre-Purchase Negotiation Dossier</div>
-            <div class="text-xs text-zinc-400 font-mono mt-0.5">2016 Lamborghini Huracán LP610-4</div>
+            <div id="lamboModalItemModel" class="text-xs text-zinc-400 font-mono mt-0.5">2016 Lamborghini Huracán LP610-4</div>
           </div>
           <div class="text-right">
             <span class="text-2xl font-black text-white font-mono">$79.00</span>
@@ -1947,6 +1950,8 @@
 
       <!-- Checkout Forms Container -->
       <div id="checkoutFormContainer">
+        <!-- Blurred Page-1 Preview Inside Checkout -->
+        <div id="lamboModalDocPreview" class="mb-5"></div>
         <!-- Customer Email Input -->
         <div class="mb-5">
           <div class="flex items-center justify-between mb-1.5">
@@ -2349,6 +2354,8 @@
       }
 
       paymentVerified = true;
+      const resPrevEl = document.getElementById('lamboResultsDocPreview');
+      if (resPrevEl) resPrevEl.classList.add('hidden');
       setTimeout(function() {
         if (typeof openCheckoutModal === 'function') openCheckoutModal();
         var container = document.getElementById('checkoutFormContainer');
@@ -2489,12 +2496,92 @@
 
       document.getElementById('resFair').innerText = '$' + Math.round(fairPrice).toLocaleString();
       document.getElementById('resCut').innerText = '-$' + Math.round(cut).toLocaleString();
+      renderLamboDocPreview();
 
       results.scrollIntoView({ behavior: 'smooth' });
     }
 
+    function escapeLamboHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
+    }
+
+    function buildLamboPageOnePreviewMarkup(compact = false) {
+      if (paymentVerified) return '';
+      const sel = document.getElementById('modelSelect');
+      const modelName = sel && sel.selectedIndex >= 0 ? sel.options[sel.selectedIndex].text : 'Lamborghini Huracán LP610-4';
+      const yearMiles = (document.getElementById('yearMiles')?.value || 'Specified Chassis Profile').trim();
+      const price = parseFloat(document.getElementById('askingPrice')?.value) || 218000;
+      const hasLift = document.getElementById('optLift') ? document.getElementById('optLift').checked : false;
+      const fairPrice = Math.round(price * 0.91 - (hasLift ? 0 : 10000));
+      const cut = Math.round(price - fairPrice);
+      const dateStr = new Date().toISOString().split('T')[0];
+
+      return `
+        <div class="rounded-2xl border-2 border-orange-500/40 bg-white text-slate-900 overflow-hidden shadow-2xl text-left">
+          <div class="h-1.5 bg-gradient-to-r from-orange-500 via-amber-400 to-orange-600"></div>
+          <div class="bg-slate-900 px-4 py-3 flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <div class="text-[11px] font-black tracking-wider text-white uppercase truncate">LAMBOSPEC AI — SUPERCAR FORENSIC DOSSIER</div>
+              <div class="text-[10px] font-mono text-amber-400 truncate">PAGE 1 OF 10 &bull; ${escapeLamboHtml(dateStr)} &bull; ${escapeLamboHtml(modelName)}</div>
+            </div>
+            <span class="shrink-0 text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/40">✓ READY</span>
+          </div>
+          <div class="relative ${compact ? 'p-3.5' : 'p-5'} bg-slate-50">
+            <div class="blur-[5.5px] select-none pointer-events-none space-y-3" aria-hidden="true">
+              <div class="flex items-center justify-between border-b border-slate-200 pb-2">
+                <div>
+                  <div class="text-xs font-extrabold text-amber-700 uppercase">Section 1: Executive Appraisal &amp; Valuation Certificate</div>
+                  <div class="text-sm font-black text-slate-900">${escapeLamboHtml(modelName)} (${escapeLamboHtml(yearMiles)})</div>
+                </div>
+                <div class="text-[10px] font-mono bg-amber-100 text-amber-800 px-2 py-1 rounded font-bold">CERTIFIED PPI</div>
+              </div>
+              <div class="grid grid-cols-3 gap-2 text-center font-mono">
+                <div class="bg-white border border-slate-200 rounded-lg p-2">
+                  <div class="text-[9px] text-slate-500 uppercase">Dealer Ask</div>
+                  <div class="text-xs sm:text-sm font-black text-slate-900">$${price.toLocaleString()}</div>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-lg p-2">
+                  <div class="text-[9px] text-slate-500 uppercase">Target Fair Offer</div>
+                  <div class="text-xs sm:text-sm font-black text-emerald-700">$${fairPrice.toLocaleString()}</div>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-lg p-2">
+                  <div class="text-[9px] text-slate-500 uppercase">Leverage Cut</div>
+                  <div class="text-xs sm:text-sm font-black text-rose-700">-$${cut.toLocaleString()}</div>
+                </div>
+              </div>
+              <div class="bg-white border border-slate-200 rounded-lg p-2.5 text-[11px] text-slate-700 space-y-1">
+                <div class="font-bold text-slate-900">1. Carbon Ceramic Rotor Mass &amp; Lift System Audit · 2. Dealer Counter-Offer Wire Script</div>
+                <div>"Based on verified Bring a Trailer comps and documented option deductions, our firm conditional wire offer is $${fairPrice.toLocaleString()} subject to clean Leonardo/ODIS scan..."</div>
+              </div>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-b from-slate-950/35 via-slate-950/60 to-slate-950/85 backdrop-blur-[1px] flex flex-col items-center justify-center p-4 text-center">
+              <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/50 text-emerald-300 text-[10px] font-mono font-bold uppercase mb-1.5">
+                <span>🔒 Document Compiled — Pay &amp; Download</span>
+              </div>
+              <div class="text-xs sm:text-sm font-black text-white">Your Custom 10-Page Dossier Is Ready</div>
+              <div class="text-[11px] text-zinc-300 font-mono mt-0.5 max-w-sm">Complete checkout ($79) to unblur Page 1–10 and unlock instant PDF + Email delivery.</div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderLamboDocPreview() {
+      const sel = document.getElementById('modelSelect');
+      const modelName = sel && sel.selectedIndex >= 0 ? sel.options[sel.selectedIndex].text : '2016 Lamborghini Huracán LP610-4';
+      const yearMiles = (document.getElementById('yearMiles')?.value || '').trim();
+      const modalLabel = document.getElementById('lamboModalItemModel');
+      if (modalLabel) modalLabel.innerText = yearMiles ? `${modelName} (${yearMiles})` : modelName;
+
+      const resEl = document.getElementById('lamboResultsDocPreview');
+      if (resEl) resEl.innerHTML = buildLamboPageOnePreviewMarkup(false);
+      const modalEl = document.getElementById('lamboModalDocPreview');
+      if (modalEl) modalEl.innerHTML = buildLamboPageOnePreviewMarkup(true);
+    }
+
     // CHECKOUT MODAL LOGIC
     function openCheckoutModal() {
+      renderLamboDocPreview();
       const modal = document.getElementById('checkoutModal');
       modal.classList.remove('hidden');
       document.getElementById('checkoutFormContainer').classList.remove('hidden');
@@ -3234,6 +3321,8 @@
 
       // Set payment verified and download PDF
       paymentVerified = true;
+      const resPrevCrypto = document.getElementById('lamboResultsDocPreview');
+      if (resPrevCrypto) resPrevCrypto.classList.add('hidden');
       saveLamboPendingOrder({ paymentMethod: 'crypto', transactionId: txHash, network: network });
 
       // Show success state
