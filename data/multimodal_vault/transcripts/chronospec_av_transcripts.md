@@ -1,11 +1,12 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-02 19:21:33 UTC`  
+> **Harvested (UTC):** `2026-12-03 01:51:31 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=WFNSatG8Avo
+- **Channel / Show:** Broke Watch Fanatic
 - **Duration:** 470s
 
 _Metadata indexed; no spoken transcript available._
@@ -15,26 +16,28 @@ _Metadata indexed; no spoken transcript available._
 ## The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=oYY0bI_Aiqc
+- **Channel / Show:** Wristcheck
 - **Duration:** 502s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## This Fake Rolex Is Scarily Good! How to Spot a Fake Submariner
+## $600 Super Clone vs. Rolex Submariner Date  - How to spot a fake Rolex Watch 2025
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=zLez8tsypOg
-- **Duration:** 801s
+- **URL:** https://www.youtube.com/watch?v=kSRIQnOs6jM
+- **Channel / Show:** TheDubaiExpat
+- **Duration:** 1939s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Timegrapher Tutorial: Explaining Amplitude, Beat Error, And Lift Angle (Weishi No. 1000)
+## How To Check The Movement Of Timepieces | Marco Shows Us A Multifunction Timegrapher | S2 Ep.86
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=5id_Usqe1Ls
-- **Channel / Show:** The 1010 Watch Club
-- **Duration:** 704s
+- **URL:** https://www.youtube.com/watch?v=75i8CptefU8
+- **Channel / Show:** Timepiece Videos
+- **Duration:** 360s
 
 _Metadata indexed; no spoken transcript available._
 

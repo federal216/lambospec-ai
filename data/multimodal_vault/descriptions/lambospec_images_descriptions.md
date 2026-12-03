@@ -1,6 +1,6 @@
 # LamboSpec AI — Visual Reference Text Descriptions
 
-> **Harvested (UTC):** `2026-12-02 19:20:39 UTC`  
+> **Harvested (UTC):** `2026-12-03 01:50:41 UTC`  
 > **Binary Image Storage Mode:** `Text-Only Synthesis (Zero Archived Media Policy)`
 
 ## 1. Lamborghini Huracan Performante, IAA 2017, Frankfurt (1Y7A2827).jpg
