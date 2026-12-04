@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Lamborghini Global Owner Forums & Community Intelligence Registry",
-    "last_updated": "2026-12-03T01:50:38.926176+00:00",
+    "last_updated": "2026-12-04T04:00:18.379658+00:00",
     "monitored_communities": [
       "Lamborghini-Talk (Primary Global Registry & DIY Maintenance)",
       "FerrariChat (Exotic Cross-Shoppers & PPI Discussions)",
@@ -137,29 +137,8 @@
         "topic": "Huracan Common Issues",
         "query": "site:lamborghini-talk.com Huracan common problems maintenance costs"
       },
-      "results": [
-        {
-          "title": "Huracan EVO Maintenance/Service costs - Lamborghini Talk",
-          "snippet": "Anyone know the approximatecostfor a 2020huracanrwd evo, for the 4 th year service. Was quoted 8k for spark plugs, oil service, coolant, brake flush, cabin filter Evo has 4k miles only . Any recs? Seems to be steep!",
-          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fhuracan%2Devo%2Dmaintenance%2Dservice%2Dcosts.226875%2F&rut=281ed41f226d322a8e156d0d894798bc6d6642569b08ee33721792578f683be7"
-        },
-        {
-          "title": "Huracan Problems/Common issues to look for - Lamborghini Talk",
-          "snippet": "It's got about 11,500Km on it. Before buying, is there anycommonissues with these things to look for? Front lift failure, Engine or trannys failures, anycommonelectricalproblems? I just turned 21 and looking for my 2nd supercar, though I can afford the car, I don't know if I can afford to throw in a new Engine or Transmission Lol.",
-          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fhuracan%2Dproblems%2Dcommon%2Dissues%2Dto%2Dlook%2Dfor.231732%2F&rut=96eb4b368eb29fe7e80eae0aa66c9bf7e8b2dc98f454451a1ead884369a2c253"
-        },
-        {
-          "title": "How much does maintenance cost on a lamborghini huracan?",
-          "snippet": "How much does itcostto maintain aLamborghiniHuracanfor a year, if bought used? WithmaintenanceI mean absolutely everything fuel, insurance, service, oil change etc... Lets say I want to buy a usedLamborghiniHuracanfor around 230.000 USD. If a buy in cash, which probably is the best...",
-          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fhow%2Dmuch%2Ddoes%2Dmaintenance%2Dcost%2Don%2Da%2Dlamborghini%2Dhuracan.221354%2F&rut=dc3a0ffb1ef1eca8e442f632b9ae5c1c3d90298963a63c6dcfa6872babbe9468"
-        },
-        {
-          "title": "Huracan - Lamborghini Talk",
-          "snippet": "If you buy from our links, we may earn a commission. .",
-          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fforums%2Fhuracan.202%2F&rut=c4d0707d3451b38ba8dd98809501141af1754d47fecf6c588a114d457bd06cd6"
-        }
-      ],
-      "crawled_at": "2026-12-03T01:50:04.294641+00:00"
+      "results": [],
+      "crawled_at": "2026-12-04T03:59:43.763111+00:00"
     },
     {
       "target": {
@@ -167,8 +146,29 @@
         "topic": "Huracan MagneRide & CCB",
         "query": "site:lamborghini-talk.com Huracan MagneRide leak CCB rotor wear"
       },
-      "results": [],
-      "crawled_at": "2026-12-03T01:50:05.405854+00:00"
+      "results": [
+        {
+          "title": "CCB Rotor Replacement for Huracan | Lamborghini Talk",
+          "snippet": "Hello, We are a brake company specialized inccbbrakes (rotors, pads, components, and complete brake system) and are glad to be a sponsor of this from. Here is our replacementrotorsforHuracanSTO with 390/360mmrotors, it can also be installed as an upgrade from non-STO with 380/356mm...",
+          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fccb%2Drotor%2Dreplacement%2Dfor%2Dhuracan.235398%2F&rut=7a0e6357c908077f91f435f90f892ca921ce30bcd66c3c5127c485e8fbea1144"
+        },
+        {
+          "title": "Huracan STO brake replacement for heavy track use",
+          "snippet": "LamborghiniHuracan(Centerlock) Front IronRotorConversion We design, manufacture, and sell 2-piece, fully-floating brakerotorsfor Porsche, BMW, Subaru, and more.",
+          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fhuracan%2Dsto%2Dbrake%2Dreplacement%2Dfor%2Dheavy%2Dtrack%2Duse.229512%2F&rut=0a785d4e57d2dab8c52f3fa1b6833cae054c87938c4b1c4c70b4f960b622e1b3"
+        },
+        {
+          "title": "Carbon Ceramic Brakes | Lamborghini Talk",
+          "snippet": "The Rims stay super clean thanks to theCCB's. Same experience with my Ferrari 'sCCB's. OTOH my 991 GT3 had steel brakes and the rims would be filthy a couple days after a carwash.CCB's have much better bite and are confidence inspiring IMO. When new they can squeak but it's a simple bedding procedure to eliminate the squeak.",
+          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fcarbon%2Dceramic%2Dbrakes.230188%2F&rut=22ce888853ed76b433066c15af5477afca0e502eb7a0163931ce798cfb391a33"
+        },
+        {
+          "title": "Lamborghini Huracan LP560 LP570 Audi R8 Carbon Ceramic...",
+          "snippet": "LamborghiniHuracanLP560 LP570 Audi R8 Carbon Ceramic Rear BrakeRotorsDiscs 420615601L -Left 420615602F -Right -CCB- CCM This is for the sale of 1 pair of rear Carbon Ceramicrotorsthat fit several cars listed below that had this as a factory option. Theserotorsare also interchangeable...",
+          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Flamborghini%2Dhuracan%2Dlp560%2Dlp570%2Daudi%2Dr8%2Dcarbon%2Dceramic%2Drear%2Dbrake%2Drotors%2Ddiscs.137041%2F&rut=432ba32a39ec3c1a79290f415bd86d758339955ca5102603f9fdf71670e9949b"
+        }
+      ],
+      "crawled_at": "2026-12-04T03:59:45.291959+00:00"
     },
     {
       "target": {
@@ -177,7 +177,7 @@
         "query": "site:lamborghini-talk.com Aventador ISR clutch shudder release bearing cost"
       },
       "results": [],
-      "crawled_at": "2026-12-03T01:50:06.818312+00:00"
+      "crawled_at": "2026-12-04T03:59:46.500938+00:00"
     },
     {
       "target": {
@@ -186,7 +186,7 @@
         "query": "site:lamborghini-talk.com Gallardo e-gear snap reading clutch wear"
       },
       "results": [],
-      "crawled_at": "2026-12-03T01:50:08.479241+00:00"
+      "crawled_at": "2026-12-04T03:59:49.161440+00:00"
     },
     {
       "target": {
@@ -195,7 +195,7 @@
         "query": "site:lamborghini-talk.com Murcielago clutch replacement rear main seal"
       },
       "results": [],
-      "crawled_at": "2026-12-03T01:50:09.594046+00:00"
+      "crawled_at": "2026-12-04T03:59:50.269081+00:00"
     },
     {
       "target": {
@@ -204,7 +204,7 @@
         "query": "site:lamborghini-talk.com Diablo VT SV overheating wiring harness"
       },
       "results": [],
-      "crawled_at": "2026-12-03T01:50:11.192660+00:00"
+      "crawled_at": "2026-12-04T03:59:51.743208+00:00"
     },
     {
       "target": {
@@ -213,7 +213,7 @@
         "query": "site:lamborghini-talk.com Urus battery drain coolant leak thermostat"
       },
       "results": [],
-      "crawled_at": "2026-12-03T01:50:12.327690+00:00"
+      "crawled_at": "2026-12-04T03:59:52.687134+00:00"
     },
     {
       "target": {
@@ -222,7 +222,7 @@
         "query": "site:lamborghini-talk.com Revuelto delivery issues problems recall 2025 2026"
       },
       "results": [],
-      "crawled_at": "2026-12-03T01:50:13.744202+00:00"
+      "crawled_at": "2026-12-04T03:59:53.793761+00:00"
     },
     {
       "target": {
@@ -231,7 +231,7 @@
         "query": "site:lamborghini-talk.com Temerario V8 hybrid order waitlist allocation"
       },
       "results": [],
-      "crawled_at": "2026-12-03T01:50:15.387901+00:00"
+      "crawled_at": "2026-12-04T03:59:55.240398+00:00"
     },
     {
       "target": {
@@ -240,7 +240,7 @@
         "query": "site:ferrarichat.com Lamborghini vs Ferrari Huracan 488 reliability PPI"
       },
       "results": [],
-      "crawled_at": "2026-12-03T01:50:16.467178+00:00"
+      "crawled_at": "2026-12-04T03:59:56.296956+00:00"
     },
     {
       "target": {
@@ -249,7 +249,7 @@
         "query": "site:pistonheads.com Lamborghini ownership running costs maintenance"
       },
       "results": [],
-      "crawled_at": "2026-12-03T01:50:17.848632+00:00"
+      "crawled_at": "2026-12-04T03:59:57.621698+00:00"
     },
     {
       "target": {
@@ -258,7 +258,7 @@
         "query": "reddit r/lamborghini daily driving reliability ownership cost"
       },
       "results": [],
-      "crawled_at": "2026-12-03T01:50:19.412253+00:00"
+      "crawled_at": "2026-12-04T03:59:58.944429+00:00"
     }
   ]
 }

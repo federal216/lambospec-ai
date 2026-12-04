@@ -1,6 +1,6 @@
 # CabinetScan AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-03 01:51:14 UTC`  
+> **Harvested (UTC):** `2026-12-04 04:00:53 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Calcium and Magnesium Absorption Basics – Dr. Berg
@@ -13,21 +13,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Calcium vs Magnesium: Are You Taking the Right Ratio for Optimal Health?
+## Vitamin D and Calcium Absorption - Biochemistry Lesson
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=PCoxZNSPMEY
-- **Channel / Show:** High Performance Longevity
-- **Duration:** 51s
+- **URL:** https://www.youtube.com/watch?v=YEnxruA-bsk
+- **Channel / Show:** JJ Medicine
+- **Duration:** 301s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Magnesium Part 2. Magnesium Absorption
+## Magnesium and Calcium (Part 1): Hypomagnesemia, Function Of Magnesium & Its Deficiency – Dr.Berg
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=Cx5pQnKdzEI
-- **Channel / Show:** M. Tinawi
-- **Duration:** 812s
+- **URL:** https://www.youtube.com/watch?v=z8L4uE0ZUVg
+- **Channel / Show:** Dr. Eric Berg DC
+- **Duration:** 210s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -126,21 +126,21 @@ Podcast Episode: Longevity & Human Performance – The Science & Strategies for 
 
 ---
 
-## Calcium Homeostasis | Parathyroid Hormone and Vitamin D
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=JYQL7JEsF_4
-- **Channel / Show:** Dr Matt & Dr Mike
-- **Duration:** 237s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## Vitamin D and Calcium Absorption - Biochemistry Lesson
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=YEnxruA-bsk
 - **Channel / Show:** JJ Medicine
 - **Duration:** 301s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## Calcium Homeostasis | Parathyroid Hormone and Vitamin D
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=JYQL7JEsF_4
+- **Channel / Show:** Dr Matt & Dr Mike
+- **Duration:** 237s
 
 _Metadata indexed; no spoken transcript available._
 

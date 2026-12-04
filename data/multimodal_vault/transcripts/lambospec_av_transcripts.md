@@ -1,21 +1,23 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-03 01:50:56 UTC`  
+> **Harvested (UTC):** `2026-12-04 04:00:35 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## 8 Things to Check Before Buying a Used Lamborghini
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=0IDdQ3AF_e0
+- **Channel / Show:** LamboView
 - **Duration:** 981s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## What It Actually Costs to Own a Supercar for One Year
+## The BEST Huracan! - Lamborghini Huracan Tecnica Review. 
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=vPWxn0itQc8
-- **Duration:** 845s
+- **URL:** https://www.youtube.com/watch?v=hWyKT-48W7Y
+- **Channel / Show:** RichReviews
+- **Duration:** 1412s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -24,6 +26,7 @@ _Metadata indexed; no spoken transcript available._
 ## 2015 Lamborghini LP610-4
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
+- **Channel / Show:** Playn Elite Trading 
 - **Duration:** 20s
 
 _Metadata indexed; no spoken transcript available._
@@ -50,11 +53,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Lamborghini Aventador Gearbox Issues! 
+## Lamborghini Aventador: The Worst 40 Miles of Your Life!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=W62gKmVN4cc
-- **Channel / Show:** Race Engine Build ltd
-- **Duration:** 247s
+- **URL:** https://www.youtube.com/watch?v=5dOJnfD_vA4
+- **Channel / Show:** The Car Truth 🚗
+- **Duration:** 156s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -105,21 +108,21 @@ Tony Yayo and Uncle Murda pull up to Autobahn Exotics in New York to link with M
 
 ---
 
-## Working Man's Exotics; Lambo Engine Crate; Macan E update; Q&A
-- **Source:** Apple Podcasts (Text Notes Extracted)
-- **URL:** https://podcasts.apple.com/us/podcast/working-mans-exotics-lambo-engine-crate-macan-e-update-q-a/id496797178?i=1000663084846&uo=4
-- **Channel / Show:** The Smoking Tire
-
-What's the cheap way to get an exotic cars experience? What new or used car can you buy to similar fizz to a Ferrari, 911, Lamborghini, 812, Nissan GT-R, or 488? We have answers! Plus, Matt ships and engine and gets a ride in the Macan electric. Plus we answer questions about when an LC500 is better than a Panamera; a rental idea for people don't trust Turo; can you own a convertible if you live in a wintry place; and more! Recorded July 16, 2024 Today get 20% off your DeleteMe plan when you go to Joindeleteme.com/TIRE and use promo code TIRE at checkout. New merch! Grab a shirt or hoodie and support us! https://thesmokingtireshop.com/ Use Off The Record! and ALWAYS fight your tickets! Enter code TSTPOD for a 10% discount on your first case on the Off The Record app, or go to https://www.offtherecord.com/TST Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Tweet at us! https://www.Twitter.com/thesmokingtire https://www.Twitter.com/zackklapman Instagram: https://www.Instagram.com/thesmokingtire https://www.Instagram.com/therealzackklapman Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Use Off The Record! and ALWAYS fight your tickets! Enter code TST10 for a 10% discount on your first case on the Off The Record app, or go to http://www.offt
-
----
-
 ## John Temerian (Curated, Exotic Car Dealer)
 - **Source:** Apple Podcasts (Text Notes Extracted)
 - **URL:** https://podcasts.apple.com/us/podcast/john-temerian-curated-exotic-car-dealer/id496797178?i=1000535291498&uo=4
 - **Channel / Show:** The Smoking Tire
 
 John Temerian is the CEO of a vintage exotic car dealership has the life story to back it up. He runs Curated, a Miami-based dealership that buys and sells investment quality “blue chip” cars. Think classic exotics like Countach, Miura, CLK GTR, XJ220, Bugatti EB110s, etc. John has owned, bought, and sold, hundreds of cars and his knowledge runs deep. He has great insight, stories, and a love of cars that is infectious. We go back to his youth when his dad decided to sell Lamborghinis, took him for a ride in a RUF, and couldn't understand why John liked Renntech Mercedes. @wearecurated https://wearecurated.com/ **Note: John's mic was having a small issue during the show so you may hear some soft clicks throughout. We did what we could to remedy it and we don't feel it ruins what is otherwise an excellent show. Head to Policygenius.com/smokingtire to get started right now. You get all the cars, one search. Check out https://www.AutoTempest.com/tst so they know we sent you. Use Off The Record! and ALWAYS fight your tickets! Enter code TST10 for a 10% discount on your first case on the Off The Record app, or go to https://off-the-record.sjv.io/c/2765520/1021446/13139 Buy your Dillon optics sunglasses through our site and get a FREE Smoking Tire t-shirt. https://www.thesmokingtire.com Want early access to this episode? To watch the live stream? Bonus shows, or ad-free shows? Join our Patreon! Pro Driver patrons had access to this episode on 09/2/2021 Go to https://www.patreon.com
+
+---
+
+## Working Man's Exotics; Lambo Engine Crate; Macan E update; Q&A
+- **Source:** Apple Podcasts (Text Notes Extracted)
+- **URL:** https://podcasts.apple.com/us/podcast/working-mans-exotics-lambo-engine-crate-macan-e-update-q-a/id496797178?i=1000663084846&uo=4
+- **Channel / Show:** The Smoking Tire
+
+What's the cheap way to get an exotic cars experience? What new or used car can you buy to similar fizz to a Ferrari, 911, Lamborghini, 812, Nissan GT-R, or 488? We have answers! Plus, Matt ships and engine and gets a ride in the Macan electric. Plus we answer questions about when an LC500 is better than a Panamera; a rental idea for people don't trust Turo; can you own a convertible if you live in a wintry place; and more! Recorded July 16, 2024 Today get 20% off your DeleteMe plan when you go to Joindeleteme.com/TIRE and use promo code TIRE at checkout. New merch! Grab a shirt or hoodie and support us! https://thesmokingtireshop.com/ Use Off The Record! and ALWAYS fight your tickets! Enter code TSTPOD for a 10% discount on your first case on the Off The Record app, or go to https://www.offtherecord.com/TST Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Tweet at us! https://www.Twitter.com/thesmokingtire https://www.Twitter.com/zackklapman Instagram: https://www.Instagram.com/thesmokingtire https://www.Instagram.com/therealzackklapman Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Use Off The Record! and ALWAYS fight your tickets! Enter code TST10 for a 10% discount on your first case on the Off The Record app, or go to http://www.offt
 
 ---
 

@@ -1,6 +1,6 @@
 # Multimodal Intelligence Vault (Text-Only Descriptions, Transcripts & PDF Insights)
 
-> **Last Harvested:** `2026-12-03 01:51:31 UTC`  
+> **Last Harvested:** `2026-12-04 04:01:08 UTC`  
 > **Scope:** LamboSpec AI, CabinetScan AI, ChronoSpec AI  
 > **Private Repo Target:** `federal216/lambospec-ai`  
 > **Media Storage Policy:** ZERO archived image/video/audio binaries. Visual & long-form A/V sources are converted into detailed written descriptions, transcripts, and PDF improvement takeaways only.
