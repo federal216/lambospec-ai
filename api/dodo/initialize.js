@@ -1,8 +1,12 @@
 const https = require('https');
 const { isAllowedReturnUrl } = require('../../lib/handlers');
 
-const LIVE_API_KEY = process.env.DODO_PAYMENTS_LIVE_KEY || '';
-const LIVE_PRODUCT_ID = process.env.DODO_LIVE_PRODUCT_ID || 'pdt_0NsdaQ7P6h6NjAauG3k4P';
+const LIVE_API_KEY = (process.env.DODO_PAYMENTS_LIVE_KEY || '').trim();
+const LIVE_PRODUCT_ID = (process.env.DODO_LIVE_PRODUCT_ID || 'pdt_0NsdaQ7P6h6NjAauG3k4P').trim();
+const KNOWN_WRONG_PRODUCT_IDS = new Set([
+  'pdt_0Nt8pf2pUKLY9JcqXiaZo',
+  'pdt_0Nt8pf7gAIjVRhPBRuTPL'
+]);
 
 const TEST_API_KEY = process.env.DODO_PAYMENTS_TEST_KEY || '';
 const TEST_PRODUCT_ID = process.env.DODO_TEST_PRODUCT_ID || 'pdt_0NsdXpb0AXJ8AeTfGANYe';
@@ -63,6 +67,13 @@ module.exports = async (req, res) => {
   if (req.method === 'OPTIONS') return res.status(200).end();
   if (req.method !== 'POST') return res.status(405).json({ status: 'failed', reason: 'Method Not Allowed' });
 
+  if (!LIVE_API_KEY || !LIVE_PRODUCT_ID || KNOWN_WRONG_PRODUCT_IDS.has(LIVE_PRODUCT_ID)) {
+    return res.status(503).json({
+      status: 'failed',
+      reason: 'LamboSpec live Dodo product is not configured correctly.'
+    });
+  }
+
   try {
     const { email, modelName, buyerName = 'VIP Collector', returnUrl: clientReturnUrl } = req.body || {};
 
@@ -101,6 +112,13 @@ module.exports = async (req, res) => {
         mode: 'live',
         sessionId: liveResult.data.session_id,
         checkoutUrl: liveResult.data.checkout_url
+      });
+    }
+
+    if (process.env.NODE_ENV === 'production') {
+      return res.status(502).json({
+        status: 'failed',
+        reason: 'Live Dodo checkout is temporarily unavailable.'
       });
     }
 
