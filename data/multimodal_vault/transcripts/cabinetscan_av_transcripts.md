@@ -1,6 +1,6 @@
 # CabinetScan AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-04 04:00:53 UTC`  
+> **Harvested (UTC):** `2026-12-05 11:39:25 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Calcium and Magnesium Absorption Basics – Dr. Berg
@@ -23,11 +23,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Magnesium and Calcium (Part 1): Hypomagnesemia, Function Of Magnesium & Its Deficiency – Dr.Berg
+## Calcium vs Magnesium: Are You Taking the Right Ratio for Optimal Health?
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=z8L4uE0ZUVg
-- **Channel / Show:** Dr. Eric Berg DC
-- **Duration:** 210s
+- **URL:** https://www.youtube.com/watch?v=PCoxZNSPMEY
+- **Channel / Show:** High Performance Longevity
+- **Duration:** 51s
 
 _Metadata indexed; no spoken transcript available._
 

@@ -1,11 +1,12 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-04 04:01:08 UTC`  
+> **Harvested (UTC):** `2026-12-05 11:39:42 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=WFNSatG8Avo
+- **Channel / Show:** Broke Watch Fanatic
 - **Duration:** 470s
 
 _Metadata indexed; no spoken transcript available._
@@ -15,6 +16,7 @@ _Metadata indexed; no spoken transcript available._
 ## The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=oYY0bI_Aiqc
+- **Channel / Show:** Wristcheck
 - **Duration:** 502s
 
 _Metadata indexed; no spoken transcript available._
@@ -24,7 +26,28 @@ _Metadata indexed; no spoken transcript available._
 ## REAL vs FAKE ROLEX - SUBMARINER 116610 LN | Oisin O Malley
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=Z4cKJp5cpn8
+- **Channel / Show:** Oisín O Malley
 - **Duration:** 1299s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## Common Mistakes New Watchmakers make Using a Timegrapher
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=x1XPx9uIzRM
+- **Channel / Show:** Watch Repair Tutorials
+- **Duration:** 1240s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## How accurate are my watches: Omega, Rolex, Seiko +
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=mYuub_Z5HvQ
+- **Channel / Show:** Adrian Barker
+- **Duration:** 681s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -35,26 +58,6 @@ _Metadata indexed; no spoken transcript available._
 - **URL:** https://www.youtube.com/watch?v=5id_Usqe1Ls
 - **Channel / Show:** The 1010 Watch Club
 - **Duration:** 704s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
-## What Happened To My Rolex Hulk ? Does Your Watch Need Service ? Reading A Timegrapher...
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=8pbjpZeoU9E
-- **Channel / Show:** Federico Talks Watches
-- **Duration:** 393s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
-## Quick Closeup - a Rolex Datejust 41 on a watch timegrapher (it needs service)
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=QtpxHKv9xqQ
-- **Channel / Show:** Talking Timepieces
-- **Duration:** 40s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -96,21 +99,21 @@ This week on the SUPERLATIVE Podcast, host and aBlogtoWatch founder Ariel Adams 
 
 ---
 
-## Rolex Watchmaking – The Perpetual Rotor
+## OPENING A $600 FAKE ROLEX!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=Q_0abgt3i78
-- **Channel / Show:** ROLEX
-- **Duration:** 18s
+- **URL:** https://www.youtube.com/watch?v=SR2b1xXppXs
+- **Channel / Show:** Jenni Elle
+- **Duration:** 209s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## How to Wind a Rolex Watch
+## Rolex Watchmaking – The Perpetual Rotor
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=LKKQ6tGFiC0
-- **Channel / Show:** Bob's Watches - Buy & Sell Rolex
-- **Duration:** 134s
+- **URL:** https://www.youtube.com/watch?v=Q_0abgt3i78
+- **Channel / Show:** ROLEX
+- **Duration:** 18s
 
 _Metadata indexed; no spoken transcript available._
 

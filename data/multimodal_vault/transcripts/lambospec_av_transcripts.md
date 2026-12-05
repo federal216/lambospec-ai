@@ -1,6 +1,6 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-04 04:00:35 UTC`  
+> **Harvested (UTC):** `2026-12-05 11:39:06 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## 8 Things to Check Before Buying a Used Lamborghini
@@ -23,11 +23,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## 2015 Lamborghini LP610-4
+## What It Actually Costs to Own a Supercar for One Year
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
-- **Channel / Show:** Playn Elite Trading 
-- **Duration:** 20s
+- **URL:** https://www.youtube.com/watch?v=vPWxn0itQc8
+- **Channel / Show:** The Price of Luxury
+- **Duration:** 845s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -53,11 +53,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Lamborghini Aventador: The Worst 40 Miles of Your Life!
+## Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=5dOJnfD_vA4
-- **Channel / Show:** The Car Truth 🚗
-- **Duration:** 156s
+- **URL:** https://www.youtube.com/watch?v=hCuk-0HKUsE
+- **Channel / Show:** TheCarKraze
+- **Duration:** 412s
 
 _Metadata indexed; no spoken transcript available._
 
