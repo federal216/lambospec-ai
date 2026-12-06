@@ -1,6 +1,6 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-05 11:39:42 UTC`  
+> **Harvested (UTC):** `2026-12-06 11:34:55 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
@@ -23,11 +23,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## REAL vs FAKE ROLEX - SUBMARINER 116610 LN | Oisin O Malley
+## $600 Super Clone vs. Rolex Submariner Date  - How to spot a fake Rolex Watch 2025
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=Z4cKJp5cpn8
-- **Channel / Show:** Oisín O Malley
-- **Duration:** 1299s
+- **URL:** https://www.youtube.com/watch?v=kSRIQnOs6jM
+- **Channel / Show:** TheDubaiExpat
+- **Duration:** 1939s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -43,21 +43,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## How accurate are my watches: Omega, Rolex, Seiko +
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=mYuub_Z5HvQ
-- **Channel / Show:** Adrian Barker
-- **Duration:** 681s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## Timegrapher Tutorial: Explaining Amplitude, Beat Error, And Lift Angle (Weishi No. 1000)
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=5id_Usqe1Ls
 - **Channel / Show:** The 1010 Watch Club
 - **Duration:** 704s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## What Happened To My Rolex Hulk ? Does Your Watch Need Service ? Reading A Timegrapher...
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=8pbjpZeoU9E
+- **Channel / Show:** Federico Talks Watches
+- **Duration:** 393s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -99,11 +99,11 @@ This week on the SUPERLATIVE Podcast, host and aBlogtoWatch founder Ariel Adams 
 
 ---
 
-## OPENING A $600 FAKE ROLEX!
+## How the VSF 3235 Is Breaking Trust in Rolex Watches
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=SR2b1xXppXs
-- **Channel / Show:** Jenni Elle
-- **Duration:** 209s
+- **URL:** https://www.youtube.com/watch?v=2M4AVuHFTYw
+- **Channel / Show:** Luxury Lounge
+- **Duration:** 580s
 
 _Metadata indexed; no spoken transcript available._
 

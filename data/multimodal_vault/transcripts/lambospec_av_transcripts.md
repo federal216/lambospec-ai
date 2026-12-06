@@ -1,17 +1,7 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-05 11:39:06 UTC`  
+> **Harvested (UTC):** `2026-12-06 11:34:19 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
-
-## 8 Things to Check Before Buying a Used Lamborghini
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=0IDdQ3AF_e0
-- **Channel / Show:** LamboView
-- **Duration:** 981s
-
-_Metadata indexed; no spoken transcript available._
-
----
 
 ## The BEST Huracan! - Lamborghini Huracan Tecnica Review. 
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
@@ -23,11 +13,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## What It Actually Costs to Own a Supercar for One Year
+## 8 Things to Check Before Buying a Used Lamborghini
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=vPWxn0itQc8
-- **Channel / Show:** The Price of Luxury
-- **Duration:** 845s
+- **URL:** https://www.youtube.com/watch?v=0IDdQ3AF_e0
+- **Channel / Show:** LamboView
+- **Duration:** 981s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=zdVD01CBwow
+- **Channel / Show:** 101 Motors
+- **Duration:** 61s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -53,11 +53,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?
+## Lamborghini Aventador: The Worst 40 Miles of Your Life!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=hCuk-0HKUsE
-- **Channel / Show:** TheCarKraze
-- **Duration:** 412s
+- **URL:** https://www.youtube.com/watch?v=5dOJnfD_vA4
+- **Channel / Show:** The Car Truth 🚗
+- **Duration:** 156s
 
 _Metadata indexed; no spoken transcript available._
 

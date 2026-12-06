@@ -1,6 +1,6 @@
 # CabinetScan AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-05 11:39:25 UTC`  
+> **Harvested (UTC):** `2026-12-06 11:34:38 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Calcium and Magnesium Absorption Basics – Dr. Berg
@@ -23,11 +23,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Calcium vs Magnesium: Are You Taking the Right Ratio for Optimal Health?
+## Magnesium and Calcium (Part 1): Hypomagnesemia, Function Of Magnesium & Its Deficiency – Dr.Berg
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=PCoxZNSPMEY
-- **Channel / Show:** High Performance Longevity
-- **Duration:** 51s
+- **URL:** https://www.youtube.com/watch?v=z8L4uE0ZUVg
+- **Channel / Show:** Dr. Eric Berg DC
+- **Duration:** 210s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -36,7 +36,6 @@ _Metadata indexed; no spoken transcript available._
 ## How Medications Get Absorbed By Your Body
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=mH81Q9Dtodc
-- **Channel / Show:** Nucleus Medical Media
 - **Duration:** 260s
 
 _Metadata indexed; no spoken transcript available._
@@ -46,7 +45,6 @@ _Metadata indexed; no spoken transcript available._
 ## How does your body process medicine? - Céline Valéry
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=uOcpsXMJcJk
-- **Channel / Show:** TED-Ed
 - **Duration:** 253s
 
 _Metadata indexed; no spoken transcript available._
@@ -56,7 +54,6 @@ _Metadata indexed; no spoken transcript available._
 ## Pharmacokinetics: How Drugs Move Through the Body
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=L1W0q1kEof4
-- **Channel / Show:** Professor Dave Explains
 - **Duration:** 475s
 
 _Metadata indexed; no spoken transcript available._
@@ -81,9 +78,9 @@ Real time images from HeLa cells transiently expressing MOP-YFP receptors. Cells
 
 ---
 
-## LL-Q1860 (eng)-Neøn-pharmacologic.wav
+## LL-Q1860 (eng)-Aquild-pharmacological.wav
 - **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/5/51/LL-Q1860_%28eng%29-Ne%C3%B8n-pharmacologic.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- **URL:** https://upload.wikimedia.org/wikipedia/commons/7/70/LL-Q1860_%28eng%29-Aquild-pharmacological.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Duration:** 1s
 
 Audio pronunciation file from the Lingua Libre project.

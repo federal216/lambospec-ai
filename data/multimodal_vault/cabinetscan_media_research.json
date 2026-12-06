@@ -1,7 +1,7 @@
 {
   "system": "cabinetscan",
   "display_name": "CabinetScan AI",
-  "harvested_at_utc": "2026-12-05T11:39:25.427918+00:00",
+  "harvested_at_utc": "2026-12-06T11:34:38.330992+00:00",
   "counts": {
     "images_indexed": 10,
     "images_shrunk_webp": 0,
@@ -164,16 +164,16 @@
   "audio": [
     {
       "source": "Wikimedia Commons",
-      "title": "LL-Q1860 (eng)-Neøn-pharmacologic.wav",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/LL-Q1860_%28eng%29-Ne%C3%B8n-pharmacologic.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "LL-Q1860 (eng)-Aquild-pharmacological.wav",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/LL-Q1860_%28eng%29-Aquild-pharmacological.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "thumb_url": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-      "description_url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Ne%C3%B8n-pharmacologic.wav",
+      "description_url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Aquild-pharmacological.wav",
       "mime": "audio/wav",
-      "original_size_bytes": 130092,
+      "original_size_bytes": 117036,
       "width": 0,
       "height": 0,
-      "duration_sec": 1.3546666666666667,
-      "license": "CC0",
+      "duration_sec": 1.2186666666666666,
+      "license": "CC BY 4.0",
       "summary": "Audio pronunciation file from the Lingua Libre project."
     },
     {
@@ -230,7 +230,7 @@
       "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
       "channel": "JJ Medicine",
       "duration_sec": 301,
-      "view_count": 425739,
+      "view_count": 425818,
       "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -243,7 +243,7 @@
       "url": "https://www.youtube.com/watch?v=JYQL7JEsF_4",
       "channel": "Dr Matt & Dr Mike",
       "duration_sec": 237,
-      "view_count": 375716,
+      "view_count": 376037,
       "thumbnail": "https://i.ytimg.com/vi/JYQL7JEsF_4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -258,7 +258,7 @@
       "url": "https://www.youtube.com/watch?v=ApxLTx5M45I",
       "channel": "Dr. Eric Berg DC",
       "duration_sec": 392,
-      "view_count": 784623,
+      "view_count": 784656,
       "thumbnail": "https://i.ytimg.com/vi/ApxLTx5M45I/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -271,7 +271,7 @@
       "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
       "channel": "JJ Medicine",
       "duration_sec": 301,
-      "view_count": 425739,
+      "view_count": 425818,
       "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -279,13 +279,13 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "video",
-      "id": "PCoxZNSPMEY",
-      "title": "Calcium vs Magnesium: Are You Taking the Right Ratio for Optimal Health?",
-      "url": "https://www.youtube.com/watch?v=PCoxZNSPMEY",
-      "channel": "High Performance Longevity",
-      "duration_sec": 51,
-      "view_count": 149,
-      "thumbnail": "https://i.ytimg.com/vi/PCoxZNSPMEY/hqdefault.jpg",
+      "id": "z8L4uE0ZUVg",
+      "title": "Magnesium and Calcium (Part 1): Hypomagnesemia, Function Of Magnesium & Its Deficiency – Dr.Berg",
+      "url": "https://www.youtube.com/watch?v=z8L4uE0ZUVg",
+      "channel": "Dr. Eric Berg DC",
+      "duration_sec": 210,
+      "view_count": 93083,
+      "thumbnail": "https://i.ytimg.com/vi/z8L4uE0ZUVg/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -295,9 +295,9 @@
       "id": "mH81Q9Dtodc",
       "title": "How Medications Get Absorbed By Your Body",
       "url": "https://www.youtube.com/watch?v=mH81Q9Dtodc",
-      "channel": "Nucleus Medical Media",
+      "channel": null,
       "duration_sec": 260,
-      "view_count": 1509986,
+      "view_count": null,
       "thumbnail": "https://i.ytimg.com/vi/mH81Q9Dtodc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -308,9 +308,9 @@
       "id": "uOcpsXMJcJk",
       "title": "How does your body process medicine? - Céline Valéry",
       "url": "https://www.youtube.com/watch?v=uOcpsXMJcJk",
-      "channel": "TED-Ed",
+      "channel": null,
       "duration_sec": 253,
-      "view_count": 4812446,
+      "view_count": null,
       "thumbnail": "https://i.ytimg.com/vi/uOcpsXMJcJk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -321,9 +321,9 @@
       "id": "L1W0q1kEof4",
       "title": "Pharmacokinetics: How Drugs Move Through the Body",
       "url": "https://www.youtube.com/watch?v=L1W0q1kEof4",
-      "channel": "Professor Dave Explains",
+      "channel": null,
       "duration_sec": 475,
-      "view_count": 500516,
+      "view_count": null,
       "thumbnail": "https://i.ytimg.com/vi/L1W0q1kEof4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
