@@ -1,7 +1,7 @@
 {
   "system": "cabinetscan",
   "display_name": "CabinetScan AI",
-  "harvested_at_utc": "2026-12-06T11:34:38.330992+00:00",
+  "harvested_at_utc": "2026-12-07T12:54:42.654143+00:00",
   "counts": {
     "images_indexed": 10,
     "images_shrunk_webp": 0,
@@ -225,26 +225,26 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "audio",
-      "id": "YEnxruA-bsk",
-      "title": "Vitamin D and Calcium Absorption - Biochemistry Lesson",
-      "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
-      "channel": "JJ Medicine",
-      "duration_sec": 301,
-      "view_count": 425818,
-      "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
+      "id": "JYQL7JEsF_4",
+      "title": "Calcium Homeostasis | Parathyroid Hormone and Vitamin D",
+      "url": "https://www.youtube.com/watch?v=JYQL7JEsF_4",
+      "channel": "Dr Matt & Dr Mike",
+      "duration_sec": 237,
+      "view_count": 376488,
+      "thumbnail": "https://i.ytimg.com/vi/JYQL7JEsF_4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "audio",
-      "id": "JYQL7JEsF_4",
-      "title": "Calcium Homeostasis | Parathyroid Hormone and Vitamin D",
-      "url": "https://www.youtube.com/watch?v=JYQL7JEsF_4",
-      "channel": "Dr Matt & Dr Mike",
-      "duration_sec": 237,
-      "view_count": 376037,
-      "thumbnail": "https://i.ytimg.com/vi/JYQL7JEsF_4/hqdefault.jpg",
+      "id": "YEnxruA-bsk",
+      "title": "Vitamin D and Calcium Absorption - Biochemistry Lesson",
+      "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
+      "channel": "JJ Medicine",
+      "duration_sec": 301,
+      "view_count": 425956,
+      "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     }
@@ -258,7 +258,7 @@
       "url": "https://www.youtube.com/watch?v=ApxLTx5M45I",
       "channel": "Dr. Eric Berg DC",
       "duration_sec": 392,
-      "view_count": 784656,
+      "view_count": 784694,
       "thumbnail": "https://i.ytimg.com/vi/ApxLTx5M45I/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -271,7 +271,7 @@
       "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
       "channel": "JJ Medicine",
       "duration_sec": 301,
-      "view_count": 425818,
+      "view_count": 425956,
       "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -284,7 +284,7 @@
       "url": "https://www.youtube.com/watch?v=z8L4uE0ZUVg",
       "channel": "Dr. Eric Berg DC",
       "duration_sec": 210,
-      "view_count": 93083,
+      "view_count": 93086,
       "thumbnail": "https://i.ytimg.com/vi/z8L4uE0ZUVg/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""

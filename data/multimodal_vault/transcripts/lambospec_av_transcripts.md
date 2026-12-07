@@ -1,23 +1,21 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-06 11:34:19 UTC`  
+> **Harvested (UTC):** `2026-12-07 12:54:24 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## The BEST Huracan! - Lamborghini Huracan Tecnica Review. 
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=hWyKT-48W7Y
-- **Channel / Show:** RichReviews
 - **Duration:** 1412s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## 8 Things to Check Before Buying a Used Lamborghini
+## 2015 Lamborghini LP610-4
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=0IDdQ3AF_e0
-- **Channel / Show:** LamboView
-- **Duration:** 981s
+- **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
+- **Duration:** 20s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -26,7 +24,6 @@ _Metadata indexed; no spoken transcript available._
 ## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=zdVD01CBwow
-- **Channel / Show:** 101 Motors
 - **Duration:** 61s
 
 _Metadata indexed; no spoken transcript available._
@@ -43,21 +40,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Buy or Bye: 2011–2022 Lamborghini Aventador — 6.5L NA V12 With $20K Clutch Bills!
+## Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=Z0XOged4Iis
-- **Channel / Show:** Buy or Bye ?
-- **Duration:** 471s
+- **URL:** https://www.youtube.com/watch?v=hCuk-0HKUsE
+- **Channel / Show:** TheCarKraze
+- **Duration:** 412s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Lamborghini Aventador: The Worst 40 Miles of Your Life!
+## Buy or Bye: 2011–2022 Lamborghini Aventador — 6.5L NA V12 With $20K Clutch Bills!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=5dOJnfD_vA4
-- **Channel / Show:** The Car Truth 🚗
-- **Duration:** 156s
+- **URL:** https://www.youtube.com/watch?v=Z0XOged4Iis
+- **Channel / Show:** Buy or Bye ?
+- **Duration:** 471s
 
 _Metadata indexed; no spoken transcript available._
 

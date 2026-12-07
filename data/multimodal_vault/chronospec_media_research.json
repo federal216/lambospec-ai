@@ -1,7 +1,7 @@
 {
   "system": "chronospec",
   "display_name": "ChronoSpec AI",
-  "harvested_at_utc": "2026-12-06T11:34:55.482510+00:00",
+  "harvested_at_utc": "2026-12-07T12:55:01.016958+00:00",
   "counts": {
     "images_indexed": 11,
     "images_shrunk_webp": 0,
@@ -203,7 +203,7 @@
       "url": "https://www.youtube.com/watch?v=2M4AVuHFTYw",
       "channel": "Luxury Lounge",
       "duration_sec": 580,
-      "view_count": 35681,
+      "view_count": 35901,
       "thumbnail": "https://i.ytimg.com/vi/2M4AVuHFTYw/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -211,13 +211,13 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "audio",
-      "id": "Q_0abgt3i78",
-      "title": "Rolex Watchmaking – The Perpetual Rotor",
-      "url": "https://www.youtube.com/watch?v=Q_0abgt3i78",
-      "channel": "ROLEX",
-      "duration_sec": 18,
-      "view_count": 76542,
-      "thumbnail": "https://i.ytimg.com/vi/Q_0abgt3i78/hqdefault.jpg",
+      "id": "SR2b1xXppXs",
+      "title": "OPENING A $600 FAKE ROLEX!",
+      "url": "https://www.youtube.com/watch?v=SR2b1xXppXs",
+      "channel": "Jenni Elle",
+      "duration_sec": 209,
+      "view_count": 8012727,
+      "thumbnail": "https://i.ytimg.com/vi/SR2b1xXppXs/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     }
@@ -231,7 +231,7 @@
       "url": "https://www.youtube.com/watch?v=WFNSatG8Avo",
       "channel": "Broke Watch Fanatic",
       "duration_sec": 470,
-      "view_count": 20021,
+      "view_count": 20242,
       "thumbnail": "https://i.ytimg.com/vi/WFNSatG8Avo/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -244,7 +244,7 @@
       "url": "https://www.youtube.com/watch?v=oYY0bI_Aiqc",
       "channel": "Wristcheck",
       "duration_sec": 502,
-      "view_count": 3891012,
+      "view_count": 3895212,
       "thumbnail": "https://i.ytimg.com/vi/oYY0bI_Aiqc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -257,7 +257,7 @@
       "url": "https://www.youtube.com/watch?v=kSRIQnOs6jM",
       "channel": "TheDubaiExpat",
       "duration_sec": 1939,
-      "view_count": 875131,
+      "view_count": 876093,
       "thumbnail": "https://i.ytimg.com/vi/kSRIQnOs6jM/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -270,8 +270,21 @@
       "url": "https://www.youtube.com/watch?v=x1XPx9uIzRM",
       "channel": "Watch Repair Tutorials",
       "duration_sec": 1240,
-      "view_count": 92673,
+      "view_count": 92725,
       "thumbnail": "https://i.ytimg.com/vi/x1XPx9uIzRM/hqdefault.jpg",
+      "transcript_chars": 0,
+      "transcript_text": ""
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "mYuub_Z5HvQ",
+      "title": "How accurate are my watches: Omega, Rolex, Seiko +",
+      "url": "https://www.youtube.com/watch?v=mYuub_Z5HvQ",
+      "channel": "Adrian Barker",
+      "duration_sec": 681,
+      "view_count": 213861,
+      "thumbnail": "https://i.ytimg.com/vi/mYuub_Z5HvQ/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -283,21 +296,8 @@
       "url": "https://www.youtube.com/watch?v=5id_Usqe1Ls",
       "channel": "The 1010 Watch Club",
       "duration_sec": 704,
-      "view_count": 167736,
+      "view_count": 167861,
       "thumbnail": "https://i.ytimg.com/vi/5id_Usqe1Ls/hqdefault.jpg",
-      "transcript_chars": 0,
-      "transcript_text": ""
-    },
-    {
-      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
-      "media_kind": "video",
-      "id": "8pbjpZeoU9E",
-      "title": "What Happened To My Rolex Hulk ? Does Your Watch Need Service ? Reading A Timegrapher...",
-      "url": "https://www.youtube.com/watch?v=8pbjpZeoU9E",
-      "channel": "Federico Talks Watches",
-      "duration_sec": 393,
-      "view_count": 28875,
-      "thumbnail": "https://i.ytimg.com/vi/8pbjpZeoU9E/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },

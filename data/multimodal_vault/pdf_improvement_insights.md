@@ -1,6 +1,6 @@
 # Actionable PDF Improvement Takeaways (Derived From Visual & A/V Text Synthesis)
 
-> **Generated (UTC):** `2026-12-06 11:34:55 UTC`  
+> **Generated (UTC):** `2026-12-07 12:55:01 UTC`  
 > **Policy:** No images or videos stored on GitHub or laptop; insights feed directly into dossier PDF enhancements.
 
 ## LamboSpec AI (`lambospec`)

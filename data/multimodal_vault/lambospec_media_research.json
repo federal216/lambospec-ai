@@ -1,7 +1,7 @@
 {
   "system": "lambospec",
   "display_name": "LamboSpec AI",
-  "harvested_at_utc": "2026-12-06T11:34:19.275856+00:00",
+  "harvested_at_utc": "2026-12-07T12:54:24.015313+00:00",
   "counts": {
     "images_indexed": 12,
     "images_shrunk_webp": 0,
@@ -177,18 +177,18 @@
     },
     {
       "source": "Wikimedia Commons",
-      "title": "Lamborghini Urus S 1X7A6798.jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Lamborghini_Urus_S_1X7A6798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lamborghini_Urus_S_1X7A6798.jpg/960px-Lamborghini_Urus_S_1X7A6798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_S_1X7A6798.jpg",
+      "title": "Lamborghini Urus S 1X7A6796.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Lamborghini_Urus_S_1X7A6796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lamborghini_Urus_S_1X7A6796.jpg/960px-Lamborghini_Urus_S_1X7A6796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_S_1X7A6796.jpg",
       "mime": "image/jpeg",
-      "original_size_bytes": 9220222,
-      "width": 5726,
-      "height": 2988,
+      "original_size_bytes": 7397257,
+      "width": 5000,
+      "height": 2681,
       "duration_sec": null,
       "license": "CC BY-SA 4.0",
       "summary": "Lamborghini Urus S in Böblingen",
-      "text_description": "Title: Lamborghini Urus S 1X7A6798.jpg | Visual Context: Lamborghini Urus S in Böblingen | Source Dimensions: 5726x2988 (image/jpeg) | Attribution: CC BY-SA 4.0"
+      "text_description": "Title: Lamborghini Urus S 1X7A6796.jpg | Visual Context: Lamborghini Urus S in Böblingen | Source Dimensions: 5000x2681 (image/jpeg) | Attribution: CC BY-SA 4.0"
     }
   ],
   "audio": [
@@ -269,7 +269,7 @@
       "url": "https://www.youtube.com/watch?v=ISYkPu3RC1o",
       "channel": "19Bozzy92",
       "duration_sec": 1013,
-      "view_count": 447980,
+      "view_count": 448198,
       "thumbnail": "https://i.ytimg.com/vi/ISYkPu3RC1o/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -295,9 +295,9 @@
       "id": "hWyKT-48W7Y",
       "title": "The BEST Huracan! - Lamborghini Huracan Tecnica Review. ",
       "url": "https://www.youtube.com/watch?v=hWyKT-48W7Y",
-      "channel": "RichReviews",
+      "channel": null,
       "duration_sec": 1412,
-      "view_count": 17004,
+      "view_count": null,
       "thumbnail": "https://i.ytimg.com/vi/hWyKT-48W7Y/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -305,13 +305,13 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "video",
-      "id": "0IDdQ3AF_e0",
-      "title": "8 Things to Check Before Buying a Used Lamborghini",
-      "url": "https://www.youtube.com/watch?v=0IDdQ3AF_e0",
-      "channel": "LamboView",
-      "duration_sec": 981,
-      "view_count": 783,
-      "thumbnail": "https://i.ytimg.com/vi/0IDdQ3AF_e0/hqdefault.jpg",
+      "id": "ndPUOCn5oso",
+      "title": "2015 Lamborghini LP610-4",
+      "url": "https://www.youtube.com/watch?v=ndPUOCn5oso",
+      "channel": null,
+      "duration_sec": 20,
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/ndPUOCn5oso/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -321,9 +321,9 @@
       "id": "zdVD01CBwow",
       "title": "2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ",
       "url": "https://www.youtube.com/watch?v=zdVD01CBwow",
-      "channel": "101 Motors",
+      "channel": null,
       "duration_sec": 61,
-      "view_count": 63,
+      "view_count": null,
       "thumbnail": "https://i.ytimg.com/vi/zdVD01CBwow/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -336,8 +336,21 @@
       "url": "https://www.youtube.com/watch?v=OhGVkUUSkWg",
       "channel": "German AutoHaus",
       "duration_sec": 895,
-      "view_count": 7440,
+      "view_count": 7445,
       "thumbnail": "https://i.ytimg.com/vi/OhGVkUUSkWg/hqdefault.jpg",
+      "transcript_chars": 0,
+      "transcript_text": ""
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "hCuk-0HKUsE",
+      "title": "Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?",
+      "url": "https://www.youtube.com/watch?v=hCuk-0HKUsE",
+      "channel": "TheCarKraze",
+      "duration_sec": 412,
+      "view_count": 6555,
+      "thumbnail": "https://i.ytimg.com/vi/hCuk-0HKUsE/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -351,19 +364,6 @@
       "duration_sec": 471,
       "view_count": 54,
       "thumbnail": "https://i.ytimg.com/vi/Z0XOged4Iis/hqdefault.jpg",
-      "transcript_chars": 0,
-      "transcript_text": ""
-    },
-    {
-      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
-      "media_kind": "video",
-      "id": "5dOJnfD_vA4",
-      "title": "Lamborghini Aventador: The Worst 40 Miles of Your Life!",
-      "url": "https://www.youtube.com/watch?v=5dOJnfD_vA4",
-      "channel": "The Car Truth 🚗",
-      "duration_sec": 156,
-      "view_count": 55,
-      "thumbnail": "https://i.ytimg.com/vi/5dOJnfD_vA4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
