@@ -1,6 +1,6 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-07 12:55:01 UTC`  
+> **Harvested (UTC):** `2026-12-08 14:03:45 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
@@ -43,21 +43,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## How accurate are my watches: Omega, Rolex, Seiko +
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=mYuub_Z5HvQ
-- **Channel / Show:** Adrian Barker
-- **Duration:** 681s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## Timegrapher Tutorial: Explaining Amplitude, Beat Error, And Lift Angle (Weishi No. 1000)
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=5id_Usqe1Ls
 - **Channel / Show:** The 1010 Watch Club
 - **Duration:** 704s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## How Accurate is a Weishi Timegrapher ?
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=vtS1Uh67fKY
+- **Channel / Show:** Watch Repair Tutorials
+- **Duration:** 238s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -109,11 +109,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## OPENING A $600 FAKE ROLEX!
+## Miyota 9015 vs Rolex 3235 – Which Automatic Movement Is Better?
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=SR2b1xXppXs
-- **Channel / Show:** Jenni Elle
-- **Duration:** 209s
+- **URL:** https://www.youtube.com/watch?v=t2GxAcOw0qw
+- **Channel / Show:** Mundo Relojes EN
+- **Duration:** 678s
 
 _Metadata indexed; no spoken transcript available._
 

@@ -1,12 +1,13 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-07 12:54:24 UTC`  
+> **Harvested (UTC):** `2026-12-08 14:03:09 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
-## The BEST Huracan! - Lamborghini Huracan Tecnica Review. 
+## What It Actually Costs to Own a Supercar for One Year
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=hWyKT-48W7Y
-- **Duration:** 1412s
+- **URL:** https://www.youtube.com/watch?v=vPWxn0itQc8
+- **Channel / Show:** The Price of Luxury
+- **Duration:** 845s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -15,6 +16,7 @@ _Metadata indexed; no spoken transcript available._
 ## 2015 Lamborghini LP610-4
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
+- **Channel / Show:** Playn Elite Trading 
 - **Duration:** 20s
 
 _Metadata indexed; no spoken transcript available._
@@ -24,6 +26,7 @@ _Metadata indexed; no spoken transcript available._
 ## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=zdVD01CBwow
+- **Channel / Show:** 101 Motors
 - **Duration:** 61s
 
 _Metadata indexed; no spoken transcript available._
@@ -40,21 +43,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=hCuk-0HKUsE
-- **Channel / Show:** TheCarKraze
-- **Duration:** 412s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## Buy or Bye: 2011–2022 Lamborghini Aventador — 6.5L NA V12 With $20K Clutch Bills!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=Z0XOged4Iis
 - **Channel / Show:** Buy or Bye ?
 - **Duration:** 471s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## Lamborghini Aventador Gearbox Issues! 
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=W62gKmVN4cc
+- **Channel / Show:** Race Engine Build ltd
+- **Duration:** 247s
 
 _Metadata indexed; no spoken transcript available._
 

@@ -1,12 +1,11 @@
 # CabinetScan AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-07 12:54:42 UTC`  
+> **Harvested (UTC):** `2026-12-08 14:03:28 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Calcium and Magnesium Absorption Basics – Dr. Berg
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=ApxLTx5M45I
-- **Channel / Show:** Dr. Eric Berg DC
 - **Duration:** 392s
 
 _Metadata indexed; no spoken transcript available._
@@ -16,7 +15,6 @@ _Metadata indexed; no spoken transcript available._
 ## Vitamin D and Calcium Absorption - Biochemistry Lesson
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=YEnxruA-bsk
-- **Channel / Show:** JJ Medicine
 - **Duration:** 301s
 
 _Metadata indexed; no spoken transcript available._
@@ -26,7 +24,6 @@ _Metadata indexed; no spoken transcript available._
 ## Magnesium and Calcium (Part 1): Hypomagnesemia, Function Of Magnesium & Its Deficiency – Dr.Berg
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=z8L4uE0ZUVg
-- **Channel / Show:** Dr. Eric Berg DC
 - **Duration:** 210s
 
 _Metadata indexed; no spoken transcript available._
@@ -36,6 +33,7 @@ _Metadata indexed; no spoken transcript available._
 ## How Medications Get Absorbed By Your Body
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=mH81Q9Dtodc
+- **Channel / Show:** Nucleus Medical Media
 - **Duration:** 260s
 
 _Metadata indexed; no spoken transcript available._
@@ -45,6 +43,7 @@ _Metadata indexed; no spoken transcript available._
 ## How does your body process medicine? - Céline Valéry
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=uOcpsXMJcJk
+- **Channel / Show:** TED-Ed
 - **Duration:** 253s
 
 _Metadata indexed; no spoken transcript available._
@@ -54,6 +53,7 @@ _Metadata indexed; no spoken transcript available._
 ## Pharmacokinetics: How Drugs Move Through the Body
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=L1W0q1kEof4
+- **Channel / Show:** Professor Dave Explains
 - **Duration:** 475s
 
 _Metadata indexed; no spoken transcript available._
@@ -123,21 +123,21 @@ Podcast Episode: Longevity & Human Performance – The Science & Strategies for 
 
 ---
 
-## Calcium Homeostasis | Parathyroid Hormone and Vitamin D
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=JYQL7JEsF_4
-- **Channel / Show:** Dr Matt & Dr Mike
-- **Duration:** 237s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## Vitamin D and Calcium Absorption - Biochemistry Lesson
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=YEnxruA-bsk
 - **Channel / Show:** JJ Medicine
 - **Duration:** 301s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## Calcium Homeostasis | Parathyroid Hormone and Vitamin D
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=JYQL7JEsF_4
+- **Channel / Show:** Dr Matt & Dr Mike
+- **Duration:** 237s
 
 _Metadata indexed; no spoken transcript available._
 
