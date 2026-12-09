@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Lamborghini Global Owner Forums & Community Intelligence Registry",
-    "last_updated": "2026-12-08T14:02:49.944998+00:00",
+    "last_updated": "2026-12-09T16:08:14.160887+00:00",
     "monitored_communities": [
       "Lamborghini-Talk (Primary Global Registry & DIY Maintenance)",
       "FerrariChat (Exotic Cross-Shoppers & PPI Discussions)",
@@ -137,29 +137,8 @@
         "topic": "Huracan Common Issues",
         "query": "site:lamborghini-talk.com Huracan common problems maintenance costs"
       },
-      "results": [
-        {
-          "title": "Huracan EVO Maintenance/Service costs - Lamborghini Talk",
-          "snippet": "Anyone know the approximatecostfor a 2020huracanrwd evo, for the 4 th year service. Was quoted 8k for spark plugs, oil service, coolant, brake flush, cabin filter Evo has 4k miles only . Any recs? Seems to be steep!",
-          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fhuracan%2Devo%2Dmaintenance%2Dservice%2Dcosts.226875%2F&rut=bf6aa1919c2cad0950fb4d611d76b633c7e220c654902f8197a368431e0b1958"
-        },
-        {
-          "title": "Huracan 580-2 Estimated Repair costs without warranty...",
-          "snippet": "Costsmaintaining aHuracanwill be in line with maintaining any late model highline vehicle such as an Audi, BMW, Mercedes etc. I believe theHuracanmaintained properly will go many miles with very few surprises.",
-          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fhuracan%2D580%2D2%2Destimated%2Drepair%2Dcosts%2Dwithout%2Dwarranty%2Dthoughts%2Don%2Downership.238327%2F&rut=fa16ec906a5dcc3b1e96fe94cfc9183a97216bd0f3acfbcb5b827e1f9349e5ea"
-        },
-        {
-          "title": "How much does maintenance cost on a lamborghini huracan?",
-          "snippet": "How much does itcostto maintain aLamborghiniHuracanfor a year, if bought used? WithmaintenanceI mean absolutely everything fuel, insurance, service, oil change etc... Lets say I want to buy a usedLamborghiniHuracanfor around 230.000 USD. If a buy in cash, which probably is the best...",
-          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fhow%2Dmuch%2Ddoes%2Dmaintenance%2Dcost%2Don%2Da%2Dlamborghini%2Dhuracan.221354%2F&rut=d7cfc8eb7f010f70feb466c781efa7aa14b2e699204bedfadad0febfa5db243a"
-        },
-        {
-          "title": "Yearly cost of owning a Huracan - Lamborghini Talk",
-          "snippet": "Hi, I'm curious as to what the yearlycostsof owning aLamborghiniHuracanare. I'm talking about in addition to the ~$200,000 price tag, like gas,maintenance, insurance, etc. I believe this will give me a clearer financial goal. Thanks!",
-          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fyearly%2Dcost%2Dof%2Downing%2Da%2Dhuracan.209650%2F&rut=243a2e32ba0e3f4d6482df77eb7dd2d312cae0009d01320c6985615b8b02cad5"
-        }
-      ],
-      "crawled_at": "2026-12-08T14:02:16.493458+00:00"
+      "results": [],
+      "crawled_at": "2026-12-09T16:07:37.378347+00:00"
     },
     {
       "target": {
@@ -168,7 +147,7 @@
         "query": "site:lamborghini-talk.com Huracan MagneRide leak CCB rotor wear"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:17.468474+00:00"
+      "crawled_at": "2026-12-09T16:07:39.044728+00:00"
     },
     {
       "target": {
@@ -177,7 +156,7 @@
         "query": "site:lamborghini-talk.com Aventador ISR clutch shudder release bearing cost"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:18.398244+00:00"
+      "crawled_at": "2026-12-09T16:07:40.041491+00:00"
     },
     {
       "target": {
@@ -186,7 +165,7 @@
         "query": "site:lamborghini-talk.com Gallardo e-gear snap reading clutch wear"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:19.840194+00:00"
+      "crawled_at": "2026-12-09T16:07:41.234257+00:00"
     },
     {
       "target": {
@@ -195,7 +174,7 @@
         "query": "site:lamborghini-talk.com Murcielago clutch replacement rear main seal"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:20.822330+00:00"
+      "crawled_at": "2026-12-09T16:07:42.324847+00:00"
     },
     {
       "target": {
@@ -204,7 +183,7 @@
         "query": "site:lamborghini-talk.com Diablo VT SV overheating wiring harness"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:22.193224+00:00"
+      "crawled_at": "2026-12-09T16:07:43.872038+00:00"
     },
     {
       "target": {
@@ -213,7 +192,7 @@
         "query": "site:lamborghini-talk.com Urus battery drain coolant leak thermostat"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:23.144089+00:00"
+      "crawled_at": "2026-12-09T16:07:45.625591+00:00"
     },
     {
       "target": {
@@ -222,7 +201,7 @@
         "query": "site:lamborghini-talk.com Revuelto delivery issues problems recall 2025 2026"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:24.503243+00:00"
+      "crawled_at": "2026-12-09T16:07:46.688667+00:00"
     },
     {
       "target": {
@@ -231,7 +210,7 @@
         "query": "site:lamborghini-talk.com Temerario V8 hybrid order waitlist allocation"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:25.405547+00:00"
+      "crawled_at": "2026-12-09T16:07:47.797211+00:00"
     },
     {
       "target": {
@@ -240,7 +219,7 @@
         "query": "site:ferrarichat.com Lamborghini vs Ferrari Huracan 488 reliability PPI"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:26.541644+00:00"
+      "crawled_at": "2026-12-09T16:07:49.518662+00:00"
     },
     {
       "target": {
@@ -249,7 +228,7 @@
         "query": "site:pistonheads.com Lamborghini ownership running costs maintenance"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:27.905054+00:00"
+      "crawled_at": "2026-12-09T16:07:50.662194+00:00"
     },
     {
       "target": {
@@ -258,7 +237,7 @@
         "query": "reddit r/lamborghini daily driving reliability ownership cost"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:28.974235+00:00"
+      "crawled_at": "2026-12-09T16:07:51.778766+00:00"
     }
   ]
 }

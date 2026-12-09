@@ -1,7 +1,7 @@
 {
   "system": "cabinetscan",
   "display_name": "CabinetScan AI",
-  "harvested_at_utc": "2026-12-08T14:03:28.001060+00:00",
+  "harvested_at_utc": "2026-12-09T16:08:57.158060+00:00",
   "counts": {
     "images_indexed": 10,
     "images_shrunk_webp": 0,
@@ -230,7 +230,7 @@
       "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
       "channel": "JJ Medicine",
       "duration_sec": 301,
-      "view_count": 426066,
+      "view_count": 426204,
       "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -243,7 +243,7 @@
       "url": "https://www.youtube.com/watch?v=JYQL7JEsF_4",
       "channel": "Dr Matt & Dr Mike",
       "duration_sec": 237,
-      "view_count": 376904,
+      "view_count": 377377,
       "thumbnail": "https://i.ytimg.com/vi/JYQL7JEsF_4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -256,9 +256,9 @@
       "id": "ApxLTx5M45I",
       "title": "Calcium and Magnesium Absorption Basics – Dr. Berg",
       "url": "https://www.youtube.com/watch?v=ApxLTx5M45I",
-      "channel": null,
+      "channel": "Dr. Eric Berg DC",
       "duration_sec": 392,
-      "view_count": null,
+      "view_count": 784797,
       "thumbnail": "https://i.ytimg.com/vi/ApxLTx5M45I/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -269,9 +269,9 @@
       "id": "YEnxruA-bsk",
       "title": "Vitamin D and Calcium Absorption - Biochemistry Lesson",
       "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
-      "channel": null,
+      "channel": "JJ Medicine",
       "duration_sec": 301,
-      "view_count": null,
+      "view_count": 426204,
       "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -282,9 +282,9 @@
       "id": "z8L4uE0ZUVg",
       "title": "Magnesium and Calcium (Part 1): Hypomagnesemia, Function Of Magnesium & Its Deficiency – Dr.Berg",
       "url": "https://www.youtube.com/watch?v=z8L4uE0ZUVg",
-      "channel": null,
+      "channel": "Dr. Eric Berg DC",
       "duration_sec": 210,
-      "view_count": null,
+      "view_count": 93099,
       "thumbnail": "https://i.ytimg.com/vi/z8L4uE0ZUVg/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -297,7 +297,7 @@
       "url": "https://www.youtube.com/watch?v=mH81Q9Dtodc",
       "channel": "Nucleus Medical Media",
       "duration_sec": 260,
-      "view_count": 1511603,
+      "view_count": 1512148,
       "thumbnail": "https://i.ytimg.com/vi/mH81Q9Dtodc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -310,7 +310,7 @@
       "url": "https://www.youtube.com/watch?v=uOcpsXMJcJk",
       "channel": "TED-Ed",
       "duration_sec": 253,
-      "view_count": 4813481,
+      "view_count": 4813878,
       "thumbnail": "https://i.ytimg.com/vi/uOcpsXMJcJk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -323,7 +323,7 @@
       "url": "https://www.youtube.com/watch?v=L1W0q1kEof4",
       "channel": "Professor Dave Explains",
       "duration_sec": 475,
-      "view_count": 501095,
+      "view_count": 501290,
       "thumbnail": "https://i.ytimg.com/vi/L1W0q1kEof4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""

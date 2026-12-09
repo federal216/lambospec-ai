@@ -1,6 +1,6 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-08 14:03:45 UTC`  
+> **Harvested (UTC):** `2026-12-09 16:09:17 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
@@ -23,11 +23,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## $600 Super Clone vs. Rolex Submariner Date  - How to spot a fake Rolex Watch 2025
+## REAL vs FAKE ROLEX - SUBMARINER 116610 LN | Oisin O Malley
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=kSRIQnOs6jM
-- **Channel / Show:** TheDubaiExpat
-- **Duration:** 1939s
+- **URL:** https://www.youtube.com/watch?v=Z4cKJp5cpn8
+- **Channel / Show:** Oisín O Malley
+- **Duration:** 1299s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -53,11 +53,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## How Accurate is a Weishi Timegrapher ?
+## Quick Closeup - a Rolex Datejust 41 on a watch timegrapher (it needs service)
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=vtS1Uh67fKY
-- **Channel / Show:** Watch Repair Tutorials
-- **Duration:** 238s
+- **URL:** https://www.youtube.com/watch?v=QtpxHKv9xqQ
+- **Channel / Show:** Talking Timepieces
+- **Duration:** 40s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -109,11 +109,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Miyota 9015 vs Rolex 3235 – Which Automatic Movement Is Better?
+## OPENING A $600 FAKE ROLEX!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=t2GxAcOw0qw
-- **Channel / Show:** Mundo Relojes EN
-- **Duration:** 678s
+- **URL:** https://www.youtube.com/watch?v=SR2b1xXppXs
+- **Channel / Show:** Jenni Elle
+- **Duration:** 209s
 
 _Metadata indexed; no spoken transcript available._
 

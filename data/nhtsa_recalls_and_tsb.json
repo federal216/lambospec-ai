@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Lamborghini Official NHTSA & Safety Recall Intelligence Registry",
-    "last_updated": "2026-12-08T14:02:49.947106+00:00",
+    "last_updated": "2026-12-09T16:08:14.161628+00:00",
     "regulatory_bodies": [
       "NHTSA (USA)",
       "KBA (Germany)",
@@ -73,7 +73,7 @@
         "query": "Lamborghini Revuelto NHTSA recall door gas struts camera oil leak"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:30.256279+00:00"
+      "crawled_at": "2026-12-09T16:07:52.799743+00:00"
     },
     {
       "target": {
@@ -82,7 +82,7 @@
         "query": "Lamborghini Urus NHTSA recall fuel line quick connector software"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:31.288581+00:00"
+      "crawled_at": "2026-12-09T16:07:54.542271+00:00"
     },
     {
       "target": {
@@ -91,7 +91,7 @@
         "query": "Lamborghini Aventador NHTSA recall fire fuel vapor EVAP purge canister"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:32.948669+00:00"
+      "crawled_at": "2026-12-09T16:07:55.552868+00:00"
     },
     {
       "target": {
@@ -100,7 +100,7 @@
         "query": "Lamborghini Huracan NHTSA recall suspension camber bolts passenger airbag"
       },
       "results": [],
-      "crawled_at": "2026-12-08T14:02:34.594405+00:00"
+      "crawled_at": "2026-12-09T16:07:57.236329+00:00"
     }
   ]
 }

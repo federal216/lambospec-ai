@@ -1,11 +1,12 @@
 # CabinetScan AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-08 14:03:28 UTC`  
+> **Harvested (UTC):** `2026-12-09 16:08:57 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Calcium and Magnesium Absorption Basics – Dr. Berg
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=ApxLTx5M45I
+- **Channel / Show:** Dr. Eric Berg DC
 - **Duration:** 392s
 
 _Metadata indexed; no spoken transcript available._
@@ -15,6 +16,7 @@ _Metadata indexed; no spoken transcript available._
 ## Vitamin D and Calcium Absorption - Biochemistry Lesson
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=YEnxruA-bsk
+- **Channel / Show:** JJ Medicine
 - **Duration:** 301s
 
 _Metadata indexed; no spoken transcript available._
@@ -24,6 +26,7 @@ _Metadata indexed; no spoken transcript available._
 ## Magnesium and Calcium (Part 1): Hypomagnesemia, Function Of Magnesium & Its Deficiency – Dr.Berg
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=z8L4uE0ZUVg
+- **Channel / Show:** Dr. Eric Berg DC
 - **Duration:** 210s
 
 _Metadata indexed; no spoken transcript available._
