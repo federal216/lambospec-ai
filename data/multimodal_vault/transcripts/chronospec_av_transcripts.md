@@ -1,6 +1,6 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-09 16:09:17 UTC`  
+> **Harvested (UTC):** `2026-12-10 17:54:39 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
@@ -23,11 +23,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## REAL vs FAKE ROLEX - SUBMARINER 116610 LN | Oisin O Malley
+## $600 Super Clone vs. Rolex Submariner Date  - How to spot a fake Rolex Watch 2025
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=Z4cKJp5cpn8
-- **Channel / Show:** Oisín O Malley
-- **Duration:** 1299s
+- **URL:** https://www.youtube.com/watch?v=kSRIQnOs6jM
+- **Channel / Show:** TheDubaiExpat
+- **Duration:** 1939s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -53,11 +53,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Quick Closeup - a Rolex Datejust 41 on a watch timegrapher (it needs service)
+## How to Regulate a Watch using Timegrapher (and Improve Watch Accuracy WITHOUT a Timegrapher)
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=QtpxHKv9xqQ
-- **Channel / Show:** Talking Timepieces
-- **Duration:** 40s
+- **URL:** https://www.youtube.com/watch?v=vz_1rhl1lvY
+- **Channel / Show:** DIY Watch Club
+- **Duration:** 450s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -109,11 +109,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## OPENING A $600 FAKE ROLEX!
+## How to Wind a Rolex Watch
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=SR2b1xXppXs
-- **Channel / Show:** Jenni Elle
-- **Duration:** 209s
+- **URL:** https://www.youtube.com/watch?v=LKKQ6tGFiC0
+- **Channel / Show:** Bob's Watches - Buy & Sell Rolex
+- **Duration:** 134s
 
 _Metadata indexed; no spoken transcript available._
 

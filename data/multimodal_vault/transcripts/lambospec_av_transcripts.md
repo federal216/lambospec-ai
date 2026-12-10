@@ -1,6 +1,6 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-09 16:08:35 UTC`  
+> **Harvested (UTC):** `2026-12-10 17:53:56 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
@@ -53,11 +53,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Lamborghini Aventador Gearbox Issues! 
+## Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=W62gKmVN4cc
-- **Channel / Show:** Race Engine Build ltd
-- **Duration:** 247s
+- **URL:** https://www.youtube.com/watch?v=hCuk-0HKUsE
+- **Channel / Show:** TheCarKraze
+- **Duration:** 412s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -129,6 +129,7 @@ What's the cheap way to get an exotic cars experience? What new or used car can 
 ## Lamborghini Huracán GT3 EVO2 testing at Monza: Starts, Pit Limiter, Downshifts & Pure V10 Sound!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=ISYkPu3RC1o
+- **Channel / Show:** 19Bozzy92
 - **Duration:** 1013s
 
 _Metadata indexed; no spoken transcript available._
@@ -138,6 +139,7 @@ _Metadata indexed; no spoken transcript available._
 ## NEW Lamborghini Huracan STO Walk-around During Corsa America Rally! | V10 BEAST Startup and SOUND
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=DTIiyx3uG1M
+- **Channel / Show:** Everyday Supercar Spotter
 - **Duration:** 319s
 
 _Metadata indexed; no spoken transcript available._

@@ -1,7 +1,7 @@
 {
   "system": "cabinetscan",
   "display_name": "CabinetScan AI",
-  "harvested_at_utc": "2026-12-09T16:08:57.158060+00:00",
+  "harvested_at_utc": "2026-12-10T17:54:18.649541+00:00",
   "counts": {
     "images_indexed": 10,
     "images_shrunk_webp": 0,
@@ -230,7 +230,7 @@
       "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
       "channel": "JJ Medicine",
       "duration_sec": 301,
-      "view_count": 426204,
+      "view_count": 426340,
       "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -243,7 +243,7 @@
       "url": "https://www.youtube.com/watch?v=JYQL7JEsF_4",
       "channel": "Dr Matt & Dr Mike",
       "duration_sec": 237,
-      "view_count": 377377,
+      "view_count": 377804,
       "thumbnail": "https://i.ytimg.com/vi/JYQL7JEsF_4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -258,7 +258,7 @@
       "url": "https://www.youtube.com/watch?v=ApxLTx5M45I",
       "channel": "Dr. Eric Berg DC",
       "duration_sec": 392,
-      "view_count": 784797,
+      "view_count": 784865,
       "thumbnail": "https://i.ytimg.com/vi/ApxLTx5M45I/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -271,7 +271,7 @@
       "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
       "channel": "JJ Medicine",
       "duration_sec": 301,
-      "view_count": 426204,
+      "view_count": 426340,
       "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -284,7 +284,7 @@
       "url": "https://www.youtube.com/watch?v=z8L4uE0ZUVg",
       "channel": "Dr. Eric Berg DC",
       "duration_sec": 210,
-      "view_count": 93099,
+      "view_count": 93104,
       "thumbnail": "https://i.ytimg.com/vi/z8L4uE0ZUVg/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -297,7 +297,7 @@
       "url": "https://www.youtube.com/watch?v=mH81Q9Dtodc",
       "channel": "Nucleus Medical Media",
       "duration_sec": 260,
-      "view_count": 1512148,
+      "view_count": 1512683,
       "thumbnail": "https://i.ytimg.com/vi/mH81Q9Dtodc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -310,7 +310,7 @@
       "url": "https://www.youtube.com/watch?v=uOcpsXMJcJk",
       "channel": "TED-Ed",
       "duration_sec": 253,
-      "view_count": 4813878,
+      "view_count": 4814353,
       "thumbnail": "https://i.ytimg.com/vi/uOcpsXMJcJk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -323,7 +323,7 @@
       "url": "https://www.youtube.com/watch?v=L1W0q1kEof4",
       "channel": "Professor Dave Explains",
       "duration_sec": 475,
-      "view_count": 501290,
+      "view_count": 501469,
       "thumbnail": "https://i.ytimg.com/vi/L1W0q1kEof4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
