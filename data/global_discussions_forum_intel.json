@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Lamborghini Global Owner Forums & Community Intelligence Registry",
-    "last_updated": "2026-12-10T17:53:33.499414+00:00",
+    "last_updated": "2026-12-11T19:10:48.148136+00:00",
     "monitored_communities": [
       "Lamborghini-Talk (Primary Global Registry & DIY Maintenance)",
       "FerrariChat (Exotic Cross-Shoppers & PPI Discussions)",
@@ -138,7 +138,7 @@
         "query": "site:lamborghini-talk.com Huracan common problems maintenance costs"
       },
       "results": [],
-      "crawled_at": "2026-12-10T17:52:57.772198+00:00"
+      "crawled_at": "2026-12-11T19:10:14.077415+00:00"
     },
     {
       "target": {
@@ -147,7 +147,7 @@
         "query": "site:lamborghini-talk.com Huracan MagneRide leak CCB rotor wear"
       },
       "results": [],
-      "crawled_at": "2026-12-10T17:52:59.081332+00:00"
+      "crawled_at": "2026-12-11T19:10:15.393568+00:00"
     },
     {
       "target": {
@@ -156,7 +156,7 @@
         "query": "site:lamborghini-talk.com Aventador ISR clutch shudder release bearing cost"
       },
       "results": [],
-      "crawled_at": "2026-12-10T17:53:00.296960+00:00"
+      "crawled_at": "2026-12-11T19:10:16.940938+00:00"
     },
     {
       "target": {
@@ -165,7 +165,7 @@
         "query": "site:lamborghini-talk.com Gallardo e-gear snap reading clutch wear"
       },
       "results": [],
-      "crawled_at": "2026-12-10T17:53:01.439540+00:00"
+      "crawled_at": "2026-12-11T19:10:17.909189+00:00"
     },
     {
       "target": {
@@ -174,7 +174,7 @@
         "query": "site:lamborghini-talk.com Murcielago clutch replacement rear main seal"
       },
       "results": [],
-      "crawled_at": "2026-12-10T17:53:02.667261+00:00"
+      "crawled_at": "2026-12-11T19:10:18.850280+00:00"
     },
     {
       "target": {
@@ -183,7 +183,7 @@
         "query": "site:lamborghini-talk.com Diablo VT SV overheating wiring harness"
       },
       "results": [],
-      "crawled_at": "2026-12-10T17:53:03.843054+00:00"
+      "crawled_at": "2026-12-11T19:10:20.136180+00:00"
     },
     {
       "target": {
@@ -192,7 +192,7 @@
         "query": "site:lamborghini-talk.com Urus battery drain coolant leak thermostat"
       },
       "results": [],
-      "crawled_at": "2026-12-10T17:53:04.914948+00:00"
+      "crawled_at": "2026-12-11T19:10:21.201923+00:00"
     },
     {
       "target": {
@@ -201,7 +201,7 @@
         "query": "site:lamborghini-talk.com Revuelto delivery issues problems recall 2025 2026"
       },
       "results": [],
-      "crawled_at": "2026-12-10T17:53:06.188124+00:00"
+      "crawled_at": "2026-12-11T19:10:22.346066+00:00"
     },
     {
       "target": {
@@ -210,7 +210,7 @@
         "query": "site:lamborghini-talk.com Temerario V8 hybrid order waitlist allocation"
       },
       "results": [],
-      "crawled_at": "2026-12-10T17:53:07.765924+00:00"
+      "crawled_at": "2026-12-11T19:10:23.975471+00:00"
     },
     {
       "target": {
@@ -219,7 +219,7 @@
         "query": "site:ferrarichat.com Lamborghini vs Ferrari Huracan 488 reliability PPI"
       },
       "results": [],
-      "crawled_at": "2026-12-10T17:53:08.742474+00:00"
+      "crawled_at": "2026-12-11T19:10:25.639830+00:00"
     },
     {
       "target": {
@@ -228,7 +228,7 @@
         "query": "site:pistonheads.com Lamborghini ownership running costs maintenance"
       },
       "results": [],
-      "crawled_at": "2026-12-10T17:53:10.271182+00:00"
+      "crawled_at": "2026-12-11T19:10:26.957535+00:00"
     },
     {
       "target": {
@@ -237,7 +237,7 @@
         "query": "reddit r/lamborghini daily driving reliability ownership cost"
       },
       "results": [],
-      "crawled_at": "2026-12-10T17:53:11.243762+00:00"
+      "crawled_at": "2026-12-11T19:10:28.164460+00:00"
     }
   ]
 }

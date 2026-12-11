@@ -1,23 +1,23 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-10 17:53:56 UTC`  
+> **Harvested (UTC):** `2026-12-11 19:11:06 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
-
-## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=zdVD01CBwow
-- **Channel / Show:** 101 Motors
-- **Duration:** 61s
-
-_Metadata indexed; no spoken transcript available._
-
----
 
 ## 2015 Lamborghini LP610-4
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
 - **Channel / Show:** Playn Elite Trading 
 - **Duration:** 20s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=zdVD01CBwow
+- **Channel / Show:** 101 Motors
+- **Duration:** 61s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -43,21 +43,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Buy or Bye: 2011–2022 Lamborghini Aventador — 6.5L NA V12 With $20K Clutch Bills!
+## Lamborghini Aventador reliability and ownership experience podcast
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=Z0XOged4Iis
-- **Channel / Show:** Buy or Bye ?
-- **Duration:** 471s
+- **URL:** https://www.youtube.com/watch?v=7MpwzNY816M
+- **Channel / Show:** Paul Rivera Jr
+- **Duration:** 1521s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?
+## Why's it such a pain to fix this '16 Lamborghini Aventador LP 750-4 SV? CAR WIZARD shows the problem
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=hCuk-0HKUsE
-- **Channel / Show:** TheCarKraze
-- **Duration:** 412s
+- **URL:** https://www.youtube.com/watch?v=7IRoYVCm5s0
+- **Channel / Show:** Car Wizard
+- **Duration:** 1411s
 
 _Metadata indexed; no spoken transcript available._
 

@@ -1,6 +1,6 @@
 # CabinetScan AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-10 17:54:18 UTC`  
+> **Harvested (UTC):** `2026-12-11 19:11:28 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Calcium and Magnesium Absorption Basics – Dr. Berg
@@ -43,21 +43,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## How does your body process medicine? - Céline Valéry
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=uOcpsXMJcJk
-- **Channel / Show:** TED-Ed
-- **Duration:** 253s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## Pharmacokinetics: How Drugs Move Through the Body
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=L1W0q1kEof4
 - **Channel / Show:** Professor Dave Explains
 - **Duration:** 475s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## How does your body process medicine? - Céline Valéry
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=uOcpsXMJcJk
+- **Channel / Show:** TED-Ed
+- **Duration:** 253s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -81,9 +81,9 @@ Real time images from HeLa cells transiently expressing MOP-YFP receptors. Cells
 
 ---
 
-## LL-Q1860 (eng)-Aquild-pharmacological.wav
+## LL-Q1860 (eng)-Neøn-pharmacologic.wav
 - **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/7/70/LL-Q1860_%28eng%29-Aquild-pharmacological.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- **URL:** https://upload.wikimedia.org/wikipedia/commons/5/51/LL-Q1860_%28eng%29-Ne%C3%B8n-pharmacologic.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Duration:** 1s
 
 Audio pronunciation file from the Lingua Libre project.

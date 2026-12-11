@@ -1,6 +1,6 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-10 17:54:39 UTC`  
+> **Harvested (UTC):** `2026-12-11 19:11:47 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
@@ -23,11 +23,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## $600 Super Clone vs. Rolex Submariner Date  - How to spot a fake Rolex Watch 2025
+## REAL vs FAKE ROLEX - SUBMARINER 116610 LN | Oisin O Malley
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=kSRIQnOs6jM
-- **Channel / Show:** TheDubaiExpat
-- **Duration:** 1939s
+- **URL:** https://www.youtube.com/watch?v=Z4cKJp5cpn8
+- **Channel / Show:** Oisín O Malley
+- **Duration:** 1299s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -53,11 +53,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## How to Regulate a Watch using Timegrapher (and Improve Watch Accuracy WITHOUT a Timegrapher)
+## How accurate are my watches: Omega, Rolex, Seiko +
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=vz_1rhl1lvY
-- **Channel / Show:** DIY Watch Club
-- **Duration:** 450s
+- **URL:** https://www.youtube.com/watch?v=mYuub_Z5HvQ
+- **Channel / Show:** Adrian Barker
+- **Duration:** 681s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -99,21 +99,21 @@ This week on the SUPERLATIVE Podcast, host and aBlogtoWatch founder Ariel Adams 
 
 ---
 
-## How the VSF 3235 Is Breaking Trust in Rolex Watches
+## Rolex Ticking Sound - HQ Audio
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=2M4AVuHFTYw
-- **Channel / Show:** Luxury Lounge
-- **Duration:** 580s
+- **URL:** https://www.youtube.com/watch?v=e9RpyoDYdKM
+- **Channel / Show:** Lifestyle Lab
+- **Duration:** 301s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## How to Wind a Rolex Watch
+## How the VSF 3235 Is Breaking Trust in Rolex Watches
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=LKKQ6tGFiC0
-- **Channel / Show:** Bob's Watches - Buy & Sell Rolex
-- **Duration:** 134s
+- **URL:** https://www.youtube.com/watch?v=2M4AVuHFTYw
+- **Channel / Show:** Luxury Lounge
+- **Duration:** 580s
 
 _Metadata indexed; no spoken transcript available._
 

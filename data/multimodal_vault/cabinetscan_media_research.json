@@ -1,7 +1,7 @@
 {
   "system": "cabinetscan",
   "display_name": "CabinetScan AI",
-  "harvested_at_utc": "2026-12-10T17:54:18.649541+00:00",
+  "harvested_at_utc": "2026-12-11T19:11:28.275184+00:00",
   "counts": {
     "images_indexed": 10,
     "images_shrunk_webp": 0,
@@ -87,6 +87,21 @@
     },
     {
       "source": "Wikimedia Commons",
+      "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA -2 (43893898340).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description_url": "https://commons.wikimedia.org/wiki/File:2018.11.03_Continuous_Glucose_Monitor_14_day,_Washington,_DC_USA_-2_(43893898340).jpg",
+      "mime": "image/jpeg",
+      "original_size_bytes": 4669610,
+      "width": 4240,
+      "height": 2832,
+      "duration_sec": null,
+      "license": "CC BY-SA 2.0",
+      "summary": "The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic,",
+      "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA -2 (43893898340).jpg | Visual Context: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Source Dimensions: 4240x2832 (image/jpeg) | Attribution: CC BY-SA 2.0"
+    },
+    {
+      "source": "Wikimedia Commons",
       "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893870560).jpg",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -99,21 +114,6 @@
       "license": "CC BY-SA 2.0",
       "summary": "The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic,",
       "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893870560).jpg | Visual Context: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Source Dimensions: 2268x4032 (image/jpeg) | Attribution: CC BY-SA 2.0"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893887260).jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893887260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893887260%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893887260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:2018.11.03_Continuous_Glucose_Monitor_14_day,_Washington,_DC_USA_3458_(43893887260).jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 3179594,
-      "width": 2268,
-      "height": 4032,
-      "duration_sec": null,
-      "license": "CC BY-SA 2.0",
-      "summary": "The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic,",
-      "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893887260).jpg | Visual Context: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Source Dimensions: 2268x4032 (image/jpeg) | Attribution: CC BY-SA 2.0"
     },
     {
       "source": "Wikimedia Commons",
@@ -164,16 +164,16 @@
   "audio": [
     {
       "source": "Wikimedia Commons",
-      "title": "LL-Q1860 (eng)-Aquild-pharmacological.wav",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/LL-Q1860_%28eng%29-Aquild-pharmacological.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "LL-Q1860 (eng)-Neøn-pharmacologic.wav",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/LL-Q1860_%28eng%29-Ne%C3%B8n-pharmacologic.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "thumb_url": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-      "description_url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Aquild-pharmacological.wav",
+      "description_url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Ne%C3%B8n-pharmacologic.wav",
       "mime": "audio/wav",
-      "original_size_bytes": 117036,
+      "original_size_bytes": 130092,
       "width": 0,
       "height": 0,
-      "duration_sec": 1.2186666666666666,
-      "license": "CC BY 4.0",
+      "duration_sec": 1.3546666666666667,
+      "license": "CC0",
       "summary": "Audio pronunciation file from the Lingua Libre project."
     },
     {
@@ -230,7 +230,7 @@
       "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
       "channel": "JJ Medicine",
       "duration_sec": 301,
-      "view_count": 426340,
+      "view_count": 426456,
       "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -243,7 +243,7 @@
       "url": "https://www.youtube.com/watch?v=JYQL7JEsF_4",
       "channel": "Dr Matt & Dr Mike",
       "duration_sec": 237,
-      "view_count": 377804,
+      "view_count": 378198,
       "thumbnail": "https://i.ytimg.com/vi/JYQL7JEsF_4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -258,7 +258,7 @@
       "url": "https://www.youtube.com/watch?v=ApxLTx5M45I",
       "channel": "Dr. Eric Berg DC",
       "duration_sec": 392,
-      "view_count": 784865,
+      "view_count": 784914,
       "thumbnail": "https://i.ytimg.com/vi/ApxLTx5M45I/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -271,7 +271,7 @@
       "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
       "channel": "JJ Medicine",
       "duration_sec": 301,
-      "view_count": 426340,
+      "view_count": 426456,
       "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -284,7 +284,7 @@
       "url": "https://www.youtube.com/watch?v=z8L4uE0ZUVg",
       "channel": "Dr. Eric Berg DC",
       "duration_sec": 210,
-      "view_count": 93104,
+      "view_count": 93116,
       "thumbnail": "https://i.ytimg.com/vi/z8L4uE0ZUVg/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -297,21 +297,8 @@
       "url": "https://www.youtube.com/watch?v=mH81Q9Dtodc",
       "channel": "Nucleus Medical Media",
       "duration_sec": 260,
-      "view_count": 1512683,
+      "view_count": 1513171,
       "thumbnail": "https://i.ytimg.com/vi/mH81Q9Dtodc/hqdefault.jpg",
-      "transcript_chars": 0,
-      "transcript_text": ""
-    },
-    {
-      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
-      "media_kind": "video",
-      "id": "uOcpsXMJcJk",
-      "title": "How does your body process medicine? - Céline Valéry",
-      "url": "https://www.youtube.com/watch?v=uOcpsXMJcJk",
-      "channel": "TED-Ed",
-      "duration_sec": 253,
-      "view_count": 4814353,
-      "thumbnail": "https://i.ytimg.com/vi/uOcpsXMJcJk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -323,8 +310,21 @@
       "url": "https://www.youtube.com/watch?v=L1W0q1kEof4",
       "channel": "Professor Dave Explains",
       "duration_sec": 475,
-      "view_count": 501469,
+      "view_count": 501660,
       "thumbnail": "https://i.ytimg.com/vi/L1W0q1kEof4/hqdefault.jpg",
+      "transcript_chars": 0,
+      "transcript_text": ""
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "uOcpsXMJcJk",
+      "title": "How does your body process medicine? - Céline Valéry",
+      "url": "https://www.youtube.com/watch?v=uOcpsXMJcJk",
+      "channel": "TED-Ed",
+      "duration_sec": 253,
+      "view_count": 4814736,
+      "thumbnail": "https://i.ytimg.com/vi/uOcpsXMJcJk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
