@@ -1,6 +1,6 @@
 # LamboSpec AI — Visual Reference Text Descriptions
 
-> **Harvested (UTC):** `2026-12-11 19:10:51 UTC`  
+> **Harvested (UTC):** `2026-12-12 17:52:48 UTC`  
 > **Binary Image Storage Mode:** `Text-Only Synthesis (Zero Archived Media Policy)`
 
 ## 1. Lamborghini Huracan Performante, IAA 2017, Frankfurt (1Y7A2827).jpg
@@ -47,18 +47,3 @@
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/c/c9/Wheel%2C_tire_and_red_brake_shoe-_Red_means_Carbon_disc_I_believe..._%286289321316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Binary Stored:** No (Text-only description kept)
 - **Visual Description:** Title: Wheel, tire and red brake shoe- Red means Carbon disc I believe... (6289321316).jpg | Visual Context: Yellow calipers indicate ceramic discs. DSC_0551 | Source Dimensions: 3872x2592 (image/jpeg) | Attribution: CC BY-SA 2.0
-
-## 10. Lamborghini Urus Performante 1X7A6805.jpg
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/0/0a/Lamborghini_Urus_Performante_1X7A6805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Binary Stored:** No (Text-only description kept)
-- **Visual Description:** Title: Lamborghini Urus Performante 1X7A6805.jpg | Visual Context: Lamborghini Urus Performante in Böblingen | Source Dimensions: 3666x2799 (image/jpeg) | Attribution: CC BY-SA 4.0
-
-## 11. Lamborghini Urus SE DSC 8524.jpg
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/f/f1/Lamborghini_Urus_SE_DSC_8524.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Binary Stored:** No (Text-only description kept)
-- **Visual Description:** Title: Lamborghini Urus SE DSC 8524.jpg | Visual Context: Lamborghini Urus SE in Böblingen | Source Dimensions: 4637x2624 (image/jpeg) | Attribution: CC BY-SA 4.0
-
-## 12. Lamborghini Urus S 1X7A6798.jpg
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/1/10/Lamborghini_Urus_S_1X7A6798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Binary Stored:** No (Text-only description kept)
-- **Visual Description:** Title: Lamborghini Urus S 1X7A6798.jpg | Visual Context: Lamborghini Urus S in Böblingen | Source Dimensions: 5726x2988 (image/jpeg) | Attribution: CC BY-SA 4.0

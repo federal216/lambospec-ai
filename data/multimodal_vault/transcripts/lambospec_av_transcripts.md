@@ -1,23 +1,21 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-11 19:11:06 UTC`  
+> **Harvested (UTC):** `2026-12-12 17:53:03 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
-## 2015 Lamborghini LP610-4
+## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
-- **Channel / Show:** Playn Elite Trading 
-- **Duration:** 20s
+- **URL:** https://www.youtube.com/watch?v=zdVD01CBwow
+- **Duration:** 61s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
+## 2015 Lamborghini LP610-4
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=zdVD01CBwow
-- **Channel / Show:** 101 Motors
-- **Duration:** 61s
+- **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
+- **Duration:** 20s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -26,7 +24,6 @@ _Metadata indexed; no spoken transcript available._
 ## What It Actually Costs to Own a Supercar for One Year
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=vPWxn0itQc8
-- **Channel / Show:** The Price of Luxury
 - **Duration:** 845s
 
 _Metadata indexed; no spoken transcript available._
@@ -43,21 +40,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Lamborghini Aventador reliability and ownership experience podcast
+## Buy or Bye: 2011–2022 Lamborghini Aventador — 6.5L NA V12 With $20K Clutch Bills!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=7MpwzNY816M
-- **Channel / Show:** Paul Rivera Jr
-- **Duration:** 1521s
+- **URL:** https://www.youtube.com/watch?v=Z0XOged4Iis
+- **Channel / Show:** Buy or Bye ?
+- **Duration:** 471s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Why's it such a pain to fix this '16 Lamborghini Aventador LP 750-4 SV? CAR WIZARD shows the problem
+## Lamborghini Aventador Gearbox Issues! 
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=7IRoYVCm5s0
-- **Channel / Show:** Car Wizard
-- **Duration:** 1411s
+- **URL:** https://www.youtube.com/watch?v=W62gKmVN4cc
+- **Channel / Show:** Race Engine Build ltd
+- **Duration:** 247s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -99,15 +96,6 @@ Lamborghini Espada engine and exhaust sound (start-up, revving or acceleration).
 
 ---
 
-## The Real Report - Tony Yayo & Uncle Murda Go Luxury Car Shopping at AutoBahn Exotics
-- **Source:** Apple Podcasts (Text Notes Extracted)
-- **URL:** https://podcasts.apple.com/us/podcast/the-real-report-tony-yayo-uncle-murda-go-luxury-car/id1812462068?i=1000763846124&uo=4
-- **Channel / Show:** Joe and Jada
-
-Tony Yayo and Uncle Murda pull up to Autobahn Exotics in New York to link with Mo and get an up-close look at some of the most elite whips in the game, from sleek Mercedes-Benz models to high-powered Lamborghinis and Ferraris. Surrounded by exotic cars and luxury energy, the guys talk ownership, pricing, and what it really takes to live that fast life, while Murda steps out of his comfort zone to learn how to drive and even attempts a wild burnout. It’s a mix of car culture, comedy, and real talk as Yayo and Murda take The Real Report out of the studio and into the driver’s seat. See omnystudio.com/listener for privacy information.
-
----
-
 ## John Temerian (Curated, Exotic Car Dealer)
 - **Source:** Apple Podcasts (Text Notes Extracted)
 - **URL:** https://podcasts.apple.com/us/podcast/john-temerian-curated-exotic-car-dealer/id496797178?i=1000535291498&uo=4
@@ -123,6 +111,15 @@ John Temerian is the CEO of a vintage exotic car dealership has the life story t
 - **Channel / Show:** The Smoking Tire
 
 What's the cheap way to get an exotic cars experience? What new or used car can you buy to similar fizz to a Ferrari, 911, Lamborghini, 812, Nissan GT-R, or 488? We have answers! Plus, Matt ships and engine and gets a ride in the Macan electric. Plus we answer questions about when an LC500 is better than a Panamera; a rental idea for people don't trust Turo; can you own a convertible if you live in a wintry place; and more! Recorded July 16, 2024 Today get 20% off your DeleteMe plan when you go to Joindeleteme.com/TIRE and use promo code TIRE at checkout. New merch! Grab a shirt or hoodie and support us! https://thesmokingtireshop.com/ Use Off The Record! and ALWAYS fight your tickets! Enter code TSTPOD for a 10% discount on your first case on the Off The Record app, or go to https://www.offtherecord.com/TST Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Tweet at us! https://www.Twitter.com/thesmokingtire https://www.Twitter.com/zackklapman Instagram: https://www.Instagram.com/thesmokingtire https://www.Instagram.com/therealzackklapman Want your question answered? Want to watch the live stream, get ad-free podcasts, or exclusive podcasts? Join our Patreon: https://www.patreon.com/thesmokingtirepodcast Use Off The Record! and ALWAYS fight your tickets! Enter code TST10 for a 10% discount on your first case on the Off The Record app, or go to http://www.offt
+
+---
+
+## TopCar Design Lamborghini Urus S R'Evo Limited Edition Interior & Exterior Showcase
+- **Source:** Apple Podcasts (Text Notes Extracted)
+- **URL:** https://podcasts.apple.com/us/podcast/topcar-design-lamborghini-urus-s-revo-limited-edition/id6839747253?i=1000804254992&uo=4
+- **Channel / Show:** RoCars | Luxury Cars, Supercars & Hypercars
+
+2025 Lamborghini Urus by TopCar Design brings the Urus S R'Evo Limited Edition 2.0 into sharp focus with a look at the interior, exterior, and driving experience. The build centers on TopCar Design’s interpretation of the Lamborghini SUV, combining dramatic styling with the brand’s performance-first character. Under the hood sits a V8 4.0 L engine rated at 666 hp and 850 Nm, with a 0-100 km/h time of 3.5 seconds and a top speed of 305 km/h. The price is listed at 750.000 €, placing this Lamborghini Urus among the most exclusive performance SUVs in the luxury car market. For fans of super SUVs, TopCar Design builds, exotic car reviews, and high-performance Lamborghini content, this is a strong search match for interior and exterior walkarounds, car spotting, and driving impressions. It also fits viewers looking for luxury automotive design, modified Urus features, and premium performance SUV videos. Learn more about your ad choices. Visit megaphone.fm/adchoices
 
 ---
 

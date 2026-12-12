@@ -1,33 +1,33 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-11 19:11:47 UTC`  
+> **Harvested (UTC):** `2026-12-12 17:53:41 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
-## Real vs Fake Rolex Submariner: Don’t Get Scammed!
+## REAL VS. FAKE ROLEX SUBMARINER DATE 126610LN 41MM WRISTWATCH COMPARISON
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=WFNSatG8Avo
-- **Channel / Show:** Broke Watch Fanatic
-- **Duration:** 470s
+- **URL:** https://www.youtube.com/watch?v=R1yw5KBFxFg
+- **Channel / Show:** DEL Sneaks
+- **Duration:** 925s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane
+## Rolex Submariner: Real or Superclone?
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=oYY0bI_Aiqc
-- **Channel / Show:** Wristcheck
-- **Duration:** 502s
+- **URL:** https://www.youtube.com/watch?v=LwtW6pNLM4s
+- **Channel / Show:** Watch Djanko
+- **Duration:** 997s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## REAL vs FAKE ROLEX - SUBMARINER 116610 LN | Oisin O Malley
+## This Rolex Submariner Superclone is Spookily Close! | Real vs Fake
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=Z4cKJp5cpn8
-- **Channel / Show:** Oisín O Malley
-- **Duration:** 1299s
+- **URL:** https://www.youtube.com/watch?v=R12jV088Etw
+- **Channel / Show:** Snide's Real vs Fake
+- **Duration:** 765s
 
 _Metadata indexed; no spoken transcript available._
 
