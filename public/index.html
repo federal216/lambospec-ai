@@ -2757,7 +2757,7 @@
       if (method === 'whop' || method === 'card') {
         saveLamboPendingOrder({ paymentMethod: 'whop' });
         // Open Whop Secure Checkout
-        const whopUrl = `https://whop.com/cabinetscan-ai/lambospec-ai-vip-pre-purchase-dossier?email=${encodeURIComponent(email)}`;
+        const whopUrl = `https://whop.com/hseapp/lambospec-ai-pre-purchase-dossier/?email=${encodeURIComponent(email)}`;
         window.open(whopUrl, '_blank') || (window.location.href = whopUrl);
         return;
       }
