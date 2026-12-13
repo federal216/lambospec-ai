@@ -1,6 +1,6 @@
 # Multimodal Intelligence Vault (Text-Only Descriptions, Transcripts & PDF Insights)
 
-> **Last Harvested:** `2026-12-12 17:53:41 UTC`  
+> **Last Harvested:** `2026-12-13 17:13:30 UTC`  
 > **Scope:** LamboSpec AI, CabinetScan AI, ChronoSpec AI  
 > **Private Repo Target:** `federal216/lambospec-ai`  
 > **Media Storage Policy:** ZERO archived image/video/audio binaries. Visual & long-form A/V sources are converted into detailed written descriptions, transcripts, and PDF improvement takeaways only.
@@ -9,7 +9,7 @@
 
 | AI System | Text Desc | Audio | Videos | Transcripts | Text Vaults |
 |---|---:|---:|---:|---:|---|
-| **LamboSpec AI** | 9 | 8 | 7 | 7 | `descriptions/lambospec_images_descriptions.md` & `transcripts/lambospec_av_transcripts.md` |
+| **LamboSpec AI** | 12 | 8 | 7 | 7 | `descriptions/lambospec_images_descriptions.md` & `transcripts/lambospec_av_transcripts.md` |
 | **CabinetScan AI** | 10 | 7 | 8 | 7 | `descriptions/cabinetscan_images_descriptions.md` & `transcripts/cabinetscan_av_transcripts.md` |
 | **ChronoSpec AI** | 11 | 4 | 8 | 4 | `descriptions/chronospec_images_descriptions.md` & `transcripts/chronospec_av_transcripts.md` |
 

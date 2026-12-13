@@ -1,6 +1,6 @@
 # Actionable PDF Improvement Takeaways (Derived From Visual & A/V Text Synthesis)
 
-> **Generated (UTC):** `2026-12-12 17:53:41 UTC`  
+> **Generated (UTC):** `2026-12-13 17:13:30 UTC`  
 > **Policy:** No images or videos stored on GitHub or laptop; insights feed directly into dossier PDF enhancements.
 
 ## LamboSpec AI (`lambospec`)
@@ -9,8 +9,8 @@
 - **Lamborghini Huracán Tecnica 1X7A7432.jpg:** Title: Lamborghini Huracán Tecnica 1X7A7432.jpg | Visual Context: Lamborghini Huracán Tecnica in Böblingen | Source Dimensions: 6039x2868 (image/jpeg) | Attribution: CC BY-SA 4.0
 - **Geneva International Motor Show 2018, Le Grand-Saconnex (1X7A1486).jpg:** Title: Geneva International Motor Show 2018, Le Grand-Saconnex (1X7A1486).jpg | Visual Context: Lamborghini Aventador J, Geneva International Motor Show 2018 | Source Dimensions: 5744x3833 (image/jpeg) | Attribution: CC BY-SA 4.0
 - **Lamborghini Centenario - engine and exhaust sound (YouTube nfAhWsi3HSU).opus:** Lamborghini Centenario engine and exhaust sound (start-up, revving or acceleration). Audio track of a video by Ade Reeves on YouTube.
-- **Lamborghini Countach - engine and exhaust sound (YouTube uYv1l31kgKc).opus:** Lamborghini Countach engine and exhaust sound (start-up, revving or acceleration). Audio track of a video by automobilemusicengines on YouTube.
 - **Lamborghini Espada - engine and exhaust sound (YouTube 3D3ryefwttM).opus:** Lamborghini Espada engine and exhaust sound (start-up, revving or acceleration). Audio track of a video by NICKATION on YouTube.
+- **Lamborghini Urus - engine and exhaust sound (YouTube VohRqzrnZ2U).opus:** Lamborghini Urus engine and exhaust sound (start-up, revving or acceleration). Audio track of a video by Hungarian Supercar Spotters on YouTube.
 
 ## CabinetScan AI (`cabinetscan`)
 - **Vitamine D3, Etos Winschoten (2020) 01.jpg:** Title: Vitamine D3, Etos Winschoten (2020) 01.jpg | Visual Context: Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt. | Source Dimensions: 2736x4864 (image/jpeg) | Attribution: CC BY-SA 4.0

@@ -1,11 +1,12 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-12 17:53:03 UTC`  
+> **Harvested (UTC):** `2026-12-13 17:12:49 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=zdVD01CBwow
+- **Channel / Show:** 101 Motors
 - **Duration:** 61s
 
 _Metadata indexed; no spoken transcript available._
@@ -15,16 +16,18 @@ _Metadata indexed; no spoken transcript available._
 ## 2015 Lamborghini LP610-4
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
+- **Channel / Show:** Playn Elite Trading 
 - **Duration:** 20s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## What It Actually Costs to Own a Supercar for One Year
+## Top 5 Lamborghini Gallardo Failures  -  Problems
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=vPWxn0itQc8
-- **Duration:** 845s
+- **URL:** https://www.youtube.com/watch?v=sy-r9CQ0wIY
+- **Channel / Show:** ExoticCar PlayPlace
+- **Duration:** 321s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -33,7 +36,6 @@ _Metadata indexed; no spoken transcript available._
 ## Lamborghini Aventador  clutch replacement . Vlog #92
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=OhGVkUUSkWg
-- **Channel / Show:** German AutoHaus
 - **Duration:** 895s
 
 _Metadata indexed; no spoken transcript available._
@@ -43,7 +45,6 @@ _Metadata indexed; no spoken transcript available._
 ## Buy or Bye: 2011–2022 Lamborghini Aventador — 6.5L NA V12 With $20K Clutch Bills!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=Z0XOged4Iis
-- **Channel / Show:** Buy or Bye ?
 - **Duration:** 471s
 
 _Metadata indexed; no spoken transcript available._
@@ -53,7 +54,6 @@ _Metadata indexed; no spoken transcript available._
 ## Lamborghini Aventador Gearbox Issues! 
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=W62gKmVN4cc
-- **Channel / Show:** Race Engine Build ltd
 - **Duration:** 247s
 
 _Metadata indexed; no spoken transcript available._
@@ -78,21 +78,21 @@ Lamborghini Centenario engine and exhaust sound (start-up, revving or accelerati
 
 ---
 
-## Lamborghini Countach - engine and exhaust sound (YouTube uYv1l31kgKc).opus
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/5/5c/Lamborghini_Countach_-_engine_and_exhaust_sound_%28YouTube_uYv1l31kgKc%29.opus?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 102s
-
-Lamborghini Countach engine and exhaust sound (start-up, revving or acceleration). Audio track of a video by automobilemusicengines on YouTube.
-
----
-
 ## Lamborghini Espada - engine and exhaust sound (YouTube 3D3ryefwttM).opus
 - **Source:** Wikimedia Commons
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/c/c2/Lamborghini_Espada_-_engine_and_exhaust_sound_%28YouTube_3D3ryefwttM%29.opus?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 - **Duration:** 60s
 
 Lamborghini Espada engine and exhaust sound (start-up, revving or acceleration). Audio track of a video by NICKATION on YouTube.
+
+---
+
+## Lamborghini Urus - engine and exhaust sound (YouTube VohRqzrnZ2U).opus
+- **Source:** Wikimedia Commons
+- **URL:** https://upload.wikimedia.org/wikipedia/commons/3/34/Lamborghini_Urus_-_engine_and_exhaust_sound_%28YouTube_VohRqzrnZ2U%29.opus?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- **Duration:** 88s
+
+Lamborghini Urus engine and exhaust sound (start-up, revving or acceleration). Audio track of a video by Hungarian Supercar Spotters on YouTube.
 
 ---
 

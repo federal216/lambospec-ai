@@ -1,33 +1,33 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-12 17:53:41 UTC`  
+> **Harvested (UTC):** `2026-12-13 17:13:30 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
-## REAL VS. FAKE ROLEX SUBMARINER DATE 126610LN 41MM WRISTWATCH COMPARISON
+## Real vs Fake Rolex Submariner: Don’t Get Scammed!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=R1yw5KBFxFg
-- **Channel / Show:** DEL Sneaks
-- **Duration:** 925s
+- **URL:** https://www.youtube.com/watch?v=WFNSatG8Avo
+- **Channel / Show:** Broke Watch Fanatic
+- **Duration:** 470s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Rolex Submariner: Real or Superclone?
+## The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=LwtW6pNLM4s
-- **Channel / Show:** Watch Djanko
-- **Duration:** 997s
+- **URL:** https://www.youtube.com/watch?v=oYY0bI_Aiqc
+- **Channel / Show:** Wristcheck
+- **Duration:** 502s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## This Rolex Submariner Superclone is Spookily Close! | Real vs Fake
+## REAL vs FAKE ROLEX - SUBMARINER 116610 LN | Oisin O Malley
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=R12jV088Etw
-- **Channel / Show:** Snide's Real vs Fake
-- **Duration:** 765s
+- **URL:** https://www.youtube.com/watch?v=Z4cKJp5cpn8
+- **Channel / Show:** Oisín O Malley
+- **Duration:** 1299s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -53,11 +53,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## How accurate are my watches: Omega, Rolex, Seiko +
+## Quick Closeup - a Rolex Datejust 41 on a watch timegrapher (it needs service)
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=mYuub_Z5HvQ
-- **Channel / Show:** Adrian Barker
-- **Duration:** 681s
+- **URL:** https://www.youtube.com/watch?v=QtpxHKv9xqQ
+- **Channel / Show:** Talking Timepieces
+- **Duration:** 40s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -99,21 +99,21 @@ This week on the SUPERLATIVE Podcast, host and aBlogtoWatch founder Ariel Adams 
 
 ---
 
-## Rolex Ticking Sound - HQ Audio
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=e9RpyoDYdKM
-- **Channel / Show:** Lifestyle Lab
-- **Duration:** 301s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## How the VSF 3235 Is Breaking Trust in Rolex Watches
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=2M4AVuHFTYw
 - **Channel / Show:** Luxury Lounge
 - **Duration:** 580s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## OPENING A $600 FAKE ROLEX!
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=SR2b1xXppXs
+- **Channel / Show:** Jenni Elle
+- **Duration:** 209s
 
 _Metadata indexed; no spoken transcript available._
 
