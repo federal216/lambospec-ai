@@ -1,6 +1,6 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-13 17:13:30 UTC`  
+> **Harvested (UTC):** `2026-12-14 18:48:18 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
@@ -8,16 +8,6 @@
 - **URL:** https://www.youtube.com/watch?v=WFNSatG8Avo
 - **Channel / Show:** Broke Watch Fanatic
 - **Duration:** 470s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
-## The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=oYY0bI_Aiqc
-- **Channel / Show:** Wristcheck
-- **Duration:** 502s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -33,11 +23,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Common Mistakes New Watchmakers make Using a Timegrapher
+## The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=x1XPx9uIzRM
-- **Channel / Show:** Watch Repair Tutorials
-- **Duration:** 1240s
+- **URL:** https://www.youtube.com/watch?v=oYY0bI_Aiqc
+- **Channel / Show:** Wristcheck
+- **Duration:** 502s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## How accurate are my watches: Omega, Rolex, Seiko +
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=mYuub_Z5HvQ
+- **Channel / Show:** Adrian Barker
+- **Duration:** 681s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -53,31 +53,13 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Quick Closeup - a Rolex Datejust 41 on a watch timegrapher (it needs service)
+## Common Mistakes New Watchmakers make Using a Timegrapher
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=QtpxHKv9xqQ
-- **Channel / Show:** Talking Timepieces
-- **Duration:** 40s
+- **URL:** https://www.youtube.com/watch?v=x1XPx9uIzRM
+- **Channel / Show:** Watch Repair Tutorials
+- **Duration:** 1240s
 
 _Metadata indexed; no spoken transcript available._
-
----
-
-## Stuhrling Tourbillon Movement.ogv
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/4/4e/Stuhrling_Tourbillon_Movement.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 60s
-
-video of one minute revolution of the tourbillon escapement
-
----
-
-## Stührling Original Imperial Tourbillon in Midnight Blue - Movement Spinning.webm
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/9/98/St%C3%BChrling_Original_Imperial_Tourbillon_in_Midnight_Blue_-_Movement_Spinning.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 49s
-
-Stuhrling Original Imperial Tourbillon in midnight blue
 
 ---
 

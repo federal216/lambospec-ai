@@ -1,7 +1,7 @@
 {
-  "working_tree_mb": 32.35,
+  "working_tree_mb": 32.3,
   "git_history_mb": 14.43,
-  "multimodal_vault_mb": 0.14,
+  "multimodal_vault_mb": 0.08,
   "thumbnails_mb": 0.0,
   "thumbnail_quota_mb": 0.0,
   "repo_image_cutoff_mb": 0.0,
