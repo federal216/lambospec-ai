@@ -1,13 +1,13 @@
 {
   "system": "chronospec",
   "display_name": "ChronoSpec AI",
-  "harvested_at_utc": "2026-12-15T22:49:43.089982+00:00",
+  "harvested_at_utc": "2026-12-16T14:04:37.098788+00:00",
   "counts": {
-    "images_indexed": 11,
+    "images_indexed": 5,
     "images_shrunk_webp": 0,
-    "audio_indexed": 4,
+    "audio_indexed": 3,
     "videos_indexed": 8,
-    "items_with_text_transcript_or_notes": 4
+    "items_with_text_transcript_or_notes": 3
   },
   "images": [
     {
@@ -57,51 +57,6 @@
     },
     {
       "source": "Wikimedia Commons",
-      "title": "Detailed view on chronograph pushers and crown of a Rolex Daytona \"Black and diamonds\" (cropped).jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Detailed_view_on_chronograph_pushers_and_crown_of_a_Rolex_Daytona_%22Black_and_diamonds%22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Detailed_view_on_chronograph_pushers_and_crown_of_a_Rolex_Daytona_%22Black_and_diamonds%22_%28cropped%29.jpg/960px-Detailed_view_on_chronograph_pushers_and_crown_of_a_Rolex_Daytona_%22Black_and_diamonds%22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Detailed_view_on_chronograph_pushers_and_crown_of_a_Rolex_Daytona_%22Black_and_diamonds%22_(cropped).jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 1768440,
-      "width": 1178,
-      "height": 1833,
-      "duration_sec": null,
-      "license": "CC BY 2.0",
-      "summary": "Detailed view on chronograph pushers and crown of a Rolex Daytona, Amsterdam, 2017",
-      "text_description": "Title: Detailed view on chronograph pushers and crown of a Rolex Daytona \"Black and diamonds\" (cropped).jpg | Visual Context: Detailed view on chronograph pushers and crown of a Rolex Daytona, Amsterdam, 2017 | Source Dimensions: 1178x1833 (image/jpeg) | Attribution: CC BY 2.0"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "Detailed view on chronograph pushers and crown of wristwatch Rolex Daytona (cropped).jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Detailed_view_on_chronograph_pushers_and_crown_of_wristwatch_Rolex_Daytona_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Detailed_view_on_chronograph_pushers_and_crown_of_wristwatch_Rolex_Daytona_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Detailed_view_on_chronograph_pushers_and_crown_of_wristwatch_Rolex_Daytona_(cropped).jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 652037,
-      "width": 692,
-      "height": 880,
-      "duration_sec": null,
-      "license": "CC BY-SA 3.0",
-      "summary": "Daytona 16528 S serial",
-      "text_description": "Title: Detailed view on chronograph pushers and crown of wristwatch Rolex Daytona (cropped).jpg | Visual Context: Daytona 16528 S serial | Source Dimensions: 692x880 (image/jpeg) | Attribution: CC BY-SA 3.0"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "Rolex Daytona Cosmograph.jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Rolex_Daytona_Cosmograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Rolex_Daytona_Cosmograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex_Daytona_Cosmograph.jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 57829,
-      "width": 480,
-      "height": 640,
-      "duration_sec": null,
-      "license": "CC BY-SA 3.0",
-      "summary": "Selbst fotografiert",
-      "text_description": "Title: Rolex Daytona Cosmograph.jpg | Visual Context: Selbst fotografiert | Source Dimensions: 480x640 (image/jpeg) | Attribution: CC BY-SA 3.0"
-    },
-    {
-      "source": "Wikimedia Commons",
       "title": "Mechanics movement feinmechanik wrist watch clock automatic gmt master gmt-932709.jpg!d.jpg",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Mechanics_movement_feinmechanik_wrist_watch_clock_automatic_gmt_master_gmt-932709.jpg%21d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Mechanics_movement_feinmechanik_wrist_watch_clock_automatic_gmt_master_gmt-932709.jpg%21d.jpg/960px-Mechanics_movement_feinmechanik_wrist_watch_clock_automatic_gmt_master_gmt-932709.jpg%21d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -129,68 +84,14 @@
       "license": "CC BY-SA 4.0",
       "summary": "Solar Aqua watch with Rolex movement marked RWC",
       "text_description": "Title: Rolex Caliber 59 FHF30.jpg | Visual Context: Solar Aqua watch with Rolex movement marked RWC | Source Dimensions: 1232x1080 (image/jpeg) | Attribution: CC BY-SA 4.0"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "Rolex GMT Master II - 16710 in it sitting on top of the box.jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rolex_GMT_Master_II_-_16710_in_it_sitting_on_top_of_the_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Rolex_GMT_Master_II_-_16710_in_it_sitting_on_top_of_the_box.jpg/960px-Rolex_GMT_Master_II_-_16710_in_it_sitting_on_top_of_the_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_-_16710_in_it_sitting_on_top_of_the_box.jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 201479,
-      "width": 2214,
-      "height": 1476,
-      "duration_sec": null,
-      "license": "CC BY-SA 4.0",
-      "summary": "Rolex GMT Master II - 16710",
-      "text_description": "Title: Rolex GMT Master II - 16710 in it sitting on top of the box.jpg | Visual Context: Rolex GMT Master II - 16710 | Source Dimensions: 2214x1476 (image/jpeg) | Attribution: CC BY-SA 4.0"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "Rolex GMT Master II 116710BLNR Batman.jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Rolex_GMT_Master_II_116710BLNR_Batman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Rolex_GMT_Master_II_116710BLNR_Batman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_116710BLNR_Batman.jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 167004,
-      "width": 750,
-      "height": 750,
-      "duration_sec": null,
-      "license": "Public domain",
-      "summary": "GMT-Master II nicknamed “Batman”",
-      "text_description": "Title: Rolex GMT Master II 116710BLNR Batman.jpg | Visual Context: GMT-Master II nicknamed “Batman” | Source Dimensions: 750x750 (image/jpeg) | Attribution: Public domain"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "Rolex GMT Master II Pepsi.jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Rolex_GMT_Master_II_Pepsi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Rolex_GMT_Master_II_Pepsi.jpg/960px-Rolex_GMT_Master_II_Pepsi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_Pepsi.jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 989880,
-      "width": 3024,
-      "height": 4032,
-      "duration_sec": null,
-      "license": "CC BY-SA 4.0",
-      "summary": "Rolex GMT Master II Pepsi reference 16710 from 1989",
-      "text_description": "Title: Rolex GMT Master II Pepsi.jpg | Visual Context: Rolex GMT Master II Pepsi reference 16710 from 1989 | Source Dimensions: 3024x4032 (image/jpeg) | Attribution: CC BY-SA 4.0"
     }
   ],
   "audio": [
     {
       "source": "Apple Podcasts (Text Notes Extracted)",
-      "title": "Yield Curve Inversion & Fake Rolex Watches On The Rise",
-      "show": "Bloomberg Daybreak: Europe Edition",
-      "track_view_url": "https://podcasts.apple.com/us/podcast/yield-curve-inversion-fake-rolex-watches-on-the-rise/id1663863397?i=1000619215738&uo=4",
-      "duration_ms": 1234000,
-      "release_date": "2023-07-04T05:31:11Z",
-      "transcript_or_notes": "Your morning briefing, the business news you need in just 15 minutes. On today's podcast:(1) Morgan Stanley tells Bill Dudley he's wrong about the bond market as the yield curve inverts further. (2) The BoE's new policy maker says rates may need to remain permanently elevated. (3) Instagram gets set to launch its Twitter rival Threads app later this week. (4) The CEO of Watchfinder tells us even the experts now struggle to spot some counterfeit timepieces. See omnystudio.com/listener for privacy information."
-    },
-    {
-      "source": "Apple Podcasts (Text Notes Extracted)",
       "title": "NAVIGATING THE WATCH MARKET WITH EDOUARD CAUMON OF WATCHFINDER",
       "show": "Superlative",
-      "track_view_url": "https://podcasts.apple.com/us/podcast/navigating-the-watch-market-with-edouard/id1611421160?i=1000700564697&uo=4",
+      "track_view_url": "https://podcasts.apple.com/us/podcast/navigating-the-watch-market-with-edouard/id1530274536?i=1000700566522&uo=4",
       "duration_ms": 3907000,
       "release_date": "2025-03-24T08:00:00Z",
       "transcript_or_notes": "This week on the SUPERLATIVE Podcast, host and aBlogtoWatch founder Ariel Adams is joined by Edouard Caumon, the country manager at Watchfinder. Throughout their conversation, Ariel and Edouard discuss the evolution of the pre-owned watch market, the importance of trust and customer experience, and the dynamics of sourcing and pricing watches. Edouard shares insights on the company's dual approach of maintaining its own inventory while also facilitating a marketplace for third-party retailers. Ariel and Edouard also touch on generational shifts in watch-buying preferences and the complexities of international transactions. Edouard expands on Watchfinder's role in the market today, emphasizing their strategy in catering to both high-demand and low-demand watches while maintaining a focus on customer service. The discussion also touches on the importance of building trust in the U.S. market, the evolving landscape of watch marketing and brand equity, and so much more on this week’s episode of the Superlative Podcast. Keep up with Edouard and Watchfinder: - Website - https://www.watchfinder.com/ - Linkedin - https://www.linkedin.com/in/edouard-caumon-2a445148/ Check Out This Week’s Sponsor: Citizen Watches - https://www.citizenwatch.com/ SUPERLATIVE IS NOW ON YOUTUBE! To check out Superlative on Youtube as well as other ABTW content: - YouTube - https://www.youtube.com/@ablogtowatch To check out the ABTW Shop where you can see our products inspired by our love of Horology: - Sho"
@@ -203,7 +104,7 @@
       "url": "https://www.youtube.com/watch?v=2M4AVuHFTYw",
       "channel": "Luxury Lounge",
       "duration_sec": 580,
-      "view_count": 37596,
+      "view_count": 37745,
       "thumbnail": "https://i.ytimg.com/vi/2M4AVuHFTYw/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -216,7 +117,7 @@
       "url": "https://www.youtube.com/watch?v=SR2b1xXppXs",
       "channel": "Jenni Elle",
       "duration_sec": 209,
-      "view_count": 8023855,
+      "view_count": 8025150,
       "thumbnail": "https://i.ytimg.com/vi/SR2b1xXppXs/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -231,21 +132,8 @@
       "url": "https://www.youtube.com/watch?v=WFNSatG8Avo",
       "channel": "Broke Watch Fanatic",
       "duration_sec": 470,
-      "view_count": 21905,
+      "view_count": 22044,
       "thumbnail": "https://i.ytimg.com/vi/WFNSatG8Avo/hqdefault.jpg",
-      "transcript_chars": 0,
-      "transcript_text": ""
-    },
-    {
-      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
-      "media_kind": "video",
-      "id": "oYY0bI_Aiqc",
-      "title": "The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane",
-      "url": "https://www.youtube.com/watch?v=oYY0bI_Aiqc",
-      "channel": "Wristcheck",
-      "duration_sec": 502,
-      "view_count": 3921515,
-      "thumbnail": "https://i.ytimg.com/vi/oYY0bI_Aiqc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -257,7 +145,7 @@
       "url": "https://www.youtube.com/watch?v=Z4cKJp5cpn8",
       "channel": "Oisín O Malley",
       "duration_sec": 1299,
-      "view_count": 3304283,
+      "view_count": 3304334,
       "thumbnail": "https://i.ytimg.com/vi/Z4cKJp5cpn8/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -265,13 +153,13 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "video",
-      "id": "mYuub_Z5HvQ",
-      "title": "How accurate are my watches: Omega, Rolex, Seiko +",
-      "url": "https://www.youtube.com/watch?v=mYuub_Z5HvQ",
-      "channel": "Adrian Barker",
-      "duration_sec": 681,
-      "view_count": 217991,
-      "thumbnail": "https://i.ytimg.com/vi/mYuub_Z5HvQ/hqdefault.jpg",
+      "id": "oYY0bI_Aiqc",
+      "title": "The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane",
+      "url": "https://www.youtube.com/watch?v=oYY0bI_Aiqc",
+      "channel": "Wristcheck",
+      "duration_sec": 502,
+      "view_count": 3923271,
+      "thumbnail": "https://i.ytimg.com/vi/oYY0bI_Aiqc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -283,7 +171,7 @@
       "url": "https://www.youtube.com/watch?v=x1XPx9uIzRM",
       "channel": "Watch Repair Tutorials",
       "duration_sec": 1240,
-      "view_count": 93198,
+      "view_count": 93230,
       "thumbnail": "https://i.ytimg.com/vi/x1XPx9uIzRM/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -296,8 +184,21 @@
       "url": "https://www.youtube.com/watch?v=5id_Usqe1Ls",
       "channel": "The 1010 Watch Club",
       "duration_sec": 704,
-      "view_count": 168914,
+      "view_count": 168986,
       "thumbnail": "https://i.ytimg.com/vi/5id_Usqe1Ls/hqdefault.jpg",
+      "transcript_chars": 0,
+      "transcript_text": ""
+    },
+    {
+      "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
+      "media_kind": "video",
+      "id": "vtS1Uh67fKY",
+      "title": "How Accurate is a Weishi Timegrapher ?",
+      "url": "https://www.youtube.com/watch?v=vtS1Uh67fKY",
+      "channel": "Watch Repair Tutorials",
+      "duration_sec": 238,
+      "view_count": 44141,
+      "thumbnail": "https://i.ytimg.com/vi/vtS1Uh67fKY/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },

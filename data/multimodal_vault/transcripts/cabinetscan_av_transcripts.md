@@ -1,6 +1,6 @@
 # CabinetScan AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-15 22:49:23 UTC`  
+> **Harvested (UTC):** `2026-12-16 14:04:19 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Calcium and Magnesium Absorption Basics – Dr. Berg
@@ -60,24 +60,6 @@ _Metadata indexed; no spoken transcript available._
 - **Duration:** 253s
 
 _Metadata indexed; no spoken transcript available._
-
----
-
-## Endocytosis-as-a-Biological-Response-in-Receptor-Pharmacology-Evaluation-by-Fluorescence-Microscopy-pone.0122604.s008.ogv
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/b/bc/Endocytosis-as-a-Biological-Response-in-Receptor-Pharmacology-Evaluation-by-Fluorescence-Microscopy-pone.0122604.s008.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 8s
-
-Real time images from Flp-In HEK 203 cells transiently expressing DOP-YFP receptors. Cells were treated with 10 µM of DTLET for 30 minutes. Images were acquired every 2 minutes. Clock in the top left corner indicates real elapsed time in minutes.
-
----
-
-## Endocytosis-as-a-Biological-Response-in-Receptor-Pharmacology-Evaluation-by-Fluorescence-Microscopy-pone.0122604.s009.ogv
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/1/13/Endocytosis-as-a-Biological-Response-in-Receptor-Pharmacology-Evaluation-by-Fluorescence-Microscopy-pone.0122604.s009.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 8s
-
-Real time images from HeLa cells transiently expressing MOP-YFP receptors. Cells were treated with 10 µM of DAMGO for 15 minutes and images were acquired every 1 minute. Clock in the top left corner indicates real elapsed time in minutes.
 
 ---
 

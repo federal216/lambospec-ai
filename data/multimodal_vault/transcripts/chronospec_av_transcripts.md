@@ -1,6 +1,6 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-15 22:49:43 UTC`  
+> **Harvested (UTC):** `2026-12-16 14:04:37 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
@@ -8,16 +8,6 @@
 - **URL:** https://www.youtube.com/watch?v=WFNSatG8Avo
 - **Channel / Show:** Broke Watch Fanatic
 - **Duration:** 470s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
-## The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=oYY0bI_Aiqc
-- **Channel / Show:** Wristcheck
-- **Duration:** 502s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -33,11 +23,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## How accurate are my watches: Omega, Rolex, Seiko +
+## The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=mYuub_Z5HvQ
-- **Channel / Show:** Adrian Barker
-- **Duration:** 681s
+- **URL:** https://www.youtube.com/watch?v=oYY0bI_Aiqc
+- **Channel / Show:** Wristcheck
+- **Duration:** 502s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -63,6 +53,16 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
+## How Accurate is a Weishi Timegrapher ?
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=vtS1Uh67fKY
+- **Channel / Show:** Watch Repair Tutorials
+- **Duration:** 238s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
 ## Stuhrling Tourbillon Movement.ogv
 - **Source:** Wikimedia Commons
 - **URL:** https://upload.wikimedia.org/wikipedia/commons/4/4e/Stuhrling_Tourbillon_Movement.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -81,18 +81,9 @@ Stuhrling Original Imperial Tourbillon in midnight blue
 
 ---
 
-## Yield Curve Inversion & Fake Rolex Watches On The Rise
-- **Source:** Apple Podcasts (Text Notes Extracted)
-- **URL:** https://podcasts.apple.com/us/podcast/yield-curve-inversion-fake-rolex-watches-on-the-rise/id1663863397?i=1000619215738&uo=4
-- **Channel / Show:** Bloomberg Daybreak: Europe Edition
-
-Your morning briefing, the business news you need in just 15 minutes. On today's podcast:(1) Morgan Stanley tells Bill Dudley he's wrong about the bond market as the yield curve inverts further. (2) The BoE's new policy maker says rates may need to remain permanently elevated. (3) Instagram gets set to launch its Twitter rival Threads app later this week. (4) The CEO of Watchfinder tells us even the experts now struggle to spot some counterfeit timepieces. See omnystudio.com/listener for privacy information.
-
----
-
 ## NAVIGATING THE WATCH MARKET WITH EDOUARD CAUMON OF WATCHFINDER
 - **Source:** Apple Podcasts (Text Notes Extracted)
-- **URL:** https://podcasts.apple.com/us/podcast/navigating-the-watch-market-with-edouard/id1611421160?i=1000700564697&uo=4
+- **URL:** https://podcasts.apple.com/us/podcast/navigating-the-watch-market-with-edouard/id1530274536?i=1000700566522&uo=4
 - **Channel / Show:** Superlative
 
 This week on the SUPERLATIVE Podcast, host and aBlogtoWatch founder Ariel Adams is joined by Edouard Caumon, the country manager at Watchfinder. Throughout their conversation, Ariel and Edouard discuss the evolution of the pre-owned watch market, the importance of trust and customer experience, and the dynamics of sourcing and pricing watches. Edouard shares insights on the company's dual approach of maintaining its own inventory while also facilitating a marketplace for third-party retailers. Ariel and Edouard also touch on generational shifts in watch-buying preferences and the complexities of international transactions. Edouard expands on Watchfinder's role in the market today, emphasizing their strategy in catering to both high-demand and low-demand watches while maintaining a focus on customer service. The discussion also touches on the importance of building trust in the U.S. market, the evolving landscape of watch marketing and brand equity, and so much more on this week’s episode of the Superlative Podcast. Keep up with Edouard and Watchfinder: - Website - https://www.watchfinder.com/ - Linkedin - https://www.linkedin.com/in/edouard-caumon-2a445148/ Check Out This Week’s Sponsor: Citizen Watches - https://www.citizenwatch.com/ SUPERLATIVE IS NOW ON YOUTUBE! To check out Superlative on Youtube as well as other ABTW content: - YouTube - https://www.youtube.com/@ablogtowatch To check out the ABTW Shop where you can see our products inspired by our love of Horology: - Sho
