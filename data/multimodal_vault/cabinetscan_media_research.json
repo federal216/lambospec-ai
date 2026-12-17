@@ -1,13 +1,13 @@
 {
   "system": "cabinetscan",
   "display_name": "CabinetScan AI",
-  "harvested_at_utc": "2026-12-16T14:04:19.719128+00:00",
+  "harvested_at_utc": "2026-12-17T09:26:19.566748+00:00",
   "counts": {
-    "images_indexed": 6,
+    "images_indexed": 3,
     "images_shrunk_webp": 0,
-    "audio_indexed": 4,
+    "audio_indexed": 7,
     "videos_indexed": 6,
-    "items_with_text_transcript_or_notes": 2
+    "items_with_text_transcript_or_notes": 5
   },
   "images": [
     {
@@ -54,54 +54,51 @@
       "license": "CC BY-SA 4.0",
       "summary": "Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt.",
       "text_description": "Title: Vitamine D3, Etos Winschoten (2020) 04.jpg | Visual Context: Bottles of vitamin supplements for sale inside of a small local Etos-branded drugstore, that is located in the Groninger city of Winschoten, Oldambt. | Source Dimensions: 2736x4864 (image/jpeg) | Attribution: CC BY-SA 4.0"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA (43893894210).jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_%2843893894210%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_%2843893894210%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_%2843893894210%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:2018.11.03_Continuous_Glucose_Monitor_14_day,_Washington,_DC_USA_(43893894210).jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 1881752,
-      "width": 1593,
-      "height": 2832,
-      "duration_sec": null,
-      "license": "CC BY-SA 2.0",
-      "summary": "The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic,",
-      "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA (43893894210).jpg | Visual Context: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Source Dimensions: 1593x2832 (image/jpeg) | Attribution: CC BY-SA 2.0"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA -2 (43893898340).jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_-2_%2843893898340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:2018.11.03_Continuous_Glucose_Monitor_14_day,_Washington,_DC_USA_-2_(43893898340).jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 4669610,
-      "width": 4240,
-      "height": 2832,
-      "duration_sec": null,
-      "license": "CC BY-SA 2.0",
-      "summary": "The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic,",
-      "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA -2 (43893898340).jpg | Visual Context: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Source Dimensions: 4240x2832 (image/jpeg) | Attribution: CC BY-SA 2.0"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893870560).jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg/960px-2018.11.03_Continuous_Glucose_Monitor_14_day%2C_Washington%2C_DC_USA_3458_%2843893870560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:2018.11.03_Continuous_Glucose_Monitor_14_day,_Washington,_DC_USA_3458_(43893870560).jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 3179588,
-      "width": 2268,
-      "height": 4032,
-      "duration_sec": null,
-      "license": "CC BY-SA 2.0",
-      "summary": "The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic,",
-      "text_description": "Title: 2018.11.03 Continuous Glucose Monitor 14 day, Washington, DC USA 3458 (43893870560).jpg | Visual Context: The FDA has approved this continuous gluose monitor device for a 14 day (instead of 10 day) wear, and 1 hour (instead of 12 hour warmup time) Reminders/Disclaimers I am not interested in telling other people what to eat. However, I realize that I enjoy and can sustain a real food, healthy fat, low carbohydrate eating pattern quite easily, with good results. While I am not diabetic or pre-diabetic, | Source Dimensions: 2268x4032 (image/jpeg) | Attribution: CC BY-SA 2.0"
     }
   ],
   "audio": [
+    {
+      "source": "Wikimedia Commons",
+      "title": "LL-Q1860 (eng)-Aquild-pharmacological.wav",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/LL-Q1860_%28eng%29-Aquild-pharmacological.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+      "description_url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Aquild-pharmacological.wav",
+      "mime": "audio/wav",
+      "original_size_bytes": 117036,
+      "width": 0,
+      "height": 0,
+      "duration_sec": 1.2186666666666666,
+      "license": "CC BY 4.0",
+      "summary": "Audio pronunciation file from the Lingua Libre project."
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "LL-Q1860 (eng)-Vealhurl-pharmacological.wav",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/LL-Q1860_%28eng%29-Vealhurl-pharmacological.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+      "description_url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-pharmacological.wav",
+      "mime": "audio/wav",
+      "original_size_bytes": 131116,
+      "width": 0,
+      "height": 0,
+      "duration_sec": 1.3653333333333333,
+      "license": "CC BY-SA 4.0",
+      "summary": "Audio pronunciation file from the Lingua Libre project."
+    },
+    {
+      "source": "Wikimedia Commons",
+      "title": "LL-Q1860 (eng)-Vininn126-pharmacology.wav",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/LL-Q1860_%28eng%29-Vininn126-pharmacology.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumb_url": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+      "description_url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vininn126-pharmacology.wav",
+      "mime": "audio/wav",
+      "original_size_bytes": 125740,
+      "width": 0,
+      "height": 0,
+      "duration_sec": 1.3093333333333332,
+      "license": "CC BY-SA 4.0",
+      "summary": "Audio pronunciation file from the Lingua Libre project."
+    },
     {
       "source": "Apple Podcasts (Text Notes Extracted)",
       "title": "Trauma, Inflammation, and Neurodegeneration: A New Framework for Alzheimer's | Dr. Caesar Hernandez, MS, PhD | The Metabolic Link Ep. 87",
@@ -128,7 +125,7 @@
       "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
       "channel": "JJ Medicine",
       "duration_sec": 301,
-      "view_count": 426962,
+      "view_count": 427078,
       "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -141,7 +138,7 @@
       "url": "https://www.youtube.com/watch?v=JYQL7JEsF_4",
       "channel": "Dr Matt & Dr Mike",
       "duration_sec": 237,
-      "view_count": 379761,
+      "view_count": 379989,
       "thumbnail": "https://i.ytimg.com/vi/JYQL7JEsF_4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -156,7 +153,7 @@
       "url": "https://www.youtube.com/watch?v=ApxLTx5M45I",
       "channel": "Dr. Eric Berg DC",
       "duration_sec": 392,
-      "view_count": 785111,
+      "view_count": 785149,
       "thumbnail": "https://i.ytimg.com/vi/ApxLTx5M45I/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -169,7 +166,7 @@
       "url": "https://www.youtube.com/watch?v=YEnxruA-bsk",
       "channel": "JJ Medicine",
       "duration_sec": 301,
-      "view_count": 426962,
+      "view_count": 427078,
       "thumbnail": "https://i.ytimg.com/vi/YEnxruA-bsk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -177,13 +174,13 @@
     {
       "source": "YouTube (Transcript Extracted, Video Deleted/Skipped)",
       "media_kind": "video",
-      "id": "z8L4uE0ZUVg",
-      "title": "Magnesium and Calcium (Part 1): Hypomagnesemia, Function Of Magnesium & Its Deficiency – Dr.Berg",
-      "url": "https://www.youtube.com/watch?v=z8L4uE0ZUVg",
-      "channel": "Dr. Eric Berg DC",
-      "duration_sec": 210,
-      "view_count": 93153,
-      "thumbnail": "https://i.ytimg.com/vi/z8L4uE0ZUVg/hqdefault.jpg",
+      "id": "SYMlKoLJUgU",
+      "title": "Calcium vs Magnesium: The Right Way to Take Them for Bone Health with Osteoporosis",
+      "url": "https://www.youtube.com/watch?v=SYMlKoLJUgU",
+      "channel": "The Bone Builder System",
+      "duration_sec": 560,
+      "view_count": 5276,
+      "thumbnail": "https://i.ytimg.com/vi/SYMlKoLJUgU/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
     },
@@ -195,7 +192,7 @@
       "url": "https://www.youtube.com/watch?v=mH81Q9Dtodc",
       "channel": "Nucleus Medical Media",
       "duration_sec": 260,
-      "view_count": 1515037,
+      "view_count": 1515365,
       "thumbnail": "https://i.ytimg.com/vi/mH81Q9Dtodc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -208,7 +205,7 @@
       "url": "https://www.youtube.com/watch?v=L1W0q1kEof4",
       "channel": "Professor Dave Explains",
       "duration_sec": 475,
-      "view_count": 502463,
+      "view_count": 502631,
       "thumbnail": "https://i.ytimg.com/vi/L1W0q1kEof4/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -221,7 +218,7 @@
       "url": "https://www.youtube.com/watch?v=uOcpsXMJcJk",
       "channel": "TED-Ed",
       "duration_sec": 253,
-      "view_count": 4816122,
+      "view_count": 4816463,
       "thumbnail": "https://i.ytimg.com/vi/uOcpsXMJcJk/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""

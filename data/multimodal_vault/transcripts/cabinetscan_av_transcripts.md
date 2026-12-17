@@ -1,6 +1,6 @@
 # CabinetScan AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-16 14:04:19 UTC`  
+> **Harvested (UTC):** `2026-12-17 09:26:19 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Calcium and Magnesium Absorption Basics – Dr. Berg
@@ -23,11 +23,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Magnesium and Calcium (Part 1): Hypomagnesemia, Function Of Magnesium & Its Deficiency – Dr.Berg
+## Calcium vs Magnesium: The Right Way to Take Them for Bone Health with Osteoporosis
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=z8L4uE0ZUVg
-- **Channel / Show:** Dr. Eric Berg DC
-- **Duration:** 210s
+- **URL:** https://www.youtube.com/watch?v=SYMlKoLJUgU
+- **Channel / Show:** The Bone Builder System
+- **Duration:** 560s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -60,6 +60,33 @@ _Metadata indexed; no spoken transcript available._
 - **Duration:** 253s
 
 _Metadata indexed; no spoken transcript available._
+
+---
+
+## LL-Q1860 (eng)-Aquild-pharmacological.wav
+- **Source:** Wikimedia Commons
+- **URL:** https://upload.wikimedia.org/wikipedia/commons/7/70/LL-Q1860_%28eng%29-Aquild-pharmacological.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- **Duration:** 1s
+
+Audio pronunciation file from the Lingua Libre project.
+
+---
+
+## LL-Q1860 (eng)-Vealhurl-pharmacological.wav
+- **Source:** Wikimedia Commons
+- **URL:** https://upload.wikimedia.org/wikipedia/commons/3/3a/LL-Q1860_%28eng%29-Vealhurl-pharmacological.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- **Duration:** 1s
+
+Audio pronunciation file from the Lingua Libre project.
+
+---
+
+## LL-Q1860 (eng)-Vininn126-pharmacology.wav
+- **Source:** Wikimedia Commons
+- **URL:** https://upload.wikimedia.org/wikipedia/commons/4/40/LL-Q1860_%28eng%29-Vininn126-pharmacology.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- **Duration:** 1s
+
+Audio pronunciation file from the Lingua Libre project.
 
 ---
 

@@ -1,23 +1,23 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-16 14:04:01 UTC`  
+> **Harvested (UTC):** `2026-12-17 09:26:03 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
-
-## 2015 Lamborghini LP610-4
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
-- **Channel / Show:** Playn Elite Trading 
-- **Duration:** 20s
-
-_Metadata indexed; no spoken transcript available._
-
----
 
 ## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=zdVD01CBwow
 - **Channel / Show:** 101 Motors
 - **Duration:** 61s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## 2015 Lamborghini LP610-4
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
+- **Channel / Show:** Playn Elite Trading 
+- **Duration:** 20s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -33,16 +33,6 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Buy or Bye: 2011–2022 Lamborghini Aventador — 6.5L NA V12 With $20K Clutch Bills!
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=Z0XOged4Iis
-- **Channel / Show:** Buy or Bye ?
-- **Duration:** 471s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## Lamborghini Aventador  clutch replacement . Vlog #92
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=OhGVkUUSkWg
@@ -53,13 +43,32 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?
+## Buy or Bye: 2011–2022 Lamborghini Aventador — 6.5L NA V12 With $20K Clutch Bills!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=hCuk-0HKUsE
-- **Channel / Show:** TheCarKraze
-- **Duration:** 412s
+- **URL:** https://www.youtube.com/watch?v=Z0XOged4Iis
+- **Channel / Show:** Buy or Bye ?
+- **Duration:** 471s
 
 _Metadata indexed; no spoken transcript available._
+
+---
+
+## Lamborghini Aventador Gearbox Issues! 
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=W62gKmVN4cc
+- **Channel / Show:** Race Engine Build ltd
+- **Duration:** 247s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## Driver in Stolen Lamborghini Huracan Crashes During High-Speed Police Pursuit in L.A..webm
+- **Source:** Wikimedia Commons
+- **URL:** https://upload.wikimedia.org/wikipedia/commons/c/ca/Driver_in_Stolen_Lamborghini_Huracan_Crashes_During_High-Speed_Police_Pursuit_in_L.A..webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- **Duration:** 562s
+
+Los Angeles, California — On April 6, 2024, at around 4:58 a.m., West Valley Division Patrol officers were traveling west in the 18500 block of Sherman Way. As they approached the intersection of Sherman Way and Reseda Boulevard, they pulled up beside a gray, 2019 Lamborghini Huracan, which was stopped for the red traffic light. The officers saw that the driver was sleeping and immediately reposit
 
 ---
 
@@ -90,21 +99,21 @@ What's the cheap way to get an exotic cars experience? What new or used car can 
 
 ---
 
-## Lamborghini Huracán GT3 EVO2 testing at Monza: Starts, Pit Limiter, Downshifts & Pure V10 Sound!
+## Lamborghini Aventador SVJ 6.5L V12 Engine Idle Sound | Pure Exhaust | Black Screen (3 HOURS)
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=ISYkPu3RC1o
-- **Channel / Show:** 19Bozzy92
-- **Duration:** 1013s
+- **URL:** https://www.youtube.com/watch?v=robWM2SuvGc
+- **Channel / Show:** Sonar Sound BGM
+- **Duration:** 10870s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## NEW Lamborghini Huracan STO Walk-around During Corsa America Rally! | V10 BEAST Startup and SOUND
+## Lamborghini Huracan Acceleration|Revs|Cold Start|POV Drive|V10 Symphony|City Drive
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=DTIiyx3uG1M
-- **Channel / Show:** Everyday Supercar Spotter
-- **Duration:** 319s
+- **URL:** https://www.youtube.com/watch?v=4YlcEeEyHMM
+- **Channel / Show:** Brutal Acceleration
+- **Duration:** 1262s
 
 _Metadata indexed; no spoken transcript available._
 

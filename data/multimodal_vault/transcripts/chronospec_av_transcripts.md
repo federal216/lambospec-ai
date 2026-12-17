@@ -1,6 +1,6 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-16 14:04:37 UTC`  
+> **Harvested (UTC):** `2026-12-17 09:26:35 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
@@ -43,6 +43,16 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
+## How accurate are my watches: Omega, Rolex, Seiko +
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=mYuub_Z5HvQ
+- **Channel / Show:** Adrian Barker
+- **Duration:** 681s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
 ## Timegrapher Tutorial: Explaining Amplitude, Beat Error, And Lift Angle (Weishi No. 1000)
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=5id_Usqe1Ls
@@ -50,34 +60,6 @@ _Metadata indexed; no spoken transcript available._
 - **Duration:** 704s
 
 _Metadata indexed; no spoken transcript available._
-
----
-
-## How Accurate is a Weishi Timegrapher ?
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=vtS1Uh67fKY
-- **Channel / Show:** Watch Repair Tutorials
-- **Duration:** 238s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
-## Stuhrling Tourbillon Movement.ogv
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/4/4e/Stuhrling_Tourbillon_Movement.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 60s
-
-video of one minute revolution of the tourbillon escapement
-
----
-
-## Stührling Original Imperial Tourbillon in Midnight Blue - Movement Spinning.webm
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/9/98/St%C3%BChrling_Original_Imperial_Tourbillon_in_Midnight_Blue_-_Movement_Spinning.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 49s
-
-Stuhrling Original Imperial Tourbillon in midnight blue
 
 ---
 
@@ -90,21 +72,21 @@ This week on the SUPERLATIVE Podcast, host and aBlogtoWatch founder Ariel Adams 
 
 ---
 
-## How the VSF 3235 Is Breaking Trust in Rolex Watches
+## Rolex Automatic cal. 3235 a Look Inside
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=2M4AVuHFTYw
-- **Channel / Show:** Luxury Lounge
-- **Duration:** 580s
+- **URL:** https://www.youtube.com/watch?v=JqiB6RnIzZs
+- **Channel / Show:** Manhattan Watch Service
+- **Duration:** 149s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## OPENING A $600 FAKE ROLEX!
+## How the VSF 3235 Is Breaking Trust in Rolex Watches
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=SR2b1xXppXs
-- **Channel / Show:** Jenni Elle
-- **Duration:** 209s
+- **URL:** https://www.youtube.com/watch?v=2M4AVuHFTYw
+- **Channel / Show:** Luxury Lounge
+- **Duration:** 580s
 
 _Metadata indexed; no spoken transcript available._
 
