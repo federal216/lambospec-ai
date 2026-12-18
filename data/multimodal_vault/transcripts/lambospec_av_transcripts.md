@@ -1,6 +1,6 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-17 09:26:03 UTC`  
+> **Harvested (UTC):** `2026-12-18 09:17:44 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## 2015 Lamborghini Huracan LP 610-4 for sale in Tempe, AZ
@@ -23,21 +23,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## What It Actually Costs to Own a Supercar for One Year
+## 2015 Lamborghini Huracan Startup
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=vPWxn0itQc8
-- **Channel / Show:** The Price of Luxury
-- **Duration:** 845s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
-## Lamborghini Aventador  clutch replacement . Vlog #92
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=OhGVkUUSkWg
-- **Channel / Show:** German AutoHaus
-- **Duration:** 895s
+- **URL:** https://www.youtube.com/watch?v=kReZg_t3iRE
+- **Channel / Show:** Sherwood Motorcars
+- **Duration:** 28s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -53,11 +43,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Lamborghini Aventador Gearbox Issues! 
+## Lamborghini Aventador  clutch replacement . Vlog #92
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=W62gKmVN4cc
-- **Channel / Show:** Race Engine Build ltd
-- **Duration:** 247s
+- **URL:** https://www.youtube.com/watch?v=OhGVkUUSkWg
+- **Channel / Show:** German AutoHaus
+- **Duration:** 895s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## Why Does The Lamborghini Aventador Use a Single-Clutch Gearbox?
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=hCuk-0HKUsE
+- **Channel / Show:** TheCarKraze
+- **Duration:** 412s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -69,6 +69,33 @@ _Metadata indexed; no spoken transcript available._
 - **Duration:** 562s
 
 Los Angeles, California — On April 6, 2024, at around 4:58 a.m., West Valley Division Patrol officers were traveling west in the 18500 block of Sherman Way. As they approached the intersection of Sherman Way and Reseda Boulevard, they pulled up beside a gray, 2019 Lamborghini Huracan, which was stopped for the red traffic light. The officers saw that the driver was sleeping and immediately reposit
+
+---
+
+## Lamborghini Centenario - engine and exhaust sound (YouTube nfAhWsi3HSU).opus
+- **Source:** Wikimedia Commons
+- **URL:** https://upload.wikimedia.org/wikipedia/commons/3/3a/Lamborghini_Centenario_-_engine_and_exhaust_sound_%28YouTube_nfAhWsi3HSU%29.opus?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- **Duration:** 541s
+
+Lamborghini Centenario engine and exhaust sound (start-up, revving or acceleration). Audio track of a video by Ade Reeves on YouTube.
+
+---
+
+## Lamborghini Countach - engine and exhaust sound (YouTube uYv1l31kgKc).opus
+- **Source:** Wikimedia Commons
+- **URL:** https://upload.wikimedia.org/wikipedia/commons/5/5c/Lamborghini_Countach_-_engine_and_exhaust_sound_%28YouTube_uYv1l31kgKc%29.opus?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- **Duration:** 102s
+
+Lamborghini Countach engine and exhaust sound (start-up, revving or acceleration). Audio track of a video by automobilemusicengines on YouTube.
+
+---
+
+## Lamborghini Espada - engine and exhaust sound (YouTube 3D3ryefwttM).opus
+- **Source:** Wikimedia Commons
+- **URL:** https://upload.wikimedia.org/wikipedia/commons/c/c2/Lamborghini_Espada_-_engine_and_exhaust_sound_%28YouTube_3D3ryefwttM%29.opus?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+- **Duration:** 60s
+
+Lamborghini Espada engine and exhaust sound (start-up, revving or acceleration). Audio track of a video by NICKATION on YouTube.
 
 ---
 
@@ -99,21 +126,21 @@ What's the cheap way to get an exotic cars experience? What new or used car can 
 
 ---
 
-## Lamborghini Aventador SVJ 6.5L V12 Engine Idle Sound | Pure Exhaust | Black Screen (3 HOURS)
+## Lamborghini Huracán GT3 EVO2 testing at Monza: Starts, Pit Limiter, Downshifts & Pure V10 Sound!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=robWM2SuvGc
-- **Channel / Show:** Sonar Sound BGM
-- **Duration:** 10870s
+- **URL:** https://www.youtube.com/watch?v=ISYkPu3RC1o
+- **Channel / Show:** 19Bozzy92
+- **Duration:** 1013s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Lamborghini Huracan Acceleration|Revs|Cold Start|POV Drive|V10 Symphony|City Drive
+## NEW Lamborghini Huracan STO Walk-around During Corsa America Rally! | V10 BEAST Startup and SOUND
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=4YlcEeEyHMM
-- **Channel / Show:** Brutal Acceleration
-- **Duration:** 1262s
+- **URL:** https://www.youtube.com/watch?v=DTIiyx3uG1M
+- **Channel / Show:** Everyday Supercar Spotter
+- **Duration:** 319s
 
 _Metadata indexed; no spoken transcript available._
 

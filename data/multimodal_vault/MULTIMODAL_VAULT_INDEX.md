@@ -1,6 +1,6 @@
 # Multimodal Intelligence Vault (Text-Only Descriptions, Transcripts & PDF Insights)
 
-> **Last Harvested:** `2026-12-17 09:26:35 UTC`  
+> **Last Harvested:** `2026-12-18 09:18:22 UTC`  
 > **Scope:** LamboSpec AI, CabinetScan AI, ChronoSpec AI  
 > **Private Repo Target:** `federal216/lambospec-ai`  
 > **Media Storage Policy:** ZERO archived image/video/audio binaries. Visual & long-form A/V sources are converted into detailed written descriptions, transcripts, and PDF improvement takeaways only.
@@ -9,13 +9,13 @@
 
 | AI System | Text Desc | Audio | Videos | Transcripts | Text Vaults |
 |---|---:|---:|---:|---:|---|
-| **LamboSpec AI** | 0 | 5 | 7 | 4 | `descriptions/lambospec_images_descriptions.md` & `transcripts/lambospec_av_transcripts.md` |
-| **CabinetScan AI** | 3 | 7 | 6 | 5 | `descriptions/cabinetscan_images_descriptions.md` & `transcripts/cabinetscan_av_transcripts.md` |
-| **ChronoSpec AI** | 6 | 3 | 6 | 1 | `descriptions/chronospec_images_descriptions.md` & `transcripts/chronospec_av_transcripts.md` |
+| **LamboSpec AI** | 3 | 8 | 7 | 7 | `descriptions/lambospec_images_descriptions.md` & `transcripts/lambospec_av_transcripts.md` |
+| **CabinetScan AI** | 9 | 7 | 8 | 7 | `descriptions/cabinetscan_images_descriptions.md` & `transcripts/cabinetscan_av_transcripts.md` |
+| **ChronoSpec AI** | 3 | 4 | 8 | 4 | `descriptions/chronospec_images_descriptions.md` & `transcripts/chronospec_av_transcripts.md` |
 
 ## 2. GitHub Storage Monitor (Zero Media Archive Enforced)
 
-- **Working Tree Size:** `32.3 MB`
+- **Working Tree Size:** `32.32 MB`
 - **Git History (`.git`) Size:** `14.42 MB`
 - **Thumbnails Folder Size:** `0.0 MB` (Target: `0.0 MB`)
 - **Text-Only Policy Active:** `True`
