@@ -1,6 +1,6 @@
 # CabinetScan AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-18 09:18:04 UTC`  
+> **Harvested (UTC):** `2026-12-19 08:59:05 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Calcium and Magnesium Absorption Basics – Dr. Berg
@@ -43,16 +43,6 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## How does your body process medicine? - Céline Valéry
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=uOcpsXMJcJk
-- **Channel / Show:** TED-Ed
-- **Duration:** 253s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## Pharmacokinetics: How Drugs Move Through the Body
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=L1W0q1kEof4
@@ -63,48 +53,13 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Endocytosis-as-a-Biological-Response-in-Receptor-Pharmacology-Evaluation-by-Fluorescence-Microscopy-pone.0122604.s008.ogv
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/b/bc/Endocytosis-as-a-Biological-Response-in-Receptor-Pharmacology-Evaluation-by-Fluorescence-Microscopy-pone.0122604.s008.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 8s
+## How does your body process medicine? - Céline Valéry
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=uOcpsXMJcJk
+- **Channel / Show:** TED-Ed
+- **Duration:** 253s
 
-Real time images from Flp-In HEK 203 cells transiently expressing DOP-YFP receptors. Cells were treated with 10 µM of DTLET for 30 minutes. Images were acquired every 2 minutes. Clock in the top left corner indicates real elapsed time in minutes.
-
----
-
-## Endocytosis-as-a-Biological-Response-in-Receptor-Pharmacology-Evaluation-by-Fluorescence-Microscopy-pone.0122604.s009.ogv
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/1/13/Endocytosis-as-a-Biological-Response-in-Receptor-Pharmacology-Evaluation-by-Fluorescence-Microscopy-pone.0122604.s009.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 8s
-
-Real time images from HeLa cells transiently expressing MOP-YFP receptors. Cells were treated with 10 µM of DAMGO for 15 minutes and images were acquired every 1 minute. Clock in the top left corner indicates real elapsed time in minutes.
-
----
-
-## LL-Q1860 (eng)-Aquild-pharmacological.wav
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/7/70/LL-Q1860_%28eng%29-Aquild-pharmacological.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 1s
-
-Audio pronunciation file from the Lingua Libre project.
-
----
-
-## LL-Q1860 (eng)-Vealhurl-pharmacological.wav
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/3/3a/LL-Q1860_%28eng%29-Vealhurl-pharmacological.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 1s
-
-Audio pronunciation file from the Lingua Libre project.
-
----
-
-## LL-Q1860 (eng)-Vininn126-pharmacology.wav
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/4/40/LL-Q1860_%28eng%29-Vininn126-pharmacology.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 1s
-
-Audio pronunciation file from the Lingua Libre project.
+_Metadata indexed; no spoken transcript available._
 
 ---
 

@@ -1,61 +1,15 @@
 {
   "system": "chronospec",
   "display_name": "ChronoSpec AI",
-  "harvested_at_utc": "2026-12-18T09:18:22.403933+00:00",
+  "harvested_at_utc": "2026-12-19T08:59:22.619622+00:00",
   "counts": {
-    "images_indexed": 3,
+    "images_indexed": 0,
     "images_shrunk_webp": 0,
     "audio_indexed": 4,
-    "videos_indexed": 8,
-    "items_with_text_transcript_or_notes": 4
+    "videos_indexed": 6,
+    "items_with_text_transcript_or_notes": 2
   },
-  "images": [
-    {
-      "source": "Wikimedia Commons",
-      "title": "Rolex-Submariner.jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Rolex-Submariner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Rolex-Submariner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex-Submariner.jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 59096,
-      "width": 550,
-      "height": 826,
-      "duration_sec": null,
-      "license": "Public domain",
-      "summary": "Rolex Submariner-Date model 16610, with a water resistance of 300 meters (1000 feet). The model 16610 was produced from the year 1989 to 2010. The Rolex Submariner 16610 was introduced in 1989 as the successor to the 168000. Since 1999 it is fitted with a SuperLuminova dial. Eearlier watches had the Luminova and Tritium dials. Tritium dials can be identified by a 'Swiss-T<25' signature at six o'cl",
-      "text_description": "Title: Rolex-Submariner.jpg | Visual Context: Rolex Submariner-Date model 16610, with a water resistance of 300 meters (1000 feet). The model 16610 was produced from the year 1989 to 2010. The Rolex Submariner 16610 was introduced in 1989 as the successor to the 168000. Since 1999 it is fitted with a SuperLuminova dial. Eearlier watches had the Luminova and Tritium dials. Tritium dials can be identified by a 'Swiss-T<25' signature at six o'cl | Source Dimensions: 550x826 (image/jpeg) | Attribution: Public domain"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "Rolex Submariner 300m Chonometer.jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Rolex_Submariner_300m_Chonometer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Rolex_Submariner_300m_Chonometer.jpg/960px-Rolex_Submariner_300m_Chonometer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex_Submariner_300m_Chonometer.jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 204697,
-      "width": 1134,
-      "height": 753,
-      "duration_sec": null,
-      "license": "CC BY-SA 3.0",
-      "summary": "Rolex Submariner 300m Chonometer",
-      "text_description": "Title: Rolex Submariner 300m Chonometer.jpg | Visual Context: Rolex Submariner 300m Chonometer | Source Dimensions: 1134x753 (image/jpeg) | Attribution: CC BY-SA 3.0"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "Rolex Submariner and GMT Master II.jpg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Rolex_Submariner_and_GMT_Master_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Rolex_Submariner_and_GMT_Master_II.jpg/960px-Rolex_Submariner_and_GMT_Master_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Rolex_Submariner_and_GMT_Master_II.jpg",
-      "mime": "image/jpeg",
-      "original_size_bytes": 1104105,
-      "width": 1905,
-      "height": 2540,
-      "duration_sec": null,
-      "license": "CC BY-SA 4.0",
-      "summary": "Rolex Submariner reference16610LV and GMT Master II reference 16710.",
-      "text_description": "Title: Rolex Submariner and GMT Master II.jpg | Visual Context: Rolex Submariner reference16610LV and GMT Master II reference 16710. | Source Dimensions: 1905x2540 (image/jpeg) | Attribution: CC BY-SA 4.0"
-    }
-  ],
+  "images": [],
   "audio": [
     {
       "source": "Apple Podcasts (Text Notes Extracted)",
@@ -83,7 +37,7 @@
       "url": "https://www.youtube.com/watch?v=JqiB6RnIzZs",
       "channel": "Manhattan Watch Service",
       "duration_sec": 149,
-      "view_count": 198729,
+      "view_count": 198774,
       "thumbnail": "https://i.ytimg.com/vi/JqiB6RnIzZs/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -96,7 +50,7 @@
       "url": "https://www.youtube.com/watch?v=2M4AVuHFTYw",
       "channel": "Luxury Lounge",
       "duration_sec": 580,
-      "view_count": 38064,
+      "view_count": 38208,
       "thumbnail": "https://i.ytimg.com/vi/2M4AVuHFTYw/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -111,7 +65,7 @@
       "url": "https://www.youtube.com/watch?v=WFNSatG8Avo",
       "channel": "Broke Watch Fanatic",
       "duration_sec": 470,
-      "view_count": 22401,
+      "view_count": 22576,
       "thumbnail": "https://i.ytimg.com/vi/WFNSatG8Avo/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -124,7 +78,7 @@
       "url": "https://www.youtube.com/watch?v=oYY0bI_Aiqc",
       "channel": "Wristcheck",
       "duration_sec": 502,
-      "view_count": 3928444,
+      "view_count": 3931514,
       "thumbnail": "https://i.ytimg.com/vi/oYY0bI_Aiqc/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -137,7 +91,7 @@
       "url": "https://www.youtube.com/watch?v=Z4cKJp5cpn8",
       "channel": "Oisín O Malley",
       "duration_sec": 1299,
-      "view_count": 3304510,
+      "view_count": 3304591,
       "thumbnail": "https://i.ytimg.com/vi/Z4cKJp5cpn8/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -150,7 +104,7 @@
       "url": "https://www.youtube.com/watch?v=x1XPx9uIzRM",
       "channel": "Watch Repair Tutorials",
       "duration_sec": 1240,
-      "view_count": 93346,
+      "view_count": 93405,
       "thumbnail": "https://i.ytimg.com/vi/x1XPx9uIzRM/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -163,7 +117,7 @@
       "url": "https://www.youtube.com/watch?v=mYuub_Z5HvQ",
       "channel": "Adrian Barker",
       "duration_sec": 681,
-      "view_count": 226498,
+      "view_count": 227668,
       "thumbnail": "https://i.ytimg.com/vi/mYuub_Z5HvQ/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
@@ -176,38 +130,10 @@
       "url": "https://www.youtube.com/watch?v=5id_Usqe1Ls",
       "channel": "The 1010 Watch Club",
       "duration_sec": 704,
-      "view_count": 169228,
+      "view_count": 169312,
       "thumbnail": "https://i.ytimg.com/vi/5id_Usqe1Ls/hqdefault.jpg",
       "transcript_chars": 0,
       "transcript_text": ""
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "Stuhrling Tourbillon Movement.ogv",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Stuhrling_Tourbillon_Movement.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Stuhrling_Tourbillon_Movement.ogv/960px-Stuhrling_Tourbillon_Movement.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Stuhrling_Tourbillon_Movement.ogv",
-      "mime": "application/ogg",
-      "original_size_bytes": 24339906,
-      "width": 1280,
-      "height": 720,
-      "duration_sec": 59.958333333333336,
-      "license": "CC BY-SA 2.0",
-      "summary": "video of one minute revolution of the tourbillon escapement"
-    },
-    {
-      "source": "Wikimedia Commons",
-      "title": "Wiki planetimer mechanics.webm",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Wiki_planetimer_mechanics.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Wiki_planetimer_mechanics.webm/500px-Wiki_planetimer_mechanics.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Wiki_planetimer_mechanics.webm",
-      "mime": "video/webm",
-      "original_size_bytes": 14735395,
-      "width": 914,
-      "height": 720,
-      "duration_sec": 60.056000000000004,
-      "license": "CC BY-SA 4.0",
-      "summary": "Movement in resonance tourbillon mechical planetimer watch."
     }
   ]
 }

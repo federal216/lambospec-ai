@@ -1,6 +1,6 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-18 09:18:22 UTC`  
+> **Harvested (UTC):** `2026-12-19 08:59:22 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
@@ -60,24 +60,6 @@ _Metadata indexed; no spoken transcript available._
 - **Duration:** 704s
 
 _Metadata indexed; no spoken transcript available._
-
----
-
-## Stuhrling Tourbillon Movement.ogv
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/4/4e/Stuhrling_Tourbillon_Movement.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 60s
-
-video of one minute revolution of the tourbillon escapement
-
----
-
-## Wiki planetimer mechanics.webm
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/e/e6/Wiki_planetimer_mechanics.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 60s
-
-Movement in resonance tourbillon mechical planetimer watch.
 
 ---
 
