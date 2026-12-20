@@ -1,6 +1,6 @@
 # ChronoSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-19 08:59:22 UTC`  
+> **Harvested (UTC):** `2026-12-20 09:08:53 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## Real vs Fake Rolex Submariner: Don’t Get Scammed!
@@ -13,21 +13,21 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane
-- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=oYY0bI_Aiqc
-- **Channel / Show:** Wristcheck
-- **Duration:** 502s
-
-_Metadata indexed; no spoken transcript available._
-
----
-
 ## REAL vs FAKE ROLEX - SUBMARINER 116610 LN | Oisin O Malley
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
 - **URL:** https://www.youtube.com/watch?v=Z4cKJp5cpn8
 - **Channel / Show:** Oisín O Malley
 - **Duration:** 1299s
+
+_Metadata indexed; no spoken transcript available._
+
+---
+
+## The BEST Rolex SUPER-CLONE? | This Fake Submariner Is Insane
+- **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
+- **URL:** https://www.youtube.com/watch?v=oYY0bI_Aiqc
+- **Channel / Show:** Wristcheck
+- **Duration:** 502s
 
 _Metadata indexed; no spoken transcript available._
 

@@ -1,6 +1,6 @@
 # LamboSpec AI — Audio & Video Transcripts Vault
 
-> **Harvested (UTC):** `2026-12-19 08:58:48 UTC`  
+> **Harvested (UTC):** `2026-12-20 09:08:18 UTC`  
 > **Mode:** Spoken Transcripts & Technical Notes Extracted; Heavy Audio/Video Binaries Deleted
 
 ## 2015 Lamborghini Huracan Walkaround
@@ -23,11 +23,11 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## 2015 Lamborghini LP610-4
+## 2024 Lamborghini Huracan STO Walkaround
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=ndPUOCn5oso
-- **Channel / Show:** Playn Elite Trading 
-- **Duration:** 20s
+- **URL:** https://www.youtube.com/watch?v=ccmc8fG2xIU
+- **Channel / Show:** Sherwood Motorcars
+- **Duration:** 341s
 
 _Metadata indexed; no spoken transcript available._
 
@@ -63,15 +63,6 @@ _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Driver in Stolen Lamborghini Huracan Crashes During High-Speed Police Pursuit in L.A..webm
-- **Source:** Wikimedia Commons
-- **URL:** https://upload.wikimedia.org/wikipedia/commons/c/ca/Driver_in_Stolen_Lamborghini_Huracan_Crashes_During_High-Speed_Police_Pursuit_in_L.A..webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-- **Duration:** 562s
-
-Los Angeles, California — On April 6, 2024, at around 4:58 a.m., West Valley Division Patrol officers were traveling west in the 18500 block of Sherman Way. As they approached the intersection of Sherman Way and Reseda Boulevard, they pulled up beside a gray, 2019 Lamborghini Huracan, which was stopped for the red traffic light. The officers saw that the driver was sleeping and immediately reposit
-
----
-
 ## The Real Report - Tony Yayo & Uncle Murda Go Luxury Car Shopping at AutoBahn Exotics
 - **Source:** Apple Podcasts (Text Notes Extracted)
 - **URL:** https://podcasts.apple.com/us/podcast/the-real-report-tony-yayo-uncle-murda-go-luxury-car/id1812462068?i=1000763846124&uo=4
@@ -99,21 +90,21 @@ What's the cheap way to get an exotic cars experience? What new or used car can 
 
 ---
 
-## Lamborghini Huracan Acceleration|Revs|Cold Start|POV Drive|V10 Symphony|City Drive
+## Lamborghini Huracán GT3 EVO2 testing at Monza: Starts, Pit Limiter, Downshifts & Pure V10 Sound!
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=4YlcEeEyHMM
-- **Channel / Show:** Brutal Acceleration
-- **Duration:** 1262s
+- **URL:** https://www.youtube.com/watch?v=ISYkPu3RC1o
+- **Channel / Show:** 19Bozzy92
+- **Duration:** 1013s
 
 _Metadata indexed; no spoken transcript available._
 
 ---
 
-## Huracan Performante Startup + Rev
+## NEW Lamborghini Huracan STO Walk-around During Corsa America Rally! | V10 BEAST Startup and SOUND
 - **Source:** YouTube (Transcript Extracted, Video Deleted/Skipped)
-- **URL:** https://www.youtube.com/watch?v=o_WXsvAlGHA
-- **Channel / Show:** People Like Cars
-- **Duration:** 12s
+- **URL:** https://www.youtube.com/watch?v=DTIiyx3uG1M
+- **Channel / Show:** Everyday Supercar Spotter
+- **Duration:** 319s
 
 _Metadata indexed; no spoken transcript available._
 

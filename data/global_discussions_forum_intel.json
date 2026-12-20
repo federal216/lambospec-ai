@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Lamborghini Global Owner Forums & Community Intelligence Registry",
-    "last_updated": "2026-12-19T08:58:31.207695+00:00",
+    "last_updated": "2026-12-20T09:08:02.695893+00:00",
     "monitored_communities": [
       "Lamborghini-Talk (Primary Global Registry & DIY Maintenance)",
       "FerrariChat (Exotic Cross-Shoppers & PPI Discussions)",
@@ -137,8 +137,29 @@
         "topic": "Huracan Common Issues",
         "query": "site:lamborghini-talk.com Huracan common problems maintenance costs"
       },
-      "results": [],
-      "crawled_at": "2026-12-19T08:57:56.291510+00:00"
+      "results": [
+        {
+          "title": "Huracan Maintenance Cost | Lamborghini Talk",
+          "snippet": "Hey guys, I'm new here and I'm glad to say I've reached the point in my life where I am able to purchase my first exotic car and I have decided to go with theHuracan. Although the actuallymaintenancecostsaren't really an issue, I would still like to know what some dealers charge per hour, oil changes, part replacement as well as services. I have a general idea, however I would like to hear ...",
+          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fhuracan%2Dmaintenance%2Dcost.109338%2F&rut=56f8d0fadedbd44848c02ec8309e358b7db8c6f4f7e37a665620b216576a7c44"
+        },
+        {
+          "title": "Huracan EVO Maintenance/Service costs - Lamborghini Talk",
+          "snippet": "HuracanEVOMaintenance/Servicecosts1 reading Jump to Latest 19K views 42 replies 11 participants last post by 2006m5 Mar 18, 2025",
+          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fhuracan%2Devo%2Dmaintenance%2Dservice%2Dcosts.226875%2F&rut=8f882d5f7ad6e06bb14ed2e5a9c6b6b39598656e87959d09b88d6c0315e9e491"
+        },
+        {
+          "title": "Maintenance cost questions - Lamborghini Talk",
+          "snippet": "If somaintenancealone is cheap, labor is free. Buying from the dealer you are asking to be spanked, brand new can be expensive, even more expensive if you have a dealer do it. You can buy some stuff used on ebay, or buy audi parts. Also look up Scuderia for parts prices. Parts alone below. Fogged tail light +-$800 (used) Serpentine belt ...",
+          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fmaintenance%2Dcost%2Dquestions.234448%2F&rut=ea9e81b59b4ebc75bbf75e906e259eaddd674968ae867ed4cac366fbdaef4784"
+        },
+        {
+          "title": "How much does maintenance cost on a lamborghini huracan?",
+          "snippet": "How much does itcostto maintain aLamborghiniHuracanfor a year, if bought used? WithmaintenanceI mean absolutely everything fuel, insurance, service, oil change etc... Lets say I want to buy a usedLamborghiniHuracanfor around 230.000 USD. If a buy in cash, which probably is the best...",
+          "url": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.lamborghini%2Dtalk.com%2Fthreads%2Fhow%2Dmuch%2Ddoes%2Dmaintenance%2Dcost%2Don%2Da%2Dlamborghini%2Dhuracan.221354%2F&rut=590c407b4b51b52ac5c55c12e802dc7386d76f6b99c17dd3601617df2d1c230d"
+        }
+      ],
+      "crawled_at": "2026-12-20T09:07:31.913110+00:00"
     },
     {
       "target": {
@@ -147,7 +168,7 @@
         "query": "site:lamborghini-talk.com Huracan MagneRide leak CCB rotor wear"
       },
       "results": [],
-      "crawled_at": "2026-12-19T08:57:57.907860+00:00"
+      "crawled_at": "2026-12-20T09:07:32.958583+00:00"
     },
     {
       "target": {
@@ -156,7 +177,7 @@
         "query": "site:lamborghini-talk.com Aventador ISR clutch shudder release bearing cost"
       },
       "results": [],
-      "crawled_at": "2026-12-19T08:57:59.402907+00:00"
+      "crawled_at": "2026-12-20T09:07:34.325993+00:00"
     },
     {
       "target": {
@@ -165,7 +186,7 @@
         "query": "site:lamborghini-talk.com Gallardo e-gear snap reading clutch wear"
       },
       "results": [],
-      "crawled_at": "2026-12-19T08:58:00.312625+00:00"
+      "crawled_at": "2026-12-20T09:07:35.342105+00:00"
     },
     {
       "target": {
@@ -174,7 +195,7 @@
         "query": "site:lamborghini-talk.com Murcielago clutch replacement rear main seal"
       },
       "results": [],
-      "crawled_at": "2026-12-19T08:58:01.754733+00:00"
+      "crawled_at": "2026-12-20T09:07:36.378131+00:00"
     },
     {
       "target": {
@@ -183,7 +204,7 @@
         "query": "site:lamborghini-talk.com Diablo VT SV overheating wiring harness"
       },
       "results": [],
-      "crawled_at": "2026-12-19T08:58:02.916699+00:00"
+      "crawled_at": "2026-12-20T09:07:37.389243+00:00"
     },
     {
       "target": {
@@ -192,7 +213,7 @@
         "query": "site:lamborghini-talk.com Urus battery drain coolant leak thermostat"
       },
       "results": [],
-      "crawled_at": "2026-12-19T08:58:04.307714+00:00"
+      "crawled_at": "2026-12-20T09:07:38.344308+00:00"
     },
     {
       "target": {
@@ -201,7 +222,7 @@
         "query": "site:lamborghini-talk.com Revuelto delivery issues problems recall 2025 2026"
       },
       "results": [],
-      "crawled_at": "2026-12-19T08:58:05.561769+00:00"
+      "crawled_at": "2026-12-20T09:07:39.320192+00:00"
     },
     {
       "target": {
@@ -210,7 +231,7 @@
         "query": "site:lamborghini-talk.com Temerario V8 hybrid order waitlist allocation"
       },
       "results": [],
-      "crawled_at": "2026-12-19T08:58:06.764345+00:00"
+      "crawled_at": "2026-12-20T09:07:40.355089+00:00"
     },
     {
       "target": {
@@ -219,7 +240,7 @@
         "query": "site:ferrarichat.com Lamborghini vs Ferrari Huracan 488 reliability PPI"
       },
       "results": [],
-      "crawled_at": "2026-12-19T08:58:08.016941+00:00"
+      "crawled_at": "2026-12-20T09:07:41.428191+00:00"
     },
     {
       "target": {
@@ -228,7 +249,7 @@
         "query": "site:pistonheads.com Lamborghini ownership running costs maintenance"
       },
       "results": [],
-      "crawled_at": "2026-12-19T08:58:09.571134+00:00"
+      "crawled_at": "2026-12-20T09:07:42.671214+00:00"
     },
     {
       "target": {
@@ -237,7 +258,7 @@
         "query": "reddit r/lamborghini daily driving reliability ownership cost"
       },
       "results": [],
-      "crawled_at": "2026-12-19T08:58:11.110036+00:00"
+      "crawled_at": "2026-12-20T09:07:43.915222+00:00"
     }
   ]
 }
