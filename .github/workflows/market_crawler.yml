@@ -1,16 +1,10 @@
-name: 24/7 Supercar Market Crawler & Intelligence
+name: Monthly Supercar Market Crawler & Intelligence
 
 on:
   schedule:
-    # Runs once every 24 hours (daily at 03:00 UTC)
-    - cron: '0 3 * * *'
+    # Runs once a month on the 28th at 03:10 UTC (06:10 TRT)
+    - cron: '10 3 28 * *'
   workflow_dispatch: # Allows manual trigger from GitHub UI anytime
-  push:
-    branches:
-      - main
-    paths:
-      - 'engine/**'
-      - 'data/**'
 
 permissions:
   contents: write
@@ -19,6 +13,7 @@ jobs:
   crawl_and_analyze:
     name: Run Autonomous Market Intelligence Engine
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
