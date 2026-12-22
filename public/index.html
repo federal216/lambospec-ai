@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -13,6 +13,7 @@
   <meta name="language" content="English">
   <meta name="author" content="LamboSpec AI Intelligence Systems">
   <link rel="canonical" href="https://federal216.github.io/lambospec-ai/">
+  <link rel="icon" type="image/jpeg" href="presenter_poster.jpg">
 
   <!-- Apple iOS & Safari Dedicated Optimization (iPhone / iPad / Mac) -->
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -880,6 +881,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -1028,7 +1030,6 @@
             
             <video id="briefingVideo" class="w-full h-full object-cover" poster="presenter_poster.jpg" playsinline preload="metadata" controls>
               <source src="lambospec_vip_female_presenter.mp4" type="video/mp4">
-              <source src="public/lambospec_vip_female_presenter.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
 
@@ -1200,7 +1201,10 @@
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
-            <label class="block text-xs font-black uppercase tracking-wider text-amber-400 mb-2 font-mono">① Model (106 Supported):</label>
+            <label class="flex items-center justify-between text-xs font-black uppercase tracking-wider text-amber-400 mb-2 font-mono">
+              <span>① Model (106 Supported):</span>
+              <a href="models/" class="text-[11px] font-semibold lowercase text-zinc-400 hover:text-amber-300 underline">all 106 guides &rarr;</a>
+            </label>
             <select id="modelSelect" class="w-full bg-[#090b10] border-2 border-amber-500/40 hover:border-amber-400 focus:border-amber-400 focus:ring-2 focus:ring-amber-500/20 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none font-semibold transition-all cursor-pointer shadow-[inset_0_2px_4px_rgba(0,0,0,0.8)]">
                   <option value="huracan_lp610_4">Lamborghini Huracán LP610-4</option>
                   <option value="huracan_lp580_2">Lamborghini Huracán LP580-2 (RWD)</option>
@@ -1432,10 +1436,13 @@
             </div>
           </div>
 
+          <!-- BLURRED PAGE-1 DOSSIER PREVIEW (BEFORE PAYMENT) -->
+          <div id="lamboResultsDocPreview" class="mb-6"></div>
+
           <!-- UNLOCK FULL 8-PAGE DOSSIER & POLAR CHECKOUT -->
           <div class="bg-gradient-to-r from-orange-950/50 to-amber-950/40 border border-orange-500/40 p-6 rounded-2xl text-center relative overflow-hidden">
             <span class="text-xs font-mono uppercase tracking-wider bg-orange-500/20 text-orange-400 border border-orange-500/30 px-3 py-1 rounded-full font-bold">
-              Comprehensive 10–15 Page Master PDF & Dealer Script (Min 10 Pgs Guaranteed)
+              Comprehensive 10-Page Master PDF &amp; Dealer Script
             </span>
             <h4 class="text-2xl font-black text-white mt-3">Unlock Full Lamborghini Negotiation Dossier</h4>
             <p class="text-xs sm:text-sm text-zinc-300 max-w-xl mx-auto mt-2">
@@ -1446,9 +1453,9 @@
                 Unlock Full Report — $79
               </button>
               <a href="sample_report.pdf" target="_blank" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-zinc-900/90 hover:bg-zinc-800 text-zinc-200 font-bold text-xs uppercase tracking-wider border border-zinc-700 transition flex items-center justify-center space-x-2">
-                <span>📄 Preview Sample 10–15 Page Master Dossier (PDF)</span>
+                <span>📄 Preview Sample 10-Page Master Dossier (PDF)</span>
               </a>
-              <span class="text-xs text-zinc-400 font-mono">Instant PDF & WhatsApp delivery · 100% Money-back Guarantee</span>
+              <span class="text-xs text-zinc-400 font-mono">Instant PDF &amp; Email delivery · 14-Day Money-Back Guarantee</span>
             </div>
           </div>
 
@@ -1910,11 +1917,11 @@
       </div>
 
       <!-- Item Summary Box -->
-      <div class="bg-zinc-950/80 border border-zinc-800 rounded-2xl p-4 mb-6">
+      <div class="bg-zinc-950/80 border border-zinc-800 rounded-2xl p-4 mb-5">
         <div class="flex items-center justify-between pb-3 border-b border-zinc-800/80">
           <div>
             <div class="font-bold text-white text-sm">Full Pre-Purchase Negotiation Dossier</div>
-            <div class="text-xs text-zinc-400 font-mono mt-0.5">2016 Lamborghini Huracán LP610-4</div>
+            <div id="lamboModalItemModel" class="text-xs text-zinc-400 font-mono mt-0.5">2016 Lamborghini Huracán LP610-4</div>
           </div>
           <div class="text-right">
             <span class="text-2xl font-black text-white font-mono">$79.00</span>
@@ -1943,6 +1950,8 @@
 
       <!-- Checkout Forms Container -->
       <div id="checkoutFormContainer">
+        <!-- Blurred Page-1 Preview Inside Checkout -->
+        <div id="lamboModalDocPreview" class="mb-5"></div>
         <!-- Customer Email Input -->
         <div class="mb-5">
           <div class="flex items-center justify-between mb-1.5">
@@ -2314,13 +2323,13 @@
       const paymentId = p.get('payment_id') || p.get('paymentId') || '';
       let pending = {};
       try { pending = JSON.parse(localStorage.getItem(LAMBO_PENDING_KEY) || '{}'); } catch {}
-      const sessionId = p.get('session_id') || pending.sessionId || '';
+      const sessionId = p.get('session_id') || p.get('membership_id') || pending.sessionId || '';
       const isWhopReturn = p.get('whop_paid') === 'true';
       const isDodoReturn = Boolean(p.get('dodo_paid') === 'true' || p.get('payment_success') === 'true' || p.get('status') === 'success' || paymentId);
 
       if (!isWhopReturn && !isDodoReturn) return;
 
-      if (!isWhopReturn) {
+      if (isWhopReturn || isDodoReturn) {
         if (!paymentId && !sessionId) return;
         try {
           const vRes = await fetch(getLamboApiUrl('/api/verify-payment'), {
@@ -2328,23 +2337,26 @@
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
               productKey: 'lambospec',
-              paymentMethod: 'dodo',
+              paymentMethod: isWhopReturn ? 'whop' : 'dodo',
               paymentId,
-              sessionId
+              sessionId,
+              customerEmail: pending.email || getLamboCustomerEmail()
             })
           });
           const vData = await vRes.json().catch(() => ({}));
           if (!vRes.ok || !vData.verified) {
-            console.warn('Dodo payment verification pending or unconfirmed:', vData);
+            console.warn('LamboSpec payment verification pending or unconfirmed:', vData);
             return;
           }
         } catch (err) {
-          console.warn('Dodo payment verify request failed:', err);
+          console.warn('LamboSpec payment verify request failed:', err);
           return;
         }
       }
 
       paymentVerified = true;
+      const resPrevEl = document.getElementById('lamboResultsDocPreview');
+      if (resPrevEl) resPrevEl.classList.add('hidden');
       setTimeout(function() {
         if (typeof openCheckoutModal === 'function') openCheckoutModal();
         var container = document.getElementById('checkoutFormContainer');
@@ -2485,12 +2497,92 @@
 
       document.getElementById('resFair').innerText = '$' + Math.round(fairPrice).toLocaleString();
       document.getElementById('resCut').innerText = '-$' + Math.round(cut).toLocaleString();
+      renderLamboDocPreview();
 
       results.scrollIntoView({ behavior: 'smooth' });
     }
 
+    function escapeLamboHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
+    }
+
+    function buildLamboPageOnePreviewMarkup(compact = false) {
+      if (paymentVerified) return '';
+      const sel = document.getElementById('modelSelect');
+      const modelName = sel && sel.selectedIndex >= 0 ? sel.options[sel.selectedIndex].text : 'Lamborghini Huracán LP610-4';
+      const yearMiles = (document.getElementById('yearMiles')?.value || 'Specified Chassis Profile').trim();
+      const price = parseFloat(document.getElementById('askingPrice')?.value) || 218000;
+      const hasLift = document.getElementById('optLift') ? document.getElementById('optLift').checked : false;
+      const fairPrice = Math.round(price * 0.91 - (hasLift ? 0 : 10000));
+      const cut = Math.round(price - fairPrice);
+      const dateStr = new Date().toISOString().split('T')[0];
+
+      return `
+        <div class="rounded-2xl border-2 border-orange-500/40 bg-white text-slate-900 overflow-hidden shadow-2xl text-left">
+          <div class="h-1.5 bg-gradient-to-r from-orange-500 via-amber-400 to-orange-600"></div>
+          <div class="bg-slate-900 px-4 py-3 flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <div class="text-[11px] font-black tracking-wider text-white uppercase truncate">LAMBOSPEC AI — SUPERCAR FORENSIC DOSSIER</div>
+              <div class="text-[10px] font-mono text-amber-400 truncate">PAGE 1 OF 10 &bull; ${escapeLamboHtml(dateStr)} &bull; ${escapeLamboHtml(modelName)}</div>
+            </div>
+            <span class="shrink-0 text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/40">✓ READY</span>
+          </div>
+          <div class="relative ${compact ? 'p-3.5' : 'p-5'} bg-slate-50">
+            <div class="blur-[5.5px] select-none pointer-events-none space-y-3" aria-hidden="true">
+              <div class="flex items-center justify-between border-b border-slate-200 pb-2">
+                <div>
+                  <div class="text-xs font-extrabold text-amber-700 uppercase">Section 1: Executive Appraisal &amp; Valuation Certificate</div>
+                  <div class="text-sm font-black text-slate-900">${escapeLamboHtml(modelName)} (${escapeLamboHtml(yearMiles)})</div>
+                </div>
+                <div class="text-[10px] font-mono bg-amber-100 text-amber-800 px-2 py-1 rounded font-bold">CERTIFIED PPI</div>
+              </div>
+              <div class="grid grid-cols-3 gap-2 text-center font-mono">
+                <div class="bg-white border border-slate-200 rounded-lg p-2">
+                  <div class="text-[9px] text-slate-500 uppercase">Dealer Ask</div>
+                  <div class="text-xs sm:text-sm font-black text-slate-900">$${price.toLocaleString()}</div>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-lg p-2">
+                  <div class="text-[9px] text-slate-500 uppercase">Target Fair Offer</div>
+                  <div class="text-xs sm:text-sm font-black text-emerald-700">$${fairPrice.toLocaleString()}</div>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-lg p-2">
+                  <div class="text-[9px] text-slate-500 uppercase">Leverage Cut</div>
+                  <div class="text-xs sm:text-sm font-black text-rose-700">-$${cut.toLocaleString()}</div>
+                </div>
+              </div>
+              <div class="bg-white border border-slate-200 rounded-lg p-2.5 text-[11px] text-slate-700 space-y-1">
+                <div class="font-bold text-slate-900">1. Carbon Ceramic Rotor Mass &amp; Lift System Audit · 2. Dealer Counter-Offer Wire Script</div>
+                <div>"Based on verified Bring a Trailer comps and documented option deductions, our firm conditional wire offer is $${fairPrice.toLocaleString()} subject to clean Leonardo/ODIS scan..."</div>
+              </div>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-b from-slate-950/35 via-slate-950/60 to-slate-950/85 backdrop-blur-[1px] flex flex-col items-center justify-center p-4 text-center">
+              <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/50 text-emerald-300 text-[10px] font-mono font-bold uppercase mb-1.5">
+                <span>🔒 Document Compiled — Pay &amp; Download</span>
+              </div>
+              <div class="text-xs sm:text-sm font-black text-white">Your Custom 10-Page Dossier Is Ready</div>
+              <div class="text-[11px] text-zinc-300 font-mono mt-0.5 max-w-sm">Complete checkout ($79) to unblur Page 1–10 and unlock instant PDF + Email delivery.</div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderLamboDocPreview() {
+      const sel = document.getElementById('modelSelect');
+      const modelName = sel && sel.selectedIndex >= 0 ? sel.options[sel.selectedIndex].text : '2016 Lamborghini Huracán LP610-4';
+      const yearMiles = (document.getElementById('yearMiles')?.value || '').trim();
+      const modalLabel = document.getElementById('lamboModalItemModel');
+      if (modalLabel) modalLabel.innerText = yearMiles ? `${modelName} (${yearMiles})` : modelName;
+
+      const resEl = document.getElementById('lamboResultsDocPreview');
+      if (resEl) resEl.innerHTML = buildLamboPageOnePreviewMarkup(false);
+      const modalEl = document.getElementById('lamboModalDocPreview');
+      if (modalEl) modalEl.innerHTML = buildLamboPageOnePreviewMarkup(true);
+    }
+
     // CHECKOUT MODAL LOGIC
-    function openCheckoutModal() {
+    function openCheckoutModal(initialTab) {
+      renderLamboDocPreview();
       const modal = document.getElementById('checkoutModal');
       modal.classList.remove('hidden');
       document.getElementById('checkoutFormContainer').classList.remove('hidden');
@@ -2501,6 +2593,7 @@
       const emailEl = document.getElementById('custEmail');
       const saved = getLamboCustomerEmail();
       if (emailEl && saved && !emailEl.value) emailEl.value = saved;
+      switchPaymentTab(initialTab || 'card');
       clearCardErrors();
     }
 
@@ -2609,6 +2702,12 @@
     }
 
     function showCardError(msg, targetInputId) {
+      const sharedBox = document.getElementById('paymentErrorBox');
+      const sharedMsg = document.getElementById('paymentErrorMsg');
+      if (sharedBox && sharedMsg) {
+        sharedMsg.innerText = msg;
+        sharedBox.classList.remove('hidden');
+      }
       const errorBox = document.getElementById('cardErrorBox');
       const errorMsg = document.getElementById('cardErrorMsg');
       if (errorBox && errorMsg) {
@@ -2626,9 +2725,11 @@
     }
 
     function clearCardErrors() {
+      const sharedBox = document.getElementById('paymentErrorBox');
+      if (sharedBox) sharedBox.classList.add('hidden');
       const errorBox = document.getElementById('cardErrorBox');
       if (errorBox) errorBox.classList.add('hidden');
-      ['custEmail', 'cardName', 'cardNumber', 'cardExpiry', 'cardCvc'].forEach(id => {
+      ['custEmail', 'cryptoTxidInput', 'cardName', 'cardNumber', 'cardExpiry', 'cardCvc'].forEach(id => {
         const el = document.getElementById(id);
         if (el) {
           el.classList.remove('border-rose-500', 'ring-1', 'ring-rose-500');
@@ -2735,8 +2836,8 @@
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ email, modelName, buyerName: 'VIP Collector', returnUrl })
           });
-          const data = await res.json();
-          if (data && data.checkoutUrl) {
+          const data = await res.json().catch(() => ({}));
+          if (res.ok && data && data.checkoutUrl) {
             saveLamboPendingOrder({ paymentMethod: 'dodo', sessionId: data.sessionId });
             window.location.href = data.checkoutUrl;
             return;
@@ -2797,17 +2898,218 @@
         openCheckoutModal();
         return;
       }
-      
+
       const activeModelEl = document.getElementById('resTitle');
-      const activeModel = activeModelEl ? activeModelEl.innerText.replace(/[^a-zA-Z0-9_-]/g, '_') : 'Lamborghini_Huracan_LP610';
-      
-      // Download Official 10-Page Master Supercar Dossier (Min 10 Pgs Guaranteed)
+      const selectEl = document.getElementById('modelSelect');
+      const activeModel = activeModelEl ? activeModelEl.innerText : (selectEl ? selectEl.options[selectEl.selectedIndex].text : 'Lamborghini Huracán LP610-4');
+      const cleanName = activeModel.replace(/[^a-zA-Z0-9_-]/g, '_');
+
+      if (!window.jspdf || !window.jspdf.jsPDF) {
+        const link = document.createElement('a');
+        link.href = 'sample_report.pdf';
+        link.download = 'LamboSpec_10Page_Master_Dossier_' + cleanName + '.pdf';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        return;
+      }
+
+      const { jsPDF } = window.jspdf;
+      const doc = new jsPDF({ unit: 'pt', format: 'letter' });
+      const askingVal = parseFloat(document.getElementById('askingPrice')?.value) || 218000;
+      const hasLift = document.getElementById('optLift') ? document.getElementById('optLift').checked : false;
+      const yearMiles = document.getElementById('yearMiles')?.value || 'Specified Chassis Profile';
+      const fairText = document.getElementById('resFair')?.innerText || ('$' + Math.round(askingVal * 0.91 - (hasLift ? 0 : 10000)).toLocaleString());
+      const cutText = document.getElementById('resCut')?.innerText || ('-$' + (Math.round(askingVal * 0.09) + (hasLift ? 0 : 10000)).toLocaleString());
+      const askingText = '$' + askingVal.toLocaleString();
+      const dateStr = new Date().toISOString().split('T')[0];
+
+      function lamboHeader(pg, secTitle) {
+        doc.setFillColor(255, 255, 255);
+        doc.rect(0, 0, 612, 792, 'F');
+        doc.setFillColor(234, 88, 12);
+        doc.rect(40, 26, 532, 3, 'F');
+        doc.setFillColor(15, 23, 42);
+        doc.rect(40, 29, 532, 54, 'F');
+        doc.setTextColor(255, 255, 255);
+        doc.setFont('helvetica', 'bold');
+        doc.setFontSize(14);
+        doc.text('LAMBOSPEC AI — SUPERCAR FORENSIC DOSSIER', 54, 52);
+        doc.setFont('courier', 'normal');
+        doc.setFontSize(8.5);
+        doc.setTextColor(251, 146, 60);
+        doc.text(secTitle + ' | ' + dateStr + ' | PAGE ' + pg + ' OF 10', 54, 69);
+      }
+
+      function lamboFooter(pg) {
+        doc.setDrawColor(226, 232, 240);
+        doc.line(40, 746, 572, 746);
+        doc.setTextColor(100, 116, 139);
+        doc.setFont('helvetica', 'normal');
+        doc.setFontSize(6.8);
+        doc.text('LAMBOSPEC AI · INDEPENDENT SUPERCAR PRE-PURCHASE INTELLIGENCE · NOT AFFILIATED WITH AUTOMOBILI LAMBORGHINI S.P.A.', 40, 759);
+        doc.setFont('courier', 'normal');
+        doc.text('PAGE ' + pg + ' OF 10  |  SUBJECT: ' + activeModel.slice(0, 40) + '  |  CUSTOM CLIENT EDITION', 40, 771);
+      }
+
+      const pageSections = [
+        {
+          title: 'SECTION 1: EXECUTIVE APPRAISAL & VALUATION CERTIFICATE',
+          heading: activeModel + ' (' + yearMiles + ')',
+          summary: 'Asking Price: ' + askingText + '   |   Fair Target Offer: ' + fairText + '   |   Leverage Deduction: ' + cutText,
+          cards: [
+            ['1. Front Axle Lift Audit', hasLift ? 'Equipped: Verify 3 hydraulic raise/lower cycles (<6s) and inspect frunk reservoir pressure lines.' : 'MISSING ($10,000 Penalty): Non-lift cars take ~40% buyer hit and scrape steeply on urban driveways.'],
+            ['2. Drivetrain & Diff Seals', 'Inspect front differential output flange seals and gearbox mounts on a two-post hoist with lower trays dropped (-$3,800 reserve if weeping).'],
+            ['3. Carbon Ceramic Rotor Mass', 'Pad visual thickness is misleading. Dismount all 4 wheels and weigh each CCB rotor on a calibrated 1g scale against stamped minimum weights.'],
+            ['4. Negotiation Formula', askingText + ' Asking  ' + cutText + ' Documented Deductions = ' + fairText + ' Firm Conditional Wire Offer (Subject to clean PPI).']
+          ]
+        },
+        {
+          title: 'SECTION 2: MONRONEY BUILD SHEET & OPTION LIQUIDITY ROI',
+          heading: 'Factory Equipment & Resale Elasticity Breakdown',
+          summary: 'Target Model: ' + activeModel + ' | Lift Option Status: ' + (hasLift ? 'EQUIPPED' : 'MISSING (-$10,000)'),
+          cards: [
+            ['PR Build Label Match', 'Photograph the factory white PR sticker inside the front luggage compartment and verify physical hardware matches VIN build codes.'],
+            ['Exhaust & Aero Package', 'Confirm factory vacuum bypass solenoids actuate smoothly in Corsa mode and inspect carbon aero weave for stone chips or UV yellowing.'],
+            ['Suspension & Nose Clearance', 'Test damper actuation without warning faults; inspect front splitter sacrificial skids for scrape delamination history.'],
+            ['Market Turn Speed Note', 'Equipped cars turn ~24-40 days on major auction platforms; unequipped or unserviced specs sit 65-95+ days unless discounted.']
+          ]
+        },
+        {
+          title: 'SECTION 3: BREMBO CARBON CERAMIC ROTOR WEIGHT FORENSICS',
+          heading: '4-Corner CCB Oxidation & Minimum Stamped Gram Protocol',
+          summary: 'Four-corner OEM replacement exposure exceeds $24,000+. Always weigh discs before wire transfer.',
+          cards: [
+            ['Thermal Matrix Oxidation', 'Above 650C track temperatures, internal carbon oxidizes and loses mass without shrinking external disc thickness.'],
+            ['Calibrated 1g Scale Check', 'Shop technician must zero calibrated gram scale, dismount wheel, and photograph scale reading beside bell-housing stamp.'],
+            ['Perimeter Edge Chipping', 'Run gloved finger along carbon edge lip; even healthy mass discs fail safety checks if chipped by reckless impact gun removal.'],
+            ['Escrow Contingency Rule', 'Require full line-item rotor replacement credit ($7,200 front pair / $5,800 rear pair) if any corner is <=15g of minimum.']
+          ]
+        },
+        {
+          title: 'SECTION 4: ENGINE MANAGEMENT & ECU OVER-REV TELEMETRY',
+          heading: 'LDAS / ODIS / Leonardo ECU & Transmission Audit',
+          summary: 'Verify mileage consistency across Master ECU, TCU, and ABS counters.',
+          cards: [
+            ['Hours-to-Mileage Sanity Check', 'Divide cluster odometer by lifetime ECU operating hours; authentic road cars average ~22-38 mph. Avoid extreme outlier averages.'],
+            ['Over-Rev Range 1-6 Freeze Frames', 'Confirm ZERO Range 4-6 mechanical over-rev ignitions and inspect ECU tune/flash counter for clean OEM factory calibration.'],
+            ['Clutch / Gearbox Adaptation', 'Pull dual-clutch LDF odd/even friction pack wear OR single-clutch ISR/e-Gear snap thickness tolerance on diagnostic tablet.'],
+            ['OBD-II Readiness Monitors', 'Ensure all emissions readiness monitors read COMPLETE so seller has not recently erased active CEL misfire codes.']
+          ]
+        },
+        {
+          title: 'SECTION 5: CHASSIS, TSBs & FLUID SYSTEMS CHECKLIST',
+          heading: 'Critical Hoist Inspection Points & Repair Reserves',
+          summary: 'Mandate belly-pan removal prior to PPI appointment to save technician labor and inspect dry undersides.',
+          cards: [
+            ['Differential & Gearbox Seals', 'Examine inner CV input shafts and gearbox seams with inspection mirror for oily grit misting ($3,200-$3,800 reseal risk).'],
+            ['Cooling & Thermostat Flange', 'Cold-soak 1.5-bar cooling pressure test; inspect V-valley with borescope for dried pink/blue coolant crust.'],
+            ['Haldex AWD & Brake Hydraulics', 'Sample Haldex / AWD coupling fluid for burnt clutch darkening and test moisture content in DOT4 race brake fluid.'],
+            ['Pirelli Tire DOT Date Codes', 'Tread >5/32" is unsafe if sidewalls exceed 5 years from manufacture date week. Budget $2,200 for OEM homologated set.']
+          ]
+        },
+        {
+          title: 'SECTION 6: COMPARABLE MARKET VALUATION & LIQUIDITY',
+          heading: 'Wholesale vs Retail Comp Calibration for ' + activeModel,
+          summary: 'Asking Price: ' + askingText + ' vs Recommended Counter-Offer: ' + fairText,
+          cards: [
+            ['Retail Ask Inflation Buffer', 'Dealers typically pad asking prices 7-12% above wholesale clearing price to absorb transport and showroom holding cost.'],
+            ['Bring a Trailer / Cars & Bids Baseline', 'Use completed public auction hammers matching mileage and lift/color tier rather than active unsold classifieds listings.'],
+            ['Days-on-Inventory Leverage', 'Verify listing age; inventory older than 45-60 days carries floorplan interest drag favorable to decisive wire offers.'],
+            ['Target Acquisition Cushion', 'Opening at ' + fairText + ' captures ' + cutText + ' in immediate purchase protection against surprise post-sale wear items.']
+          ]
+        },
+        {
+          title: 'SECTION 7: 5-YEAR MAINTENANCE & TCO SCHEDULE',
+          heading: 'Factory Intervals & Specialist Service Budgeting',
+          summary: 'Use independent factory-certified Italian exotic specialists ($190-$235/hr) vs franchise retail rates ($380+/hr).',
+          cards: [
+            ['Annual / 15k Major Intervals', 'Full synthetic V10/V12 oil service, 10/12 spark plugs & coils, differential flushes, and clutch adaptation checks.'],
+            ['Clutch & Brake Reserves', 'Set aside $2,500-$3,200/yr routine maintenance reserve plus battery tender usage whenever parked >4 days.'],
+            ['Extended Warranty Warning', 'Check fine print carefully: third-party warranties almost never cover CCB discs, clutch wear, seals, or trim noises.'],
+            ['Service Stamping Provenance', 'Retain serialized parts receipts and shop work orders to command top-decile buyer confidence at resale.']
+          ]
+        },
+        {
+          title: 'SECTION 8: VERBATIM DEALER COUNTER-OFFER MEMORANDUM',
+          heading: 'Ready-to-Send Written Offer Script for ' + activeModel,
+          summary: 'Transmit in writing directly to Sales Manager / Pre-Owned Director.',
+          cards: [
+            ['Opening Statement', '"Hello Sales Team — I have completed an independent pre-purchase evaluation of your ' + activeModel + ' listed at ' + askingText + ' (' + yearMiles + ')."'],
+            ['Core Value Adjustments', '"Factoring verified recent auction comps along with ' + (hasLift ? 'upcoming major fluid/seal reserves' : 'the missing Front Axle Lift liquidity handicap (-$10,000) and service reserves') + ' (' + cutText + '), my firm cash offer is ' + fairText + '."'],
+            ['Proof of Closing Seriousness', '"We have liquid wire funds ready to place in bonded escrow within 4 hours of mutually signed purchase order, contingent solely on clean hoist PPI and ODIS/Leonardo ECU scan."'],
+            ['Escalation Ceiling Rule', 'Allow 24 hours for manager callback; hold walk-away discipline rather than bidding emotionally against yourself.']
+          ]
+        },
+        {
+          title: 'SECTION 9: DEALER OBJECTION COUNTER-TACTICS',
+          heading: 'Calm Mechanical Counters to Sales Scripts',
+          summary: 'Strip away urgency pressure and showroom posturing.',
+          cards: [
+            ['"Other buyers are coming tomorrow"', '"Understood. If they wire at asking today, congratulations. My ' + fairText + ' wire stands ready once PPI clears."'],
+            ['"The pads still show 85% life left"', '"Pad thickness is irrelevant for carbon ceramics. Only calibrated 1g scale weights vs bell stamps validate oxidation margin."'],
+            ['"Our shop already inspected the car"', '"Dealer prep rarely exports Bosch ECU over-rev counters or drops belly pans for hoist borescope proof. Independent PPI stays mandatory."'],
+            ['"Refundable Deposit Clause"', 'Never place credit card holds without written purchase order wording making deposit 100% refundable upon unsatisfactory PPI.']
+          ]
+        },
+        {
+          title: 'SECTION 10: 10-POINT PRE-WIRE PPI & ESCROW GATE',
+          heading: 'Final Wire Release Protocol & Acquisition Clearance',
+          summary: 'Subject: ' + activeModel + ' | Target Wire Offer: ' + fairText + ' | Generated: ' + dateStr,
+          cards: [
+            ['Gates 1-4 (Mechanical & Brakes)', 'Two-post hoist belly-pan off inspection + 4-corner CCB scale weights + cold-start borescope/coolant pressure + Range 1-6 ECU export.'],
+            ['Gates 5-7 (Body, VIN & Title)', 'Ultrasonic paint meter readings (all 14 panels), Monroney PR sticker match, NMVTIS/NICB clean lien check, and two OEM keys.'],
+            ['Gates 8-10 (Logistics & Escrow)', 'Enclosed air-ride transport (Reliable / Intercity), 4K loading video BOL, and bonded automotive escrow release only after PPI sign-off.'],
+            ['Dossier Status: CLIENT AUTHORIZED', 'Custom personalized dossier generated for ' + activeModel + ' (' + askingText + ' Ask -> ' + fairText + ' Target). Verify physically before release.']
+          ]
+        }
+      ];
+
+      pageSections.forEach((sec, idx) => {
+        if (idx > 0) doc.addPage();
+        const pgNum = idx + 1;
+        lamboHeader(pgNum, sec.title);
+
+        doc.setFillColor(255, 247, 237);
+        doc.setDrawColor(253, 186, 116);
+        doc.roundedRect(40, 96, 532, 62, 6, 6, 'FD');
+        doc.setTextColor(194, 65, 12);
+        doc.setFont('helvetica', 'bold');
+        doc.setFontSize(12);
+        doc.text(sec.heading, 54, 118, { maxWidth: 500 });
+        doc.setTextColor(30, 41, 59);
+        doc.setFont('courier', 'bold');
+        doc.setFontSize(8.5);
+        doc.text(sec.summary, 54, 140, { maxWidth: 500 });
+
+        let cy = 176;
+        sec.cards.forEach(([cTitle, cBody]) => {
+          doc.setFillColor(248, 250, 252);
+          doc.setDrawColor(203, 213, 225);
+          doc.roundedRect(40, cy, 532, 124, 6, 6, 'FD');
+          doc.setTextColor(15, 23, 42);
+          doc.setFont('helvetica', 'bold');
+          doc.setFontSize(10.5);
+          doc.text(cTitle, 56, cy + 26, { maxWidth: 495 });
+          doc.setTextColor(51, 65, 85);
+          doc.setFont('helvetica', 'normal');
+          doc.setFontSize(9.5);
+          doc.text(cBody, 56, cy + 48, { maxWidth: 495, lineHeightFactor: 1.45 });
+          cy += 136;
+        });
+
+        lamboFooter(pgNum);
+      });
+
+      const pdfBlob = doc.output('blob');
+      const blobUrl = URL.createObjectURL(pdfBlob);
       const link = document.createElement('a');
-      link.href = 'sample_report.pdf';
-      link.download = 'LamboSpec_10Page_Master_Dossier_' + activeModel + '.pdf';
+      link.href = blobUrl;
+      link.download = 'LamboSpec_10Page_Master_Dossier_' + cleanName + '.pdf';
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
+      setTimeout(() => URL.revokeObjectURL(blobUrl), 2500);
     }
 
 
@@ -3029,6 +3331,8 @@
 
       // Set payment verified and download PDF
       paymentVerified = true;
+      const resPrevCrypto = document.getElementById('lamboResultsDocPreview');
+      if (resPrevCrypto) resPrevCrypto.classList.add('hidden');
       saveLamboPendingOrder({ paymentMethod: 'crypto', transactionId: txHash, network: network });
 
       // Show success state
@@ -3067,10 +3371,17 @@
           for (let opt of sel.options) {
             if (opt.value === m) {
               sel.value = m;
+              const slug = m.toLowerCase().replace(/_/g, '-').replace(/[^a-z0-9-]+/g, '-');
+              const canonicalEl = document.querySelector('link[rel="canonical"]');
+              if (canonicalEl) canonicalEl.href = `https://federal216.github.io/lambospec-ai/models/${slug}/`;
+              document.title = `${opt.text} Pre-Purchase Inspection & Defect Audit | LamboSpec AI`;
               break;
             }
           }
         }
+      }
+      if (params.get('checkout') === '1' && !paymentVerified) {
+        setTimeout(() => openCheckoutModal('card'), 250);
       }
     });
 

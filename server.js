@@ -62,10 +62,12 @@ const deliverPdf = require('./api/deliver-pdf');
 const verifyPayment = require('./api/verify-payment');
 const dodoWebhook = require('./api/webhooks/dodo');
 const whopWebhook = require('./api/webhooks/whop');
+const waitlistHandler = require('./api/waitlist');
 app.all('/api/deliver-pdf', deliverPdf);
 app.all('/api/verify-payment', verifyPayment);
 app.all('/api/webhooks/dodo', dodoWebhook);
 app.all('/api/webhooks/whop', whopWebhook);
+app.all('/api/waitlist', waitlistHandler);
 
 if (require.main === module) {
   app.listen(PORT, () => {

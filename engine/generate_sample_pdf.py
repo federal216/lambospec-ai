@@ -4,7 +4,7 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EDGE_BIN = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+EDGE_BIN = os.environ.get("EDGE_BIN") or shutil.which("msedge") or shutil.which("chromium") or r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 
 CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap');
@@ -1202,22 +1202,25 @@ def build_pdf(output_path: str):
 
 
 if __name__ == "__main__":
+    workspace_root = ROOT.parent
     # 1. Public Illustrated Sample (10 pages, clearly badged ILLUSTRATIVE SAMPLE EDITION)
     pub_out = ROOT / "sample_report.pdf"
     render_pdf(pub_out, is_public_sample=True)
     for target in [
         ROOT / "public" / "sample_report.pdf",
-        Path(r"C:\Users\İBO\.gemini\antigravity\scratch\hse-english-site\sample_report.pdf"),
+        workspace_root / "hse-english-site" / "sample_report.pdf",
     ]:
-        shutil.copy2(pub_out, target)
-        print(f"  -> Synced public sample to {target}")
+        if target.parent.exists():
+            shutil.copy2(pub_out, target)
+            print(f"  -> Synced public sample to {target}")
 
     # 2. Paid VIP Edition in lib/pdfs across all 3 Vercel backends
     vip_out = ROOT / "lib" / "pdfs" / "sample_report.pdf"
     render_pdf(vip_out, is_public_sample=False)
     for target in [
-        Path(r"C:\Users\İBO\.copilot\repos\cabinetscan\lib\pdfs\sample_report.pdf"),
-        Path(r"C:\Users\İBO\.copilot\repos\rolex-counterfeit-detector-chronospec\lib\pdfs\sample_report.pdf"),
+        workspace_root / "cabinetscan" / "lib" / "pdfs" / "sample_report.pdf",
+        workspace_root / "rolex-counterfeit-detector-chronospec" / "lib" / "pdfs" / "sample_report.pdf",
     ]:
-        shutil.copy2(vip_out, target)
-        print(f"  -> Synced VIP deliverable to {target}")
+        if target.parent.exists():
+            shutil.copy2(vip_out, target)
+            print(f"  -> Synced VIP deliverable to {target}")

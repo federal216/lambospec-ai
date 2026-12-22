@@ -3,7 +3,7 @@ import json
 import pathlib
 import re
 
-ROOT = pathlib.Path(r"C:\Users\İBO\.copilot\repos\lambospec-ai")
+ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE_URL = "https://federal216.github.io/lambospec-ai"
 TODAY = "2026-12-02"
 

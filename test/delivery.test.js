@@ -18,7 +18,8 @@ const {
   USDC_ERC20_WALLET,
   USDT_TRC20_CONTRACT,
   USDC_ERC20_CONTRACT,
-  setCustomFetcher
+  setCustomFetcher,
+  clearClaimedCryptoForTest
 } = require('../lib/verifier');
 
 function detectRepoProductKey() {
@@ -66,6 +67,7 @@ describe(`${DEFAULT_KEY} PDF email delivery & verification`, () => {
   beforeEach(async () => {
     sentEmails = [];
     clearOrderStateForTest();
+    clearClaimedCryptoForTest();
     setCustomTransport(async (msg) => {
       sentEmails.push(msg);
       return { provider: 'mock', messageId: `msg_${sentEmails.length}` };
@@ -75,6 +77,8 @@ describe(`${DEFAULT_KEY} PDF email delivery & verification`, () => {
     delete process.env.WHOP_WEBHOOK_SECRET;
     delete process.env.WHOP_API_KEY;
     delete process.env.DELIVERY_TEST_TOKEN;
+    delete process.env.PAYTR_MERCHANT_KEY;
+    delete process.env.PAYTR_MERCHANT_SALT;
     process.env.DODO_PAYMENTS_LIVE_KEY = 'dodo_live_mock_test_key';
 
     await new Promise(resolve => {
@@ -392,9 +396,25 @@ describe(`${DEFAULT_KEY} PDF email delivery & verification`, () => {
     assert.deepEqual(sentEmails.map(e => e.to).sort(), ['karakoc.i@gmail.com', 'whop.v1.buyer@example.com']);
   });
 
-  test('POST /api/paytr/callback verifies HMAC and delivers PDF to customer + owner', async () => {
-    const { savePaytrOrder } = require('../lib/paytrOrders');
-    const oid = 'LAMBO_TEST_' + Date.now();
+  test('POST /api/paytr/callback rejects unconfigured creds (503) and verifies HMAC + alphanumeric OID email recovery', async () => {
+    const { buildAlphanumericMerchantOid, savePaytrOrder } = require('../lib/paytrOrders');
+    const oid = buildAlphanumericMerchantOid('paytr.buyer@example.com');
+    assert.match(oid, /^[A-Za-z0-9]{10,64}$/, 'merchant_oid must be strictly alphanumeric <= 64 chars');
+
+    const status = 'success';
+    const totalAmount = '7900';
+
+    // Without PAYTR credentials configured, must fail closed with 503
+    const unconfRes = await httpRequest(server, 'POST', '/api/paytr/callback', {
+      merchant_oid: oid,
+      status,
+      total_amount: totalAmount,
+      hash: 'invalid'
+    });
+    assert.equal(unconfRes.status, 503);
+
+    process.env.PAYTR_MERCHANT_KEY = 'test_paytr_merchant_key_secret';
+    process.env.PAYTR_MERCHANT_SALT = 'test_paytr_merchant_salt_secret';
     savePaytrOrder(oid, {
       email: 'paytr.buyer@example.com',
       buyerName: 'PayTR Buyer',
@@ -402,13 +422,9 @@ describe(`${DEFAULT_KEY} PDF email delivery & verification`, () => {
       amountLabel: '79.00 USD'
     });
 
-    const status = 'success';
-    const totalAmount = '7900';
-    const merchantKey = process.env.PAYTR_MERCHANT_KEY || 'dummy_key';
-    const merchantSalt = process.env.PAYTR_MERCHANT_SALT || 'dummy_salt';
     const hash = crypto
-      .createHmac('sha256', merchantKey)
-      .update(`${oid}${merchantSalt}${status}${totalAmount}`)
+      .createHmac('sha256', process.env.PAYTR_MERCHANT_KEY)
+      .update(`${oid}${process.env.PAYTR_MERCHANT_SALT}${status}${totalAmount}`)
       .digest('base64');
 
     const res = await httpRequest(server, 'POST', '/api/paytr/callback', {

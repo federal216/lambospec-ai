@@ -13,6 +13,7 @@
   <meta name="language" content="English">
   <meta name="author" content="LamboSpec AI Intelligence Systems">
   <link rel="canonical" href="https://federal216.github.io/lambospec-ai/">
+  <link rel="icon" type="image/jpeg" href="presenter_poster.jpg">
 
   <!-- Apple iOS & Safari Dedicated Optimization (iPhone / iPad / Mac) -->
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1029,7 +1030,6 @@
             
             <video id="briefingVideo" class="w-full h-full object-cover" poster="presenter_poster.jpg" playsinline preload="metadata" controls>
               <source src="lambospec_vip_female_presenter.mp4" type="video/mp4">
-              <source src="public/lambospec_vip_female_presenter.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
 
@@ -2323,13 +2323,13 @@
       const paymentId = p.get('payment_id') || p.get('paymentId') || '';
       let pending = {};
       try { pending = JSON.parse(localStorage.getItem(LAMBO_PENDING_KEY) || '{}'); } catch {}
-      const sessionId = p.get('session_id') || pending.sessionId || '';
+      const sessionId = p.get('session_id') || p.get('membership_id') || pending.sessionId || '';
       const isWhopReturn = p.get('whop_paid') === 'true';
       const isDodoReturn = Boolean(p.get('dodo_paid') === 'true' || p.get('payment_success') === 'true' || p.get('status') === 'success' || paymentId);
 
       if (!isWhopReturn && !isDodoReturn) return;
 
-      if (!isWhopReturn) {
+      if (isWhopReturn || isDodoReturn) {
         if (!paymentId && !sessionId) return;
         try {
           const vRes = await fetch(getLamboApiUrl('/api/verify-payment'), {
@@ -2337,18 +2337,19 @@
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
               productKey: 'lambospec',
-              paymentMethod: 'dodo',
+              paymentMethod: isWhopReturn ? 'whop' : 'dodo',
               paymentId,
-              sessionId
+              sessionId,
+              customerEmail: pending.email || getLamboCustomerEmail()
             })
           });
           const vData = await vRes.json().catch(() => ({}));
           if (!vRes.ok || !vData.verified) {
-            console.warn('Dodo payment verification pending or unconfirmed:', vData);
+            console.warn('LamboSpec payment verification pending or unconfirmed:', vData);
             return;
           }
         } catch (err) {
-          console.warn('Dodo payment verify request failed:', err);
+          console.warn('LamboSpec payment verify request failed:', err);
           return;
         }
       }
@@ -2580,7 +2581,7 @@
     }
 
     // CHECKOUT MODAL LOGIC
-    function openCheckoutModal() {
+    function openCheckoutModal(initialTab) {
       renderLamboDocPreview();
       const modal = document.getElementById('checkoutModal');
       modal.classList.remove('hidden');
@@ -2592,6 +2593,7 @@
       const emailEl = document.getElementById('custEmail');
       const saved = getLamboCustomerEmail();
       if (emailEl && saved && !emailEl.value) emailEl.value = saved;
+      switchPaymentTab(initialTab || 'card');
       clearCardErrors();
     }
 
@@ -2700,6 +2702,12 @@
     }
 
     function showCardError(msg, targetInputId) {
+      const sharedBox = document.getElementById('paymentErrorBox');
+      const sharedMsg = document.getElementById('paymentErrorMsg');
+      if (sharedBox && sharedMsg) {
+        sharedMsg.innerText = msg;
+        sharedBox.classList.remove('hidden');
+      }
       const errorBox = document.getElementById('cardErrorBox');
       const errorMsg = document.getElementById('cardErrorMsg');
       if (errorBox && errorMsg) {
@@ -2717,9 +2725,11 @@
     }
 
     function clearCardErrors() {
+      const sharedBox = document.getElementById('paymentErrorBox');
+      if (sharedBox) sharedBox.classList.add('hidden');
       const errorBox = document.getElementById('cardErrorBox');
       if (errorBox) errorBox.classList.add('hidden');
-      ['custEmail', 'cardName', 'cardNumber', 'cardExpiry', 'cardCvc'].forEach(id => {
+      ['custEmail', 'cryptoTxidInput', 'cardName', 'cardNumber', 'cardExpiry', 'cardCvc'].forEach(id => {
         const el = document.getElementById(id);
         if (el) {
           el.classList.remove('border-rose-500', 'ring-1', 'ring-rose-500');
@@ -2826,8 +2836,8 @@
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ email, modelName, buyerName: 'VIP Collector', returnUrl })
           });
-          const data = await res.json();
-          if (data && data.checkoutUrl) {
+          const data = await res.json().catch(() => ({}));
+          if (res.ok && data && data.checkoutUrl) {
             saveLamboPendingOrder({ paymentMethod: 'dodo', sessionId: data.sessionId });
             window.location.href = data.checkoutUrl;
             return;
@@ -3369,6 +3379,9 @@
             }
           }
         }
+      }
+      if (params.get('checkout') === '1' && !paymentVerified) {
+        setTimeout(() => openCheckoutModal('card'), 250);
       }
     });
 

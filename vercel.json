@@ -24,7 +24,7 @@
       "use": "@vercel/static"
     },
     {
-      "src": "data/**",
+      "src": "data/*.json",
       "use": "@vercel/static"
     }
   ],
@@ -60,6 +60,10 @@
     {
       "src": "/api/webhooks/whop",
       "dest": "/api/webhooks/whop.js"
+    },
+    {
+      "src": "/api/waitlist",
+      "dest": "/api/waitlist.js"
     },
     {
       "src": "/(.*)",
